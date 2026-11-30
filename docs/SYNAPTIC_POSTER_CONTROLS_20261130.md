@@ -1,0 +1,15 @@
+# Synaptic evidence figure controls
+
+The binding view now reflows the diagram at the selected figure width instead of scaling the text. **Compact poster layout** selects an 820 px width, 84 px minimum row height and 14 px text. The full 14-row molecular view measures 820 × 1448 px, compared with the default 1180 × 1709 px. Figure width, minimum row height and text size can then be adjusted independently. Rows expand to fit wrapped locations, status labels and qualifications. Existing population and evidence filters can make a shorter panel without changing the underlying evidence.
+
+The circos view adds filled arrowheads with adjustable length, an independent outer-ring thickness control, separate CA1/interneuron ring colors and editable colors for the screening and unresolved binding classes. Existing source-color controls remain independent. A visible swatch legend follows custom colors. Arrowheads preserve the reviewed molecular, predicted synaptic and archived resource meanings: unsupported directions remain tip-free, adhesion has two heads, and the two reciprocal NRXN1–NLGN1 source rows retain the same proposed CA1-to-C1 synaptic orientation. Ribbons and their arrowheads can be selected with a mouse or keyboard.
+
+SVG retains vector text and geometry. PNG and PDF retain the existing 2× raster export pipeline and the selected aspect ratio. Plot state JSON includes all sizing and appearance settings together with the plotted evidence. The standalone HTML, downloadable ZIP and checksum-verified public loader are generated from the same reader sources and pinned to `atlas-v3.14.3-poster-circos-20261130`.
+
+The complete embedded scientific payload is identical to the prior release. Every frozen result table is byte-identical, including the reviewed annotations and original RNA results. The ZIP contains those exact table bytes. No analysis was rerun.
+
+Validation includes `tests/synaptic_binding_audit.cjs`, `tests/synaptic_figure_controls.cjs` and all Pages workflow checks. Figure-control tests cover width/font independence, compact layout area, adaptive wrapping, custom colors and ring width, explicit source/target heads in all three direction modes, empty selections, unchanged input rows, SVG/PNG/PDF export routing and complete state export.
+
+Final-size color and grayscale renders were inspected for the default, compact and minimum-width binding layouts and the default/custom circos layouts. The 620 px-wide binding stress render uses 18 px text and predicted synaptic mode; it grows vertically to preserve the full labels. The design preserves the existing forms and category colors. Scientific Visuals & Tables guided typography, contrast, wrapping and final-size QA; the form references were the GPT-6 Astra system-card grammar and the append-only-context, MLE-bench workflow and accelerating-inference diagrams.
+
+Live HTTPS acceptance is recorded separately after deployment. This release does not claim exhaustive validation of every possible color combination or every browser/operating system.

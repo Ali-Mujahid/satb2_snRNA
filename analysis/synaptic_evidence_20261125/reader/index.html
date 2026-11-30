@@ -22,18 +22,28 @@
 <label data-for="circos">Isolate a ribbon<select id="oneRibbon"><option value="">All matching pairs</option></select></label>
 <label>Gene filter<input id="filter" type="search" placeholder="e.g. Cntnap5c or Ptn"></label>
 </div>
-<details id="appearance"><summary>Plot appearance</summary><div class="controls">
+<details id="appearance" open><summary>Plot appearance &amp; poster sizing</summary><div class="controls">
 <label data-for="matrix">Chart style<select id="style"><option value="tile">Heatmap</option><option value="dot">Dot plot</option></select></label>
 <label data-for="matrix">Low / negative<input type="color" id="low" value="#276391"></label><label data-for="matrix">High / positive<input type="color" id="high" value="#ae3f28"></label>
-<label>Label size <input id="fontsize" type="range" min="10" max="18" value="13"></label>
+<label>Text size (px)<input id="fontsize" type="range" min="12" max="18" value="13"></label>
+<label data-for="binding">Figure width (px)<input id="bindingWidth" type="number" min="620" max="1600" step="20" value="1180"></label>
+<label data-for="binding">Minimum row height (px)<input id="bindingRowHeight" type="number" min="64" max="160" step="2" value="110"></label>
+<button data-for="binding" id="compactBinding" type="button">Compact poster layout</button>
 <label data-for="matrix">Dot size <input id="dotsize" type="range" min="4" max="13" value="9"></label>
 <label data-for="matrix">Row height <input id="spacing" type="range" min="23" max="46" value="30"></label>
 <label class="tick" data-for="matrix"><input id="values" type="checkbox" checked>Show values</label><label data-for="directions">CA1 source color<input type="color" id="caColor" value="#187c78"></label>
 <label data-for="directions">Interneuron source color<input type="color" id="inColor" value="#934c89"></label>
+<label data-for="directions">Unverified / indirect color<input type="color" id="uncertainColor" value="#7f8b90"></label>
+<label data-for="directions">Screen-supported color<input type="color" id="screenColor" value="#9b742c"></label>
 <label data-for="directions">Ribbon width<input type="range" id="ribbonWidth" min="35" max="100" value="80"></label>
 <label data-for="circos">Ribbon opacity<input type="range" id="ribbonOpacity" min="15" max="100" value="70"></label>
+<label data-for="circos">Arrowhead length (px)<input type="range" id="circosArrowSize" min="10" max="36" value="24"></label>
+<label data-for="circos">Outer ring thickness (px)<input type="range" id="ringWidth" min="2" max="30" value="8"></label>
+<label data-for="circos">CA1 ring color<input type="color" id="caRingColor" value="#187c78"></label>
+<label data-for="circos">Interneuron ring color<input type="color" id="inRingColor" value="#934c89"></label>
 <label class="tick" data-for="circos"><input type="checkbox" id="geneLabels" checked>Gene labels</label><button id="reset" type="button">Reset view</button>
 </div></details>
+<p id="sizeNote" class="size-note" role="status" hidden></p>
 <div class="exports"><strong>Download</strong><button data-save="svg">SVG</button><button data-save="png">PNG</button><button data-save="pdf">PDF</button><button data-save="tsv">Plotted data TSV</button><button data-save="json">Plot state JSON</button></div>
 <div id="plot" class="plot" aria-live="polite">Loading evidence…</div><p id="message" role="status"></p>
 </section>

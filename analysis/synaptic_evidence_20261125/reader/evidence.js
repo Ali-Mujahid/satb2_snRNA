@@ -187,6 +187,11 @@ function draw() {
   if(isPairView(view))renderOverlapTable(m.tableRows);
   renderBindingAudit(isPairView(view)?m.tableRows:[],data.bindingAudit);
   figure=view==='circos'?circosFigure(m.tableRows):view==='binding'?bindingFigure(m.tableRows):svg(m);$('plot').innerHTML=figure;plottedRows=m.tableRows;columns=m.headings;
+  $('sizeNote').hidden=!['binding','circos'].includes(view);
+  if(view==='binding'){
+    const size=figure.match(/width="([\d.]+)" height="([\d.]+)"/);
+    $('sizeNote').textContent='Figure: '+size[1]+' × '+size[2]+' px. Text stays '+Math.max(12,Number(value('fontsize')))+' px when you reduce width or row height; rows grow when needed to fit wrapped labels. SVG keeps this size, PNG exports at 2× resolution, and PDF keeps the same layout. Use the population / evidence filters above for a smaller panel.';
+  }else if(view==='circos')$('sizeNote').textContent='Filled arrowheads follow the selected Arrow meaning. Double heads identify adhesion; unresolved directions stay tip-free. Source colors and outer-ring colors are independent; all appearance settings apply to SVG, PNG, PDF and plot state.';
   table('table',plottedRows,columns);$('tableTitle').textContent=isPairView(view)?'CA1 and interneuron genes and roles':'Plotted values';
 }
 function saveBlob(blob,name){
@@ -228,6 +233,7 @@ async function init(){
   for(const area of [...new Set(data.db.map(r=>r.region))].sort())if(area!=='Hippocampus')option('region',area,area);
   Object.assign(defaults,settings());view=Object.hasOwn(sources,location.hash.slice(1))?location.hash.slice(1):'binding';
   for(const e of inputs)e.addEventListener('input',draw);
+  $('compactBinding').onclick=()=>{$('bindingWidth').value='820';$('bindingRowHeight').value='84';$('fontsize').value='14';draw();};
   function pickRibbon(event){
     const ribbon=event.target.closest('.lr-ribbon');
     if(!ribbon || (event.type==='keydown' && !['Enter',' '].includes(event.key)))return;

@@ -1,0 +1,228 @@
+{
+  "status": "PASS",
+  "release": "atlas-v3.14.3-poster-circos-20261130",
+  "scope": "DISPLAY_ONLY_BINDING_POSTER_AND_CIRCOS_CONTROLS",
+  "scientific_payload_unchanged": true,
+  "result_table_changes": false,
+  "pages_checks": [
+    {
+      "command": "python3 scripts/verify_site.py",
+      "returncode": 0,
+      "seconds": 30.18
+    },
+    {
+      "command": "python3 scripts/verify_v34_extensions.py",
+      "returncode": 0,
+      "seconds": 11.35
+    },
+    {
+      "command": "python3 scripts/verify_communication_atlas.py",
+      "returncode": 0,
+      "seconds": 0.87
+    },
+    {
+      "command": "python3 scripts/verify_regulatory_atlas.py",
+      "returncode": 0,
+      "seconds": 1.16
+    },
+    {
+      "command": "python3 scripts/verify_followup_reader.py",
+      "returncode": 0,
+      "seconds": 0.14
+    },
+    {
+      "command": "python3 scripts/verify_ca1_partner_reader.py",
+      "returncode": 0,
+      "seconds": 0.07
+    },
+    {
+      "command": "python3 tests/regulatory_verification.py",
+      "returncode": 0,
+      "seconds": 0.06
+    },
+    {
+      "command": "python3 tests/regulatory_publication.py",
+      "returncode": 0,
+      "seconds": 0.19
+    },
+    {
+      "command": "python3 tests/regulatory_recovery.py",
+      "returncode": 0,
+      "seconds": 0.09
+    },
+    {
+      "command": "python3 tests/regulatory_pyscenic_publication.py",
+      "returncode": 0,
+      "seconds": 0.19
+    },
+    {
+      "command": "node tests/regulatory.cjs",
+      "returncode": 0,
+      "seconds": 0.44
+    },
+    {
+      "command": "node tests/regulatory_pyscenic.cjs",
+      "returncode": 0,
+      "seconds": 0.05
+    },
+    {
+      "command": "node tests/communication_deg_only.cjs",
+      "returncode": 0,
+      "seconds": 0.5
+    },
+    {
+      "command": "node tests/communication_deg_ui.cjs",
+      "returncode": 0,
+      "seconds": 0.57
+    },
+    {
+      "command": "node tests/communication_deg_visuals.cjs",
+      "returncode": 0,
+      "seconds": 0.06
+    },
+    {
+      "command": "node tests/communication_charts.cjs",
+      "returncode": 0,
+      "seconds": 0.04
+    },
+    {
+      "command": "node tests/communication_networks.cjs",
+      "returncode": 0,
+      "seconds": 0.05
+    },
+    {
+      "command": "node tests/communication_app.cjs",
+      "returncode": 0,
+      "seconds": 0.1
+    },
+    {
+      "command": "node tests/c6_subclusters.cjs",
+      "returncode": 0,
+      "seconds": 0.15
+    },
+    {
+      "command": "node tests/expression_quick.cjs",
+      "returncode": 0,
+      "seconds": 0.03
+    },
+    {
+      "command": "node tests/plot_control_bindings.cjs",
+      "returncode": 0,
+      "seconds": 0.05
+    },
+    {
+      "command": "node tests/scene_smoke.cjs",
+      "returncode": 0,
+      "seconds": 0.13
+    },
+    {
+      "command": "node analysis/inhibitory_mouse_subsets_20261112/test_page.cjs",
+      "returncode": 0,
+      "seconds": 0.05
+    },
+    {
+      "command": "node analysis/inhibitory_6wt3cko_volcano_20261112/test_app.cjs",
+      "returncode": 0,
+      "seconds": 0.15
+    },
+    {
+      "command": "node analysis/inhibitory_c6_review_20261116/test_app.cjs",
+      "returncode": 0,
+      "seconds": 0.14
+    },
+    {
+      "command": "node tests/ca1_partner_model.cjs",
+      "returncode": 0,
+      "seconds": 0.03
+    },
+    {
+      "command": "node tests/ca1_partner_data.cjs",
+      "returncode": 0,
+      "seconds": 0.12
+    },
+    {
+      "command": "node tests/ca1_partner_ui.cjs",
+      "returncode": 0,
+      "seconds": 0.13
+    },
+    {
+      "command": "python3 scripts/verify_ca1_reassignment.py",
+      "returncode": 0,
+      "seconds": 0.05
+    },
+    {
+      "command": "node tests/ca1_reassignment_reader.cjs",
+      "returncode": 0,
+      "seconds": 0.19
+    },
+    {
+      "command": "node tests/ca1_top_markers.cjs",
+      "returncode": 0,
+      "seconds": 0.31
+    },
+    {
+      "command": "node tests/ca1_layer_volcano.cjs",
+      "returncode": 0,
+      "seconds": 0.34
+    },
+    {
+      "command": "node tests/ca1_volcano_lr_size.cjs",
+      "returncode": 0,
+      "seconds": 0.55
+    },
+    {
+      "command": "node tests/inhibitory_lr_volcano.cjs",
+      "returncode": 0,
+      "seconds": 0.29
+    },
+    {
+      "command": "node tests/synaptic_binding_audit.cjs",
+      "returncode": 0,
+      "seconds": 0.03
+    },
+    {
+      "command": "node tests/synaptic_figure_controls.cjs",
+      "returncode": 0,
+      "seconds": 0.06
+    },
+    {
+      "command": "node tests/grm1_isoforms.cjs",
+      "returncode": 0,
+      "seconds": 0.08
+    },
+    {
+      "command": "node tests/grm7_isoforms.cjs",
+      "returncode": 0,
+      "seconds": 0.08
+    }
+  ],
+  "visual_qa": {
+    "renderer": "sharp / librsvg at native SVG dimensions",
+    "inspected": [
+      "binding default",
+      "binding compact 820x1448 / 14 px text",
+      "binding 620 px width / 14 px text",
+      "binding 620 px width / 18 px text / synaptic mode",
+      "circos default",
+      "circos custom 28 px ring / 36 px arrowheads",
+      "grayscale compact binding and circos"
+    ],
+    "sources": [
+      "GPT-6 Astra system card figures 1,2,5,6,9,12,13,14,17,19",
+      "OAI-VIS-005 append-only context",
+      "OAI-VIS-052 MLE-bench workflow",
+      "OAI-VIS-105 accelerating inference"
+    ],
+    "data_source": "analysis/synaptic_evidence_20261125/results/data.json + frozen binding_audit.json",
+    "claim": "Preserve reviewed binding and direction evidence while allowing independently sized, readable poster panels.",
+    "ordinary_binding_text_minimum_css_px": 12
+  },
+  "offline_html_sha256": "fe290a9fc7502dc9dbcbba770a3869930ea1415b0b4eec380f294cf8cc8df426",
+  "zip_sha256": "0193e5f66df151d651dbc5d98cc1cf8e02eab50ca294f0947e43e4f155d160d9",
+  "live_acceptance": "Pending separately after deployment",
+  "limitations": [
+    "PNG and PDF use the existing 2x raster pipeline; SVG remains vector.",
+    "Arbitrary user-selected colors cannot guarantee contrast.",
+    "No scientific analysis was rerun."
+  ]
+}

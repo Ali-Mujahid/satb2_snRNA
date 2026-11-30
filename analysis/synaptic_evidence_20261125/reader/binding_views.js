@@ -18,8 +18,8 @@ function connectionMode(p){
   return p.molecular_mode==='adhesion'?'both':p.molecular_mode==='signal'?'forward':'none';
 }
 function reviewColor(p,caColor,inColor){
-  if(['unverified','indirect'].includes(p.binding_status))return '#7f8b90';
-  if(p.binding_status==='screen')return '#9b742c';
+  if(['unverified','indirect'].includes(p.binding_status))return value('uncertainColor')||'#7f8b90';
+  if(p.binding_status==='screen')return value('screenColor')||'#9b742c';
   return (value('arrowMode')==='resource'?p.source:p.corrected_source).startsWith('CA1')?caColor:inColor;
 }
 function renderBindingAudit(rows,audit){
@@ -44,31 +44,69 @@ const shortLocations={
   Plxna1:'Cell-surface receptor for SLIT-C',Ptn:'Secreted / extracellular matrix',
   Ptprz1:'Membrane receptor / soluble phosphacan',Fstl5:'Secreted extracellular protein',Cntn5:'GPI cell-surface adhesion protein'
 };
+// Width changes reflow text; they never scale the requested font size.
+function figureLines(message,width,fontSize){
+  const measure=s=>Array.from(s).reduce((n,c)=>n+(/[ilI.,:;'!| ]/.test(c)?.29:/[MW@%]/.test(c)?.9:/[A-Z0-9]/.test(c)?.67:.56)*fontSize,0);
+  const lines=[];let line='';
+  for(const word of String(message??'').split(/\s+/)){
+    if(line&&measure(line+' '+word)>width){lines.push(line);line=word;}else line+=(line?' ':'')+word;
+  }
+  if(line)lines.push(line);
+  return lines;
+}
+function figureNumber(id,fallback,min,max){
+  const n=Number(value(id));return Number.isFinite(n)&&n>0?Math.max(min,Math.min(max,n)):fallback;
+}
 function bindingFigure(rows){
-  const fs=Number(value('fontsize')),width=1180,rowHeight=110,height=160+rows.length*rowHeight;
+  const fs=figureNumber('fontsize',13,12,24),width=figureNumber('bindingWidth',1180,620,1600);
+  const minRow=figureNumber('bindingRowHeight',110,64,160),gap=18,margin=18,lineHeight=fs*1.3;
+  const side=(width-2*margin)*.285,centerWidth=width-2*margin-2*side-2*gap;
+  const left=margin,right=width-margin-side,middle=width/2,centerLeft=margin+side+gap;
   const text=(x,y,s,attrs='')=>'<text x="'+x+'" y="'+y+'" '+attrs+'>'+esc(s)+'</text>';
+  const block=(x,y,lines,attrs='')=>lines.map((s,i)=>text(x,y+i*lineHeight,s,attrs)).join('');
   const caColor=value('caColor'),inColor=value('inColor');
-  const parts=['<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'" role="img" aria-label="Binding evidence and reviewed synaptic roles"><rect width="100%" height="100%" fill="white"/><defs><marker id="tip" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8z" fill="context-stroke"/></marker></defs><g font-family="Arial, sans-serif" fill="#213b43">',text(20,30,'CA1–interneuron binding and compartment audit','font-size="21" font-weight="700"'),text(20,57,rows.length+' archived rows · '+arrowCaption()+' · protein locations from published studies','font-size="13"'),text(20,82,arrowMeaning(),'font-size="12"'),text(20,110,'CA1 sublayer and protein','font-size="14" font-weight="700"'),text(875,110,'Interneuron and protein','font-size="14" font-weight="700"')];
+  const parts=[];let y=fs+12;
+  const title=figureLines('CA1–interneuron binding and compartment audit',width-2*margin,fs+6);
+  parts.push(title.map((s,i)=>text(margin,y+i*(fs+6)*1.25,s,'font-size="'+(fs+6)+'" font-weight="700"')).join(''));
+  y+=(title.length-1)*(fs+6)*1.25+fs+13;
+  for(const message of [rows.length+' archived rows · '+arrowCaption()+' · protein locations from published studies',arrowMeaning()]){
+    const lines=figureLines(message,width-2*margin,fs);parts.push(block(margin,y,lines));y+=lines.length*lineHeight+8;
+  }
+  y+=fs+2;
+  const leftHeading=figureLines('CA1 sublayer and protein',side,fs),rightHeading=figureLines('Interneuron and protein',side,fs);
+  parts.push(block(left,y,leftHeading,'font-weight="700"'),block(right,y,rightHeading,'font-weight="700"'));y+=(Math.max(leftHeading.length,rightHeading.length)-1)*lineHeight+16;
   rows.forEach((p,i)=>{
-    const y=131+i*rowHeight;
-    const caSource=p.source.startsWith('CA1');
-    const ca=caSource?p.ligand:p.receptor,inh=caSource?p.receptor:p.ligand;
+    const caSource=p.source.startsWith('CA1'),ca=caSource?p.ligand:p.receptor,inh=caSource?p.receptor:p.ligand;
     const leftPop=caSource?p.source:p.target,rightPop=caSource?p.target:p.source;
     const c=reviewColor(p,caColor,inColor),mode=connectionMode(p);
     const rightTip=mode==='both'||(mode==='forward'&&caSource)||(mode==='reverse'&&!caSource);
     const leftTip=mode==='both'||(mode==='forward'&&!caSource)||(mode==='reverse'&&caSource);
-    const dashed=p.binding_status!=='direct'||mode==='none';
-    if(i%2===0)parts.push('<rect x="10" y="'+(y-9)+'" width="1160" height="106" fill="#f3f6f5"/>');
-    parts.push(text(20,y+12,pop(leftPop),'font-size="12"'),text(20,y+35,ca+((caSource?p.ligand_log2FC:p.receptor_log2FC)>0?' ↑':' ↓'),'font-size="'+(fs+2)+'" font-weight="700"'),text(20,y+60,shortLocations[ca],'font-size="11"'));
-    parts.push(text(875,y+12,pop(rightPop),'font-size="12"'),text(875,y+35,inh+((caSource?p.receptor_log2FC:p.ligand_log2FC)>0?' ↑':' ↓'),'font-size="'+(fs+2)+'" font-weight="700"'),text(875,y+60,shortLocations[inh],'font-size="11"'));
-    parts.push(text(590,y+11,bindingStatusLabels[p.binding_status],'text-anchor="middle" font-size="12" font-weight="700" fill="'+c+'"'));
-    const x1=342,x2=838,yy=y+35;
-    parts.push('<path d="M'+x1+' '+yy+'H'+x2+'" fill="none" stroke="'+c+'" stroke-width="'+(Number(value('ribbonWidth'))/35)+'"'+(dashed?' stroke-dasharray="7 5"':'')+(leftTip?' marker-start="url(#tip)"':'')+(rightTip?' marker-end="url(#tip)"':'')+'/>');
-    parts.push(text(590,y+62,value('arrowMode')==='synaptic'?p.synaptic_direction:value('arrowMode')==='resource'?p.ligand+' → '+p.receptor+' (archived)':p.corrected_pair,'text-anchor="middle" font-size="'+fs+'"'));
-    if(p.binding_status==='unverified')parts.push(text(590,y+82,'Direct partner relationship requires validation','text-anchor="middle" font-size="11" fill="#765b34"'));
-    if(p.binding_status==='indirect')parts.push(text(590,y+82,'SLIT/ROBO and netrin/DCC pathway crosstalk','text-anchor="middle" font-size="11"'));
+    const leftLines=figureLines(shortLocations[ca],side,fs),rightLines=figureLines(shortLocations[inh],side,fs);
+    const statusLines=figureLines(bindingStatusLabels[p.binding_status],centerWidth,fs);
+    const pairLines=figureLines(value('arrowMode')==='synaptic'?p.synaptic_direction:value('arrowMode')==='resource'?p.ligand+' → '+p.receptor+' (archived)':p.corrected_pair,centerWidth,fs);
+    const note=p.binding_status==='unverified'?'Direct partner relationship requires validation':p.binding_status==='indirect'?'SLIT/ROBO and netrin/DCC pathway crosstalk':'';
+    const noteLines=figureLines(note,centerWidth,fs);
+    const statusY=y+fs+3,arrowY=statusY+(statusLines.length-1)*lineHeight+fs+5;
+    const pairY=arrowY+fs+5,noteY=pairY+pairLines.length*lineHeight+2;
+    const geneY=y+2*fs+7,locationY=geneY+fs+4;
+    const endpointBottom=locationY+(Math.max(leftLines.length,rightLines.length)-1)*lineHeight;
+    const centerBottom=noteLines.length?noteY+(noteLines.length-1)*lineHeight:pairY+(pairLines.length-1)*lineHeight;
+    const rowHeight=Math.max(minRow,Math.ceil(Math.max(endpointBottom,centerBottom)-y+10));
+    if(i%2===0)parts.push('<rect x="8" y="'+(y-2)+'" width="'+(width-16)+'" height="'+(rowHeight-3)+'" fill="#f3f6f5"/>');
+    parts.push('<g class="binding-row" data-key="'+esc(ribbonKey(p))+'" data-row-height="'+rowHeight+'">');
+    parts.push(text(left,y+fs+3,pop(leftPop)),text(left,geneY,ca+((caSource?p.ligand_log2FC:p.receptor_log2FC)>0?' ↑':' ↓'),'font-size="'+(fs+2)+'" font-weight="700"'),block(left,locationY,leftLines));
+    parts.push(text(right,y+fs+3,pop(rightPop)),text(right,geneY,inh+((caSource?p.receptor_log2FC:p.ligand_log2FC)>0?' ↑':' ↓'),'font-size="'+(fs+2)+'" font-weight="700"'),block(right,locationY,rightLines));
+    parts.push(block(middle,statusY,statusLines,'text-anchor="middle" font-weight="700"'));
+    // Explicit marker colors also work when SVGs are opened outside a browser.
+    const marker='binding-tip-'+i;
+    parts.push('<defs><marker id="'+marker+'" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8z" fill="'+c+'"/></marker></defs>');
+    parts.push('<path d="M'+(centerLeft+12)+' '+arrowY+'H'+(centerLeft+centerWidth-12)+'" fill="none" stroke="'+c+'" stroke-width="'+(Number(value('ribbonWidth'))/35)+'"'+(p.binding_status!=='direct'||mode==='none'?' stroke-dasharray="7 5"':'')+(leftTip?' marker-start="url(#'+marker+')"':'')+(rightTip?' marker-end="url(#'+marker+')"':'')+'/>');
+    parts.push(block(middle,pairY,pairLines,'text-anchor="middle"'),block(middle,noteY,noteLines,'text-anchor="middle"'),'</g>');
+    y+=rowHeight;
   });
-  parts.push(text(20,height-12,'↑ / ↓ = cKO RNA versus WT. Reciprocal NRXN1–NLGN1 entries describe the same proposed excitatory orientation. All local contacts are predictions.','font-size="11"'));
-  if(!rows.length)parts.push(text(20,145,'No rows match the current filters.'));
-  return parts.join('')+'</g></svg>';
+  if(!rows.length){parts.push(text(margin,y+fs+6,'No rows match the current filters.'));y+=fs+26;}
+  const footer=figureLines('↑ / ↓ = cKO RNA versus WT. Reciprocal NRXN1–NLGN1 entries describe the same proposed excitatory orientation. All local contacts are predictions.',width-2*margin,fs);
+  parts.push(block(margin,y+fs+10,footer));
+  const height=Math.ceil(y+fs+10+(footer.length-1)*lineHeight+14);
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="'+width+'" height="'+height+'" viewBox="0 0 '+width+' '+height+'" role="img" aria-label="Binding evidence and reviewed synaptic roles"><rect width="100%" height="100%" fill="white"/><g font-family="Arial, sans-serif" font-size="'+fs+'" fill="#213b43">'+parts.join('')+'</g></svg>';
 }
