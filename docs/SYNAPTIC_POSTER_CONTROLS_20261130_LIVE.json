@@ -1,0 +1,180 @@
+{
+  "status": "PASS",
+  "date_utc": "2026-11-30T09:00:02.076Z",
+  "release": "atlas-v3.14.3-poster-circos-20261130",
+  "commit": "514b8430c5942495cd02e635cd18f06fb0130911",
+  "deployment": {
+    "run_id": 46385199773,
+    "url": "https://github.com/Ali-Mujahid/satb2_snRNA/actions/runs/46385199773",
+    "conclusion": "success"
+  },
+  "public_views": [
+    "https://ali-mujahid.github.io/satb2_snRNA/synaptic_evidence/#binding",
+    "https://ali-mujahid.github.io/satb2_snRNA/synaptic_evidence/#circos"
+  ],
+  "live_https_checksum_verified": true,
+  "versioned_zip_checksum_verified": true,
+  "browser": "Existing Chrome tab via CUA",
+  "checks": [
+    "Compact preset: 820 x 1448 px, 14 px text, all 14 frozen rows",
+    "620 px width reflows to 1485 px height with 14 px text unchanged",
+    "Ring thickness set to 28 px on all four rings; arrowhead length set to 36 px",
+    "Independent CA1 ring color changed to #246e91; source ribbon colors remained unchanged",
+    "Molecular mode: 14 ribbons / 15 explicit heads",
+    "Predicted synaptic mode: 2 heads / 12 unresolved tip-free ribbons",
+    "Archived resource mode: 14 forward ribbons / 14 heads",
+    "Keyboard Enter isolates one ribbon and matching evidence; Reset restores all 14 rows and defaults",
+    "Live binding/circos SVGs exactly match renderers using their downloaded JSON settings",
+    "Both downloaded JSON evidence arrays equal all frozen pairRoles records",
+    "Live SVG, PNG and PDF downloads succeed for both views; full binding TSV contains 14 rows",
+    "PDFs parse as one page, preserve layout and pass native-size roundtrip visual review",
+    "No live browser console errors or warnings observed"
+  ],
+  "exports": [
+    {
+      "file": "SATB2_binding (1).svg",
+      "bytes": 16235,
+      "sha256": "26ac5c428634fddd28810470a2d164db8db4442a1b2e11d3724314fe057ae983"
+    },
+    {
+      "file": "SATB2_binding.png",
+      "bytes": 732146,
+      "sha256": "2ee30d7bc980bc4ded9943b8c5bb5f2a1b412904f520aadbc3884f8b14272f63",
+      "width": 1640,
+      "height": 2896
+    },
+    {
+      "file": "SATB2_binding (1).pdf",
+      "bytes": 543899,
+      "sha256": "d09b91238b47f53ca37e88fabc7c1bcd59fba2f19f8be6b1985b4ce9f785917a",
+      "pages": 1,
+      "page_points": {
+        "width": 820,
+        "height": 1448
+      },
+      "roundtrip_render_inspected": true
+    },
+    {
+      "file": "SATB2_binding.tsv",
+      "bytes": 17674,
+      "sha256": "bd602e723ca73a8f252cf1bdb05d0e3fbbfe711ffbca49852fa0959a74389ee3"
+    },
+    {
+      "file": "SATB2_binding.json",
+      "bytes": 39583,
+      "sha256": "3e25515b5fefe75fc9767fa34f25be146bb26de1d5ef11d4db68be4f21931c15",
+      "view": "binding",
+      "rows": 14,
+      "settings": {
+        "endpoint": "hits",
+        "panel": "hits",
+        "layer": "",
+        "partner": "",
+        "direction": "",
+        "fraction": "FASS",
+        "species": "10090",
+        "region": "Hippocampus",
+        "resource": "",
+        "matchCount": "",
+        "bindingStatus": "",
+        "arrowMode": "molecular",
+        "assay": false,
+        "oneRibbon": "",
+        "filter": "",
+        "style": "tile",
+        "low": "#276391",
+        "high": "#ae3f28",
+        "fontsize": "14",
+        "bindingWidth": "820",
+        "bindingRowHeight": "84",
+        "dotsize": "9",
+        "spacing": "30",
+        "values": true,
+        "caColor": "#187c78",
+        "inColor": "#934c89",
+        "uncertainColor": "#7f8b90",
+        "screenColor": "#9b742c",
+        "ribbonWidth": "80",
+        "ribbonOpacity": "70",
+        "circosArrowSize": "24",
+        "ringWidth": "8",
+        "caRingColor": "#187c78",
+        "inRingColor": "#934c89",
+        "geneLabels": true
+      }
+    },
+    {
+      "file": "SATB2_circos (3).svg",
+      "bytes": 21859,
+      "sha256": "5ebb0e7d67084ec95bdb77afa1eacac3d9cca1a24252b37676bc1966b4627271"
+    },
+    {
+      "file": "SATB2_circos (3).png",
+      "bytes": 523756,
+      "sha256": "04537b3cbf8c411f01c7a7285ff47a6a0ee7949a8da82c50b40a7dd659c18bd9",
+      "width": 1920,
+      "height": 1266
+    },
+    {
+      "file": "SATB2_circos.pdf",
+      "bytes": 378503,
+      "sha256": "55940476ec19d8adead5ae92a4afa4a82f158e26326593e540f9e5afcd1026aa",
+      "pages": 1,
+      "page_points": {
+        "width": 960,
+        "height": 633
+      },
+      "roundtrip_render_inspected": true
+    },
+    {
+      "file": "SATB2_circos.json",
+      "bytes": 39583,
+      "sha256": "d2322092757375e8d04cb1ed92e9ca7cce021fc88e4e1814e1487e124138a7c0",
+      "view": "circos",
+      "rows": 14,
+      "settings": {
+        "endpoint": "hits",
+        "panel": "hits",
+        "layer": "",
+        "partner": "",
+        "direction": "",
+        "fraction": "FASS",
+        "species": "10090",
+        "region": "Hippocampus",
+        "resource": "",
+        "matchCount": "",
+        "bindingStatus": "",
+        "arrowMode": "molecular",
+        "assay": false,
+        "oneRibbon": "",
+        "filter": "",
+        "style": "tile",
+        "low": "#276391",
+        "high": "#ae3f28",
+        "fontsize": "14",
+        "bindingWidth": "820",
+        "bindingRowHeight": "84",
+        "dotsize": "9",
+        "spacing": "30",
+        "values": true,
+        "caColor": "#187c78",
+        "inColor": "#934c89",
+        "uncertainColor": "#7f8b90",
+        "screenColor": "#9b742c",
+        "ribbonWidth": "80",
+        "ribbonOpacity": "70",
+        "circosArrowSize": "36",
+        "ringWidth": "28",
+        "caRingColor": "#246e91",
+        "inRingColor": "#934c89",
+        "geneLabels": true
+      }
+    }
+  ],
+  "limitations": [
+    "SVG remains vector; PDF and PNG retain the existing 2x raster pipeline.",
+    "Browser connector download-event callbacks timed out although downloads succeeded; files were verified in the local Downloads directory.",
+    "Arbitrary custom colors and every browser/OS combination were not exhaustively tested.",
+    "No local-file browser route, localhost server or alternate browser bypass was used."
+  ]
+}
