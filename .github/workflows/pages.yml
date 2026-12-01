@@ -56,6 +56,8 @@ jobs:
           node tests/ca1_layer_volcano.cjs
           node tests/ca1_volcano_lr_size.cjs
           node tests/inhibitory_lr_volcano.cjs
+          node tests/compact_inhibitory_controls.cjs
+          node tests/enrichment_bars.cjs
           node tests/synaptic_binding_audit.cjs
           node tests/synaptic_figure_controls.cjs
           node tests/grm1_isoforms.cjs
