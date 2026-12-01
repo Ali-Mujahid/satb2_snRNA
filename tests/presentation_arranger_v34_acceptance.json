@@ -24,7 +24,7 @@
     "Visible Restore original button recovers every exact coordinate and clears current-scope transforms",
     "Every preset, nudge, click, export and settings import preserves source measurements, labels, DE rows and matched fits"
   ],
-  "app_sha256": "14f14e5a84db41f24d3b0d2c7775a19b158428984edc75a31237202448cac69b",
-  "html_sha256": "48f00122846cfa949a267469fafd5c69f06405ca6e786f3fbb4712f2f229d515",
-  "geometry_sha256": "111e881e368e55e91f7141b809782d7bb58c9d854eb4eec08341693807914b45"
+  "app_sha256": "14d8cbe276f18d05e0a132832a76d7308078575ec85a221ba1e6462fcf6f80db",
+  "html_sha256": "63af408bedc904534fff7257cc7eb97afaab2cf819797f31ccf3f1584ce024f6",
+  "geometry_sha256": "92deccd87027992d1f4ecbbb0922d3ddcea3ac5b3280af63fb4eb9debb5c7a7d"
 }

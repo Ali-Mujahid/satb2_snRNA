@@ -1,7 +1,7 @@
 {
   "status": "PASS",
   "scope": "ACTUAL_PRIVATE_HANDLER_VM_BINDINGS_NO_BROWSER_NO_SCIENTIFIC_CHANGES",
-  "checks": 18,
+  "checks": 19,
   "check_names": [
     "Every new plot-binding control exists exactly once in actual HTML",
     "Reverse button reverses displayed genes and switches to editable selection order",
@@ -19,8 +19,9 @@
     "Automatic gene checkbox uses actual handler",
     "Expression resolution handler activates cluster mode",
     "Nucleus mode normalizes unsupported summary metric without inventing individual detection fractions",
+    "Point opacity and draw-order controls update state without changing expression data",
     "Manual expression ranges, zero color, categorical palette and row-label mode are wired",
     "Every display-handler operation preserves source annotations, coordinates, exact DE members and fit IDs"
   ],
-  "app_sha256": "14f14e5a84db41f24d3b0d2c7775a19b158428984edc75a31237202448cac69b"
+  "app_sha256": "5c1e63973468182ceadda660a0e18b6b4db8d48e87911a58297ec695eab7fa76"
 }

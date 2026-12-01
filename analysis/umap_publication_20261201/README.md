@@ -1,0 +1,68 @@
+# Publication UMAP controls
+
+Display/export work only. Existing coordinate, count, annotation, membership and
+DESeq2 payloads are preserved. No embedding or statistical model is refitted.
+
+## Evidence and figure specification
+
+- Input: the main atlas's hash-verified `coordinates_shard` for each selected tool,
+  branch and population; exact nucleus IDs and the existing display exclusions.
+- Original Seurat full cohort: 27,703 CA1/ProS nuclei and 8,911 inhibitory nuclei.
+- Seurat inhibitory views: 20 original parent clusters, or 22 displayed categories
+  when the existing C6 parent is split into its three saved subgroups.
+- Coordinate meaning: an existing Harmony/unintegrated embedding, never spatial
+  or anatomical coordinates. CA1 C8 remains separate as CA1–prosubiculum.
+- Figure form: one mark per selected nucleus, natural cluster-ID order in the
+  key, optional editable ID/name labels, optional axes, quiet white background.
+- Dimensions: default 178 × 120 mm plot region; a legend adds space. Type defaults
+  to 8.5 pt for cluster labels and 8 pt for the key. Mark diameter is independent
+  of physical figure size. No sample-size-based thinning is performed.
+- SVG: vector circles/squares and live text, with source fingerprint, coordinate
+  hash, exact category colors, layout notice and export settings in metadata.
+- PNG: rendered directly from the same nucleus scene at 300, 600 or 1,200 dpi;
+  correct pHYs resolution metadata. Explicit 100-megapixel / 16,000-edge guard;
+  SVG remains available for larger figures. No screen-canvas enlargement.
+- Exact saved figure color preset: swatches extracted from
+  `analysis/seurat_cell_hierarchy/cell-hierarchy.svg`; see `figure_palette.json`
+  for its checksum and all hex values. Those Seurat IDs are never transferred to
+  Scanpy. Existing category colors remain a separate selectable scheme.
+- Figure-name preset reuses that saved figure's display names, including
+  expression-enriched / mixed / unresolved qualifiers. This is a display alias,
+  not a new annotation. Original labels remain in the source metadata/key.
+
+## Compact and custom organization
+
+The new inhibitory 85% button moves cluster centers 15% closer while retaining
+the internal shape and all nuclei. The existing packing, rotation, reflection,
+manual translation and reset controls remain available. C6 subgroups can be
+positioned individually in their own display scope. Every altered exported
+layout carries a visible notice and its full transformation in SVG metadata.
+Only original geometry is suitable for interpreting UMAP distances. Compact
+islands may overlap, and packing cannot establish biological neighbors.
+
+## Controls and downloads
+
+The card above the UMAPs controls physical size, dpi, nucleus diameter, shape,
+opacity, tool visibility, label font/color/halo, legend position/columns/font,
+title, transparency, plot border and export frame. A selected cluster's color,
+UMAP-only name and label offset can be edited without changing cell-type keys.
+The exact color key and complete settings are downloadable. SVG and PNG buttons
+sit beside each UMAP's existing PDF button.
+
+Entry views: `?view=publication-ca1`, `?view=publication-inhibitory`, and
+`?view=publication-inhibitory-c6`.
+
+## Verification
+
+`node tests/umap_publication.cjs` uses actual saved local data to verify complete
+SVG nucleus counts, IDs, exact colors, editable escaped text, independent physical
+type/mark size, WT/cKO frame agreement, source recovery after compaction and
+unchanged coordinate objects. Existing display, C6, arranger and fit-semantics
+regressions are retained. The projection regression now uses the configurable
+aspect ratio rather than a hard-coded 430-pixel height. The arranger's visibility
+assertion applies to the arranger itself, allowing the separate export card's
+advanced controls to collapse.
+
+Actual SVGs are rendered with librsvg/Sharp and inspected at final display size,
+including a grayscale inhibitory view. Live browser controls and downloads are
+checked separately after deployment.

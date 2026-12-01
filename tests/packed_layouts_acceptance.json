@@ -27,7 +27,7 @@
       "population": "allcells",
       "n_nuclei": 107747,
       "n_clusters": 26,
-      "elapsed_ms": 498,
+      "elapsed_ms": 497,
       "source_span": 29.087031000000003,
       "display_span": 44.70952130009168,
       "gap": 0.24433106040000002
@@ -37,7 +37,7 @@
       "population": "Excitatory",
       "n_nuclei": 60908,
       "n_clusters": 19,
-      "elapsed_ms": 300,
+      "elapsed_ms": 292,
       "source_span": 27.187787,
       "display_span": 51.192571725072085,
       "gap": 0.22837741079999999
@@ -47,7 +47,7 @@
       "population": "CA1_ProS",
       "n_nuclei": 27703,
       "n_clusters": 9,
-      "elapsed_ms": 144,
+      "elapsed_ms": 126,
       "source_span": 17.178741,
       "display_span": 35.25884325601782,
       "gap": 0.1443014244
@@ -57,7 +57,7 @@
       "population": "Inhibitory",
       "n_nuclei": 8911,
       "n_clusters": 17,
-      "elapsed_ms": 45,
+      "elapsed_ms": 41,
       "source_span": 33.056360999999995,
       "display_span": 32.19380533634705,
       "gap": 0.2776734324
@@ -67,7 +67,7 @@
       "population": "allcells",
       "n_nuclei": 107747,
       "n_clusters": 29,
-      "elapsed_ms": 505,
+      "elapsed_ms": 462,
       "source_span": 29.3194742202759,
       "display_span": 53.54264133272324,
       "gap": 0.24628358345031756
@@ -77,7 +77,7 @@
       "population": "Excitatory",
       "n_nuclei": 60908,
       "n_clusters": 23,
-      "elapsed_ms": 319,
+      "elapsed_ms": 296,
       "source_span": 26.85872840881349,
       "display_span": 57.683588507494505,
       "gap": 0.2256133186340333
@@ -87,7 +87,7 @@
       "population": "CA1_ProS",
       "n_nuclei": 27703,
       "n_clusters": 11,
-      "elapsed_ms": 136,
+      "elapsed_ms": 129,
       "source_span": 16.13583612442016,
       "display_span": 38.364113671385496,
       "gap": 0.13554102344512933
@@ -97,7 +97,7 @@
       "population": "Inhibitory",
       "n_nuclei": 8911,
       "n_clusters": 20,
-      "elapsed_ms": 46,
+      "elapsed_ms": 41,
       "source_span": 25.9340744018554,
       "display_span": 27.983568111793943,
       "gap": 0.21784622497558537,
@@ -105,5 +105,5 @@
       "C4_nearest_center_distance_packed": 2.8682917986703855
     }
   ],
-  "helper_sha256": "111e881e368e55e91f7141b809782d7bb58c9d854eb4eec08341693807914b45"
+  "helper_sha256": "92deccd87027992d1f4ecbbb0922d3ddcea3ac5b3280af63fb4eb9debb5c7a7d"
 }

@@ -1,0 +1,8 @@
+JS syntax: PASS
+SVG/PNG actual data: PASS
+Site data identity: PASS
+Marker extensions: PASS
+C6: PASS
+UMAP projection: PASS
+Visible arranger: PASS
+Existing saved model semantics: PASS

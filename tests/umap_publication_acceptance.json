@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "source": "Existing local source-bound coordinate payloads; no model fits",
+  "receipts": [
+    {
+      "population": "CA1_ProS",
+      "annotation": "cluster_id",
+      "nuclei": 27703,
+      "categories": 11,
+      "WT": 14984,
+      "cKO": 12719,
+      "SVG_bytes": 3371860,
+      "coordinate_payload_unchanged": true,
+      "all_selected_nuclei_vector_marks": true,
+      "figure_colors_exact": true,
+      "PNG_1200dpi": {
+        "width": 8409,
+        "height": 8249,
+        "scale": 12.5
+      },
+      "SVG_sha256": "c8e07fd9438b7d03d8b7487be614c82601c9e9e2b2c7455562d1af6faba187e8"
+    },
+    {
+      "population": "Inhibitory",
+      "annotation": "cluster_id",
+      "nuclei": 8911,
+      "categories": 20,
+      "WT": 4464,
+      "cKO": 4447,
+      "SVG_bytes": 1100195,
+      "coordinate_payload_unchanged": true,
+      "all_selected_nuclei_vector_marks": true,
+      "figure_colors_exact": true,
+      "PNG_1200dpi": {
+        "width": 8409,
+        "height": 9929,
+        "scale": 12.5
+      },
+      "SVG_sha256": "8f62e8d874a5dc6561c7dedb5fbe0ee02221a4ba4d7cd829be054aca42e49530"
+    },
+    {
+      "population": "Inhibitory",
+      "annotation": "c6_program",
+      "nuclei": 8911,
+      "categories": 22,
+      "WT": 4464,
+      "cKO": 4447,
+      "SVG_bytes": 1102343,
+      "coordinate_payload_unchanged": true,
+      "all_selected_nuclei_vector_marks": true,
+      "figure_colors_exact": true,
+      "PNG_1200dpi": {
+        "width": 8409,
+        "height": 10189,
+        "scale": 12.5
+      },
+      "SVG_sha256": "72c7278ed290bca89d7402e292908483dcb2818dae1ed03fc179c15c11bd05b4"
+    }
+  ]
+}

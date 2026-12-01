@@ -39,9 +39,9 @@
     "Display-coordinate CSV includes original coordinates and a nonspatial marker",
     "Marker CSV discloses custom glyph appearance while preserving source expression values"
   ],
-  "app_sha256": "812a4dfdedf298db4e7fcc86662989f9d53e797be7311e8e4cce03e2a5fb6edd",
+  "app_sha256": "765f8cff62e2cbe7443855ca27c86219ed52443a807025e67db4fa32a97aff49",
   "helper_sha256": {
-    "presentation_layouts.js": "111e881e368e55e91f7141b809782d7bb58c9d854eb4eec08341693807914b45",
+    "presentation_layouts.js": "92deccd87027992d1f4ecbbb0922d3ddcea3ac5b3280af63fb4eb9debb5c7a7d",
     "marker_styling.js": "be29e9a06d81eaef0d08eee793e4445f9bd32e91677b42dcde5bd262ef5a4bf6"
   }
 }
