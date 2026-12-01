@@ -4,7 +4,7 @@ const data={id:'reported-enrichment-20261201-v1',provenance:'Reported adjusted P
  groups:[
   {id:'ca1_up',population:'Shared CA1',title:'Shared CA1 · upregulated DEGs',direction:'up',color:'#347e7a',background:'Common FDR-eligible pooled background: 13,126 genes; full eligible term families and BH correction, as reported.'},
   {id:'ca1_down',population:'Shared CA1',title:'Shared CA1 · downregulated DEGs',direction:'down',color:'#76558d',background:'Common FDR-eligible pooled background: 13,126 genes; full eligible term families and BH correction, as reported.'},
-  {id:'in_c6',population:'Inhibitory C6',title:'Inhibitory C6 · downregulated DEGs',direction:'down',color:'#76558d',background:'Exploratory ORA using a reconstructed expressed-gene background. Original tested universe unavailable; background sensitivity only.'}
+  {id:'in_c6',population:'Inhibitory C6',title:'Inhibitory C6 · downregulated DEGs (exploratory)',direction:'down',color:'#76558d',background:'Exploratory ORA using a reconstructed expressed-gene background. Original tested universe unavailable; background sensitivity only.'}
  ],
  rows:[
   {id:'ca1_up_adhesion',group:'ca1_up',resource:'SynGO',term:'Synapse adhesion',hits:10,adjusted_p:2.18e-6,reported_q:'2.18 × 10^-6'},
