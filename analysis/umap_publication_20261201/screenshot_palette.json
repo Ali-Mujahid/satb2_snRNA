@@ -1,0 +1,287 @@
+{
+  "CA1_ProS": {
+    "1": "#3288bd",
+    "2": "#d53e4f",
+    "3": "#d53e4f",
+    "4": "#fdae61",
+    "5": "#3288bd",
+    "6": "#fdae61",
+    "7": "#fdae61",
+    "8": "#d53e4f",
+    "9": "#fdae61",
+    "10": "#fdae61",
+    "11": "#e6f598"
+  },
+  "Inhibitory": {
+    "1": "#d54700",
+    "2": "#ff7d78",
+    "3": "#ffa841",
+    "4": "#ffd400",
+    "5": "#a8a63f",
+    "6.0": "#00a678",
+    "6.1": "#2ffa01",
+    "6.2": "#a6faa8",
+    "7": "#3ea8a8",
+    "8": "#77aad6",
+    "9": "#787dd6",
+    "10": "#ac54ff",
+    "11": "#ab2fd6",
+    "12": "#7a1a78",
+    "13": "#ffd6ff",
+    "14": "#ab7da8",
+    "15": "#ff33a8",
+    "16": "#d62ba8",
+    "17": "#ff4f78",
+    "18": "#d62140",
+    "19": "#d62ba8",
+    "20": "#7a1042",
+    "6": "#00a678"
+  },
+  "CA1_layer_colors": {
+    "Deep-associated": "#3288bd",
+    "Superficial-associated": "#d53e4f",
+    "Mixed / weak": "#fdae61",
+    "Unassigned / conflict": "#e6f598"
+  },
+  "screenshots": {
+    "Inhibitory": {
+      "file": "Screenshot 2026-11-22 at 1.50.06\u202fPM.png",
+      "sha256": "517b8afaa905f1bed6302693d87e4ee74e12d5ca99a2800e574c16fcdf4ac496"
+    },
+    "CA1_ProS": {
+      "file": "Screenshot 2026-11-14 at 1.24.59\u202fPM.png",
+      "sha256": "9a8f074d8d7246bf61e07b1e70aedbd4ee99c982c3d33207a59cc1aee29786e0"
+    }
+  },
+  "method": "Modal legend swatch RGB after ICC-profile conversion to sRGB. No color values inferred from RNA measurements.",
+  "inhibitory_swatch_rectangles": [
+    {
+      "cluster": "1",
+      "hex": "#d54700",
+      "rectangle_xyxy": [
+        712,
+        238,
+        721,
+        243
+      ]
+    },
+    {
+      "cluster": "2",
+      "hex": "#ff7d78",
+      "rectangle_xyxy": [
+        712,
+        259,
+        721,
+        264
+      ]
+    },
+    {
+      "cluster": "3",
+      "hex": "#ffa841",
+      "rectangle_xyxy": [
+        712,
+        280,
+        721,
+        285
+      ]
+    },
+    {
+      "cluster": "4",
+      "hex": "#ffd400",
+      "rectangle_xyxy": [
+        712,
+        301,
+        721,
+        306
+      ]
+    },
+    {
+      "cluster": "5",
+      "hex": "#a8a63f",
+      "rectangle_xyxy": [
+        712,
+        322,
+        721,
+        327
+      ]
+    },
+    {
+      "cluster": "6.0",
+      "hex": "#00a678",
+      "rectangle_xyxy": [
+        712,
+        343,
+        721,
+        348
+      ]
+    },
+    {
+      "cluster": "6.1",
+      "hex": "#2ffa01",
+      "rectangle_xyxy": [
+        712,
+        363,
+        721,
+        368
+      ]
+    },
+    {
+      "cluster": "6.2",
+      "hex": "#a6faa8",
+      "rectangle_xyxy": [
+        712,
+        384,
+        721,
+        389
+      ]
+    },
+    {
+      "cluster": "7",
+      "hex": "#3ea8a8",
+      "rectangle_xyxy": [
+        712,
+        404,
+        721,
+        409
+      ]
+    },
+    {
+      "cluster": "8",
+      "hex": "#77aad6",
+      "rectangle_xyxy": [
+        712,
+        425,
+        721,
+        430
+      ]
+    },
+    {
+      "cluster": "9",
+      "hex": "#787dd6",
+      "rectangle_xyxy": [
+        712,
+        445,
+        721,
+        450
+      ]
+    },
+    {
+      "cluster": "10",
+      "hex": "#ac54ff",
+      "rectangle_xyxy": [
+        712,
+        467,
+        721,
+        472
+      ]
+    },
+    {
+      "cluster": "11",
+      "hex": "#ab2fd6",
+      "rectangle_xyxy": [
+        712,
+        487,
+        721,
+        492
+      ]
+    },
+    {
+      "cluster": "12",
+      "hex": "#7a1a78",
+      "rectangle_xyxy": [
+        712,
+        507,
+        721,
+        512
+      ]
+    },
+    {
+      "cluster": "13",
+      "hex": "#ffd6ff",
+      "rectangle_xyxy": [
+        712,
+        528,
+        721,
+        533
+      ]
+    },
+    {
+      "cluster": "14",
+      "hex": "#ab7da8",
+      "rectangle_xyxy": [
+        712,
+        550,
+        721,
+        555
+      ]
+    },
+    {
+      "cluster": "15",
+      "hex": "#ff33a8",
+      "rectangle_xyxy": [
+        712,
+        570,
+        721,
+        575
+      ]
+    },
+    {
+      "cluster": "16",
+      "hex": "#d62ba8",
+      "rectangle_xyxy": [
+        712,
+        592,
+        721,
+        597
+      ]
+    },
+    {
+      "cluster": "17",
+      "hex": "#ff4f78",
+      "rectangle_xyxy": [
+        712,
+        614,
+        721,
+        619
+      ]
+    },
+    {
+      "cluster": "18",
+      "hex": "#d62140",
+      "rectangle_xyxy": [
+        712,
+        634,
+        721,
+        639
+      ]
+    },
+    {
+      "cluster": "19",
+      "hex": "#d62ba8",
+      "rectangle_xyxy": [
+        712,
+        656,
+        721,
+        661
+      ]
+    },
+    {
+      "cluster": "20",
+      "hex": "#7a1042",
+      "rectangle_xyxy": [
+        712,
+        676,
+        721,
+        681
+      ]
+    }
+  ],
+  "CA1_legend_rectangle_xyxy": [
+    1450,
+    1594,
+    1975,
+    1631
+  ],
+  "CA1_C8_note": "The reference screenshot used the same red for C8 as C2/C3. C8 keeps its revised CA1\u2013prosubiculum display label and separate legend entry; color reuse does not merge identities.",
+  "IN_C6_parent_note": "The unsplit C6 parent uses the C6.0 teal swatch; its subgroups retain their individual screenshot colors."
+}

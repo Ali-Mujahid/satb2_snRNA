@@ -1,44 +1,44 @@
 {
-  "source": "analysis/seurat_cell_hierarchy/cell-hierarchy.svg",
-  "sha256": "0ceff774fcff932bde9a1cbac940a016fa2505e7d097728a292458f938d69edb",
-  "scope": "Exact saved figure swatch colors; Seurat cluster IDs only. Scanpy uses its existing palette. No identity assignments are transferred between tools.",
+  "source": "analysis/umap_publication_20261201/screenshot_palette.json",
+  "sha256": "719e3ce59cb6efa7137b3b87c10447b591936f58701f16ea9096c33fca28d1bb",
+  "scope": "Screenshot-matched colors, standardized to sRGB from the embedded display profile. Seurat original-full cluster IDs only; no annotation or membership changes.",
   "CA1_ProS": {
-    "2": "#d95c81",
-    "3": "#a73568",
-    "1": "#287db9",
-    "5": "#4ca5b9",
-    "4": "#439c6c",
-    "6": "#788b42",
-    "7": "#ce8c58",
-    "9": "#5d8e88",
-    "10": "#598a4c",
-    "8": "#9154c2",
-    "11": "#9d856c"
+    "1": "#3288bd",
+    "2": "#d53e4f",
+    "3": "#d53e4f",
+    "4": "#fdae61",
+    "5": "#3288bd",
+    "6": "#fdae61",
+    "7": "#fdae61",
+    "8": "#d53e4f",
+    "9": "#fdae61",
+    "10": "#fdae61",
+    "11": "#e6f598"
   },
   "Inhibitory": {
-    "6": "#7f688e",
-    "1": "#1a6b98",
-    "2": "#dd6f25",
-    "3": "#899d2c",
-    "4": "#9759ac",
-    "5": "#0c918c",
-    "6.0": "#c44966",
-    "6.1": "#6474bb",
-    "6.2": "#7a941a",
-    "7": "#ae688a",
-    "8": "#a6703e",
-    "9": "#3b9ac7",
-    "10": "#c94a34",
-    "11": "#65793b",
-    "12": "#594c96",
-    "13": "#c56698",
-    "14": "#966c15",
-    "15": "#209e76",
-    "16": "#9d3d73",
-    "17": "#586d82",
-    "18": "#d89222",
-    "19": "#326bb5",
-    "20": "#884a36"
+    "1": "#d54700",
+    "2": "#ff7d78",
+    "3": "#ffa841",
+    "4": "#ffd400",
+    "5": "#a8a63f",
+    "6.0": "#00a678",
+    "6.1": "#2ffa01",
+    "6.2": "#a6faa8",
+    "7": "#3ea8a8",
+    "8": "#77aad6",
+    "9": "#787dd6",
+    "10": "#ac54ff",
+    "11": "#ab2fd6",
+    "12": "#7a1a78",
+    "13": "#ffd6ff",
+    "14": "#ab7da8",
+    "15": "#ff33a8",
+    "16": "#d62ba8",
+    "17": "#ff4f78",
+    "18": "#d62140",
+    "19": "#d62ba8",
+    "20": "#7a1042",
+    "6": "#00a678"
   },
   "labels": {
     "CA1_ProS": {
@@ -79,5 +79,15 @@
       "20": "GABA-like / myeloid RNA (mixed)",
       "6": "Sst-reference \u00b7 mixed; C6 subgroups available"
     }
+  },
+  "labels_source": {
+    "path": "analysis/seurat_cell_hierarchy/cell-hierarchy.svg",
+    "sha256": "0ceff774fcff932bde9a1cbac940a016fa2505e7d097728a292458f938d69edb"
+  },
+  "CA1_layer_colors": {
+    "Deep-associated": "#3288bd",
+    "Superficial-associated": "#d53e4f",
+    "Mixed / weak": "#fdae61",
+    "Unassigned / conflict": "#e6f598"
   }
 }

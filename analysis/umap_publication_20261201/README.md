@@ -22,13 +22,22 @@ DESeq2 payloads are preserved. No embedding or statistical model is refitted.
 - PNG: rendered directly from the same nucleus scene at 300, 600 or 1,200 dpi;
   correct pHYs resolution metadata. Explicit 100-megapixel / 16,000-edge guard;
   SVG remains available for larger figures. No screen-canvas enlargement.
-- Exact saved figure color preset: swatches extracted from
-  `analysis/seurat_cell_hierarchy/cell-hierarchy.svg`; see `figure_palette.json`
-  for its checksum and all hex values. Those Seurat IDs are never transferred to
-  Scanpy. Existing category colors remain a separate selectable scheme.
-- Figure-name preset reuses that saved figure's display names, including
+- Screenshot-matched color preset: the user's CA1 layer-view screenshot from
+  14 November and inhibitory re-annotation screenshot from 22 November. Colors
+  were read from solid legend swatches after converting their embedded display
+  profiles to sRGB. `screenshot_palette.json` records input hashes, sampled
+  rectangles and every hex value. The original screenshots are not uploaded.
+  Seurat IDs are never transferred to Scanpy.
+- CA1: deep blue `#3288bd`, superficial red `#d53e4f`, mixed orange `#fdae61`,
+  unassigned/conflict `#e6f598`. As in the supplied screenshot, C8 also uses red,
+  but retains its separate revised CA1–prosubiculum label and category; color
+  reuse does not merge identities or change any saved fit.
+- IN: C1 orange, C2 pink, C6.0 teal, C6.1 bright green, C6.2 pale green, with
+  all other cluster swatches preserved from the screenshot. The unsplit C6
+  parent uses the C6.0 teal swatch.
+- Figure-name preset reuses existing display names, including
   expression-enriched / mixed / unresolved qualifiers. This is a display alias,
-  not a new annotation. Original labels remain in the source metadata/key.
+  not a new annotation. Original labels remain in source metadata/key.
 
 ## Compact and custom organization
 

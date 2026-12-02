@@ -20,7 +20,7 @@
     if(state.umapColorPreset==='figure'&&tool==='seurat'&&state.branch==='original_full'){
       const palette=global.SATB2_UMAP_FIGURE_PALETTE;
       if(['cluster_id','c6_program'].includes(state.annotation)&&palette?.[state.population]?.[id])return palette[state.population][id];
-      if(state.population==='CA1_ProS'&&state.annotation==='layer_program_label')return isSeuratCA1C8(tool,n)?palette.CA1_ProS['8']:/^Superficial-associated/.test(val)?'#d95c81':/^Deep-associated/.test(val)?'#287db9':'#9ca6ad';
+      if(state.population==='CA1_ProS'&&state.annotation==='layer_program_label')return isSeuratCA1C8(tool,n)?palette.CA1_ProS['8']:/^Superficial-associated/.test(val)?'#d53e4f':/^Deep-associated/.test(val)?'#3288bd':/conflict|not assigned/i.test(val)?'#e6f598':'#fdae61';
     }
     return categoricalColor(val);
   }
@@ -785,7 +785,7 @@
     if(document.activeElement!==$('pub-edit-label'))$('pub-edit-label').value=umapClusterText(tool,id,'label');
     for(const axis of ['x','y'])if(document.activeElement!==$('pub-label-d'+axis))$('pub-label-d'+axis).value=state.umapLabelOffsets?.[key]?.['d'+axis]||0;
     $('pub-figure-labels').textContent=state.umapPresetLabels?'Use source reference labels':'Use saved figure labels';
-    $('pub-edit-status').textContent=state.umapColorPreset==='figure'?'Saved hierarchy swatches are active for Seurat original-full cluster/layer views; Scanpy retains its own palette. Custom colors override a saved swatch.':'Atlas category colors are active. Individual cluster overrides are kept.';
+    $('pub-edit-status').textContent=state.umapColorPreset==='figure'?'Screenshot colors are active for Seurat original-full cluster/layer views; Scanpy retains its own palette. Custom colors override a screenshot swatch.':'Atlas category colors are active. Individual cluster overrides are kept.';
     $('pub-in-compact').disabled=state.population!=='Inhibitory';
     try {const scene=umapPublicationScene(state.umapTools==='scanpy'?'scanpy':'seurat'),p=global.SATB2_UMAP_PUBLICATION.compose(scene,o),dims=global.SATB2_UMAP_PUBLICATION.pngDimensions(p);$('pub-export-status').textContent=`Figure including key: ${p.widthMM.toFixed(1)} × ${p.heightMM.toFixed(1)} mm · PNG ${dims.width.toLocaleString()} × ${dims.height.toLocaleString()} pixels · ${o.dpi} dpi. SVG scales without pixelation. ${p.points.length.toLocaleString()} vector nucleus marks.`;}catch(err){$('pub-export-status').textContent=err.message;}
   }
