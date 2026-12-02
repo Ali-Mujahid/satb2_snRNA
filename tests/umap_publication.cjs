@@ -30,7 +30,7 @@ async function actual(population,annotation,expected){
 }
 (async()=>{
   const palette=SATB2_UMAP_FIGURE_PALETTE;assert.equal(digest(fs.readFileSync(palette.source)),palette.sha256);
-  assert.equal(palette.CA1_ProS['1'],'#3288bd');assert.equal(palette.CA1_ProS['2'],'#d53e4f');assert.equal(palette.Inhibitory['1'],'#d54700');assert.equal(palette.Inhibitory['2'],'#ff7d78');assert.equal(palette.Inhibitory['6.0'],'#00a678');
+  assert.equal(palette.CA1_ProS['1'],'#3387bd');assert.equal(palette.CA1_ProS['2'],'#d63c4f');assert.equal(palette.CA1_ProS['8'],'#8c40b0');assert.equal(palette.Inhibitory['1'],'#d54700');assert.equal(palette.Inhibitory['2'],'#ff7d78');assert.equal(palette.Inhibitory['6.0'],'#00a678');
   await actual('CA1_ProS','cluster_id',27703);await actual('Inhibitory','cluster_id',8911);await actual('Inhibitory','c6_program',8911);
   const fixture={title:'Escaped <UMAP>',subtitle:'WT & cKO',points:[{x:1,y:2,color:'#123456',clusterId:'A',nucleusId:'id<1',clusterText:'long editable label',sourceX:1,sourceY:2}],frame:{xmin:0,xmax:2,ymin:0,ymax:4},size:1.2,opacity:.85,showLabels:true,legend:[{label:'A & B',color:'#123456'}],notice:'Original coordinates',metadata:{source_coordinates_modified:false}};
   assert(!U.svg(U.compose(fixture,{transparent:true}),fixture).includes('width="100%"'));

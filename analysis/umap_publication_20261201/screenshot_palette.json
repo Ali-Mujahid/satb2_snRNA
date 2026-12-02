@@ -1,16 +1,16 @@
 {
   "CA1_ProS": {
-    "1": "#3288bd",
-    "2": "#d53e4f",
-    "3": "#d53e4f",
-    "4": "#fdae61",
-    "5": "#3288bd",
-    "6": "#fdae61",
-    "7": "#fdae61",
-    "8": "#d53e4f",
-    "9": "#fdae61",
-    "10": "#fdae61",
-    "11": "#e6f598"
+    "1": "#3387bd",
+    "2": "#d63c4f",
+    "3": "#d63c4f",
+    "4": "#fcad61",
+    "5": "#3387bd",
+    "6": "#fcad61",
+    "7": "#fcad61",
+    "8": "#8c40b0",
+    "9": "#fcad61",
+    "10": "#fcad61",
+    "11": "#e5f599"
   },
   "Inhibitory": {
     "1": "#d54700",
@@ -38,10 +38,11 @@
     "6": "#00a678"
   },
   "CA1_layer_colors": {
-    "Deep-associated": "#3288bd",
-    "Superficial-associated": "#d53e4f",
-    "Mixed / weak": "#fdae61",
-    "Unassigned / conflict": "#e6f598"
+    "Deep-associated": "#3387bd",
+    "Superficial-associated": "#d63c4f",
+    "Mixed / weak": "#fcad61",
+    "Unassigned / conflict": "#e5f599",
+    "CA1\u2013prosubiculum": "#8c40b0"
   },
   "screenshots": {
     "Inhibitory": {
@@ -49,11 +50,11 @@
       "sha256": "517b8afaa905f1bed6302693d87e4ee74e12d5ca99a2800e574c16fcdf4ac496"
     },
     "CA1_ProS": {
-      "file": "Screenshot 2026-11-14 at 1.24.59\u202fPM.png",
-      "sha256": "9a8f074d8d7246bf61e07b1e70aedbd4ee99c982c3d33207a59cc1aee29786e0"
+      "file": "Screenshot 2026-12-02 at 08.55.50.png",
+      "sha256": "090fe241ba9eae38562f6a89c7c8df5cd150eceb0c569845ac0de47de91e568a"
     }
   },
-  "method": "Modal legend swatch RGB after ICC-profile conversion to sRGB. No color values inferred from RNA measurements.",
+  "method": "CA1: exact stroke colors from original poster SVG, matched to the 2 December reference. Inhibitory: modal screenshot legend RGB after ICC-profile conversion to sRGB.",
   "inhibitory_swatch_rectangles": [
     {
       "cluster": "1",
@@ -276,12 +277,26 @@
       ]
     }
   ],
-  "CA1_legend_rectangle_xyxy": [
-    1450,
-    1594,
-    1975,
-    1631
-  ],
-  "CA1_C8_note": "The reference screenshot used the same red for C8 as C2/C3. C8 keeps its revised CA1\u2013prosubiculum display label and separate legend entry; color reuse does not merge identities.",
-  "IN_C6_parent_note": "The unsplit C6 parent uses the C6.0 teal swatch; its subgroups retain their individual screenshot colors."
+  "CA1_C8_note": "C8 is purple and retains its separate CA1\u2013prosubiculum label, as in the supplied 2 December CA1 reference.",
+  "IN_C6_parent_note": "The unsplit C6 parent uses the C6.0 teal swatch; its subgroups retain their individual screenshot colors.",
+  "CA1_source_svg": {
+    "file": "CA1.umap.poster.svg",
+    "sha256": "2d0d6ad77d4eeb71a3868aa5000318488e84f075f0816d0910b0ccc01e20dbdc",
+    "stroke_colors": {
+      "st0": "#8c40b0",
+      "st1": "#fcad61",
+      "st2": "#e5f599",
+      "st3": "#d63c4f",
+      "st4": "#3387bd"
+    },
+    "nucleus_counts_by_color": {
+      "deep": 8750,
+      "superficial": 10867,
+      "mixed": 7148,
+      "CA1_prosubiculum": 839,
+      "unassigned": 99
+    },
+    "stroke_opacity": 0.92,
+    "annotation": "Exact CSS stroke colors from the original CA1 poster SVG; not an RNA-derived recoloring."
+  }
 }

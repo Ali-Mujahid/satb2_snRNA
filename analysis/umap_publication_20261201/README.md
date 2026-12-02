@@ -22,16 +22,15 @@ DESeq2 payloads are preserved. No embedding or statistical model is refitted.
 - PNG: rendered directly from the same nucleus scene at 300, 600 or 1,200 dpi;
   correct pHYs resolution metadata. Explicit 100-megapixel / 16,000-edge guard;
   SVG remains available for larger figures. No screen-canvas enlargement.
-- Screenshot-matched color preset: the user's CA1 layer-view screenshot from
-  14 November and inhibitory re-annotation screenshot from 22 November. Colors
-  were read from solid legend swatches after converting their embedded display
-  profiles to sRGB. `screenshot_palette.json` records input hashes, sampled
-  rectangles and every hex value. The original screenshots are not uploaded.
-  Seurat IDs are never transferred to Scanpy.
-- CA1: deep blue `#3288bd`, superficial red `#d53e4f`, mixed orange `#fdae61`,
-  unassigned/conflict `#e6f598`. As in the supplied screenshot, C8 also uses red,
-  but retains its separate revised CA1–prosubiculum label and category; color
-  reuse does not merge identities or change any saved fit.
+- User-reference color preset: CA1 colors are taken directly from the original
+  `CA1.umap.poster.svg`, matching the supplied CA1 screenshot of 2 December;
+  inhibitory colors match the 22 November screenshot, converted to sRGB.
+  `screenshot_palette.json` records source hashes and every color. Original
+  screenshots and the source poster SVG are not uploaded. Seurat cluster IDs
+  are never transferred to Scanpy.
+- CA1: deep blue `#3387bd`, superficial red `#d63c4f`, mixed orange `#fcad61`,
+  purple C8 `#8c40b0`, unassigned/conflict `#e5f599`. C8 keeps its revised
+  CA1–prosubiculum display label and separate category.
 - IN: C1 orange, C2 pink, C6.0 teal, C6.1 bright green, C6.2 pale green, with
   all other cluster swatches preserved from the screenshot. The unsplit C6
   parent uses the C6.0 teal swatch.

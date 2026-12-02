@@ -1,20 +1,20 @@
-/* Screenshot-matched UMAP colors; original figure names are display aliases only. */
+/* User-reference UMAP colors. Original identities and memberships stay unchanged. */
 window.SATB2_UMAP_FIGURE_PALETTE={
   "source": "analysis/umap_publication_20261201/screenshot_palette.json",
-  "sha256": "719e3ce59cb6efa7137b3b87c10447b591936f58701f16ea9096c33fca28d1bb",
-  "scope": "Screenshot-matched colors, standardized to sRGB from the embedded display profile. Seurat original-full cluster IDs only; no annotation or membership changes.",
+  "sha256": "a4353edd5794c2b57f49d78094e91d5d614c083a8e2aa04ac2905d569a598514",
+  "scope": "CA1 colors exactly match the original poster SVG and 2 December reference, including purple C8. Inhibitory colors match the 22 November screenshot in sRGB. Seurat original-full cluster IDs only.",
   "CA1_ProS": {
-    "1": "#3288bd",
-    "2": "#d53e4f",
-    "3": "#d53e4f",
-    "4": "#fdae61",
-    "5": "#3288bd",
-    "6": "#fdae61",
-    "7": "#fdae61",
-    "8": "#d53e4f",
-    "9": "#fdae61",
-    "10": "#fdae61",
-    "11": "#e6f598"
+    "1": "#3387bd",
+    "2": "#d63c4f",
+    "3": "#d63c4f",
+    "4": "#fcad61",
+    "5": "#3387bd",
+    "6": "#fcad61",
+    "7": "#fcad61",
+    "8": "#8c40b0",
+    "9": "#fcad61",
+    "10": "#fcad61",
+    "11": "#e5f599"
   },
   "Inhibitory": {
     "1": "#d54700",
@@ -86,9 +86,10 @@ window.SATB2_UMAP_FIGURE_PALETTE={
     "sha256": "0ceff774fcff932bde9a1cbac940a016fa2505e7d097728a292458f938d69edb"
   },
   "CA1_layer_colors": {
-    "Deep-associated": "#3288bd",
-    "Superficial-associated": "#d53e4f",
-    "Mixed / weak": "#fdae61",
-    "Unassigned / conflict": "#e6f598"
+    "Deep-associated": "#3387bd",
+    "Superficial-associated": "#d63c4f",
+    "Mixed / weak": "#fcad61",
+    "Unassigned / conflict": "#e5f599",
+    "CA1\u2013prosubiculum": "#8c40b0"
   }
 };

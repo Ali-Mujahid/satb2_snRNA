@@ -20,7 +20,7 @@
     if(state.umapColorPreset==='figure'&&tool==='seurat'&&state.branch==='original_full'){
       const palette=global.SATB2_UMAP_FIGURE_PALETTE;
       if(['cluster_id','c6_program'].includes(state.annotation)&&palette?.[state.population]?.[id])return palette[state.population][id];
-      if(state.population==='CA1_ProS'&&state.annotation==='layer_program_label')return isSeuratCA1C8(tool,n)?palette.CA1_ProS['8']:/^Superficial-associated/.test(val)?'#d53e4f':/^Deep-associated/.test(val)?'#3288bd':/conflict|not assigned/i.test(val)?'#e6f598':'#fdae61';
+      if(state.population==='CA1_ProS'&&state.annotation==='layer_program_label')return isSeuratCA1C8(tool,n)?palette.CA1_ProS['8']:/^Superficial-associated/.test(val)?palette.CA1_layer_colors['Superficial-associated']:/^Deep-associated/.test(val)?palette.CA1_layer_colors['Deep-associated']:/conflict|not assigned/i.test(val)?palette.CA1_layer_colors['Unassigned / conflict']:palette.CA1_layer_colors['Mixed / weak'];
     }
     return categoricalColor(val);
   }
