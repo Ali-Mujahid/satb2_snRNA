@@ -11,7 +11,7 @@
   let state = defaults();
   function umapPublicationDefaults(){return {umapPublication:{},umapColorPreset:'atlas',umapPresetLabels:false,umapLabels:{},umapLabelOffsets:{},umapTools:'both'};}
   function publicationOptions(){return global.SATB2_UMAP_PUBLICATION?.settings(state.umapPublication)||{fontPt:8.5,labelColor:'#253e50',shape:'square',heightMM:120,widthMM:178};}
-  function umapClusterText(tool,id,mode=state.umapLabelMode){const figureLabel=state.umapPresetLabels&&tool==='seurat'&&state.branch==='original_full'?global.SATB2_UMAP_FIGURE_PALETTE?.labels?.[state.population]?.[id]:null;const text=state.umapLabels?.[clusterKey(tool,id)]||figureLabel||mapLabel(tool,id);return displayLabel(mode==='label'?text:mode==='both'?'C'+id+' · '+text:'C'+id);}
+  function umapClusterText(tool,id,mode=state.umapLabelMode){const figureLabel=state.umapPresetLabels&&tool==='seurat'&&state.branch==='original_full'?global.SATB2_UMAP_FIGURE_PALETTE?.labels?.[state.population]?.[id]:null;const text=state.umapLabels?.[clusterKey(tool,id)]||(splitC6(tool)?state.c6Names?.[id]:null)||figureLabel||mapLabel(tool,id);return displayLabel(mode==='label'?text:mode==='both'?'C'+id+' · '+text:'C'+id);}
   function umapPointColor(tool,n,val,numeric,individual,range){
     if(numeric)return individual&&val===0?state.geneZeroColor:range?continuousColor(val,...range):'#bac2c7';
     const id=mapCluster(tool,n),custom=state.colors[clusterKey(tool,id)];
@@ -524,7 +524,8 @@
     if(document.activeElement!==$('c6-color'))syncC6Color(id);
   }
   function syncC6Color(id) {
-    $('c6-color').value='#'+cssRGB(categoricalColor(c6Category(id))).map(v=>v.toString(16).padStart(2,'0')).join('');
+    const n=nuclei('seurat').find(n=>mapCluster('seurat',n)===id),color=n?umapPointColor('seurat',n,category(n,'seurat'),false,false,null):categoricalColor(c6Category(id));
+    $('c6-color').value='#'+cssRGB(color).map(v=>v.toString(16).padStart(2,'0')).join('');
   }
   function bindC6Editor() {
     if(!$('c6-editor'))return;

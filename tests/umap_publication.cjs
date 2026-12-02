@@ -16,6 +16,7 @@ async function actual(population,annotation,expected){
   assert.equal(new Set(scene.points.map(p=>p.nucleusId)).size,expected);
   for(const q of scene.points)assert.equal(q.color,SATB2_UMAP_FIGURE_PALETTE[population][q.clusterId]);
   const count=annotation==='c6_program'?22:population==='Inhibitory'?20:11;assert.equal(scene.legend.length,count);
+  if(annotation==='c6_program'){app.state.c6Names['6.0']='SST custom marker-based label';assert(app.umapPublicationScene('seurat').legend.some(e=>e.clusterId==='6.0'&&e.label.includes('SST custom marker-based label')));delete app.state.c6Names['6.0'];}
   const small=U.compose(scene,{widthMM:85,heightMM:70}),large=U.compose(scene,{widthMM:240,heightMM:160});assert.equal(small.font,large.font);assert.equal(scene.size,app.state.pointSize);assert.equal(small.points.length,large.points.length);
   const p300=U.compose(scene,{dpi:300}),p1200=U.compose(scene,{dpi:1200});const d300=U.pngDimensions(p300),d1200=U.pngDimensions(p1200);assert(Math.abs(d1200.width/d300.width-4)<.002);assert(Math.abs(d1200.height/d300.height-4)<.002);
   const key='seurat|'+population+'|original_frozen|1';app.state.umapLabels[key]='Custom & editable <label>';app.state.colors[key]='#123abc';
