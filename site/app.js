@@ -792,7 +792,7 @@
   function bindPublicationControls(){
     if(!$('umap-publication-controls'))return;
     const numeric=new Set(['widthMM','heightMM','dpi','fontPt','legendColumns','legendFontPt']);
-    for(const[id,key]of Object.entries({'pub-width':'widthMM','pub-height':'heightMM','pub-dpi':'dpi','pub-label-size':'fontPt','pub-legend':'legend','pub-legend-cols':'legendColumns','pub-legend-font':'legendFontPt','pub-title-text':'titleText','pub-view':'view','pub-label-color':'labelColor','pub-shape':'shape'}))$(id).onchange=()=>{state.umapPublication={...publicationOptions(),[key]:numeric.has(key)?Number($(id).value):$(id).value};touch();};
+    for(const[id,key]of Object.entries({'pub-width':'widthMM','pub-height':'heightMM','pub-dpi':'dpi','pub-label-size':'fontPt','pub-legend':'legend','pub-legend-cols':'legendColumns','pub-legend-font':'legendFontPt','pub-title-text':'titleText','pub-view':'view','pub-label-color':'labelColor','pub-shape':'shape'}))$(id).oninput=$(id).onchange=()=>{state.umapPublication={...publicationOptions(),[key]:numeric.has(key)?Number($(id).value):$(id).value};touch();};
     for(const[id,key]of Object.entries({'pub-title':'title','pub-transparent':'transparent','pub-boundary':'boundary','pub-axes':'axes','pub-halo':'halo','pub-match-labels':'labelMatch','pub-label-overlap':'avoidOverlap'}))$(id).onchange=()=>{state.umapPublication={...publicationOptions(),[key]:$(id).checked};touch();};
     $('pub-dot-size').oninput=()=>{state.pointSize=Math.max(.15,Math.min(8,Number($('pub-dot-size').value)/.75||1.2));$('point-size').value=state.pointSize;touch();};
     $('pub-dot-opacity').oninput=()=>{state.umapPointOpacity=Math.max(.1,Math.min(1,Number($('pub-dot-opacity').value)||.85));touch();};

@@ -66,3 +66,8 @@ advanced controls to collapse.
 Actual SVGs are rendered with librsvg/Sharp and inspected at final display size,
 including a grayscale inhibitory view. Live browser controls and downloads are
 checked separately after deployment.
+
+Live acceptance on 2 December 2026 confirmed the CA1 SVG (27,703 marks),
+compact C6-split SVG (8,911 marks), editable SVG text and an 8,409 × 8,249 PNG
+with 1,200-dpi metadata. Numeric inputs now apply on input and on change;
+`tests/umap_publication_controls.cjs` exercises those actual handlers.
