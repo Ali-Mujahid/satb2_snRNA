@@ -9,7 +9,7 @@
 </style></head><body>
 <header><div class="wrap"><a class="back" href="../index.html">← SATB2 atlas</a><h1>Synaptic evidence in CA1</h1><p>Explore the RNA changes in superficial and deep pyramidal neurons and their inhibitory partners alongside published protein and connectivity data.</p><div class="cohort">P60 mouse &nbsp;·&nbsp; Seurat &nbsp;·&nbsp; 6 WT and 6 cKO in the full cohort &nbsp;·&nbsp; Superficial C2 + C3 &nbsp;·&nbsp; Deep C1 + C5</div></div></header>
 <main class="wrap">
-<nav aria-label="Choose evidence view" id="tabs"><button data-view="connectome" aria-pressed="true">Connectome-seq</button><button data-view="syndive">SynDive</button><button data-view="synaptome">Synaptome.db</button><button data-view="g2c">G2Cdb</button><button data-view="pairs">Ligand–receptor pairs</button><button data-view="overlap">Unique &amp; shared pairs</button><button data-view="circos">Directed Circos</button><button data-view="binding">Binding &amp; synaptic roles</button><button data-view="binding-heatmap">Compact binding heatmap</button><button data-view="source-target">Source–target dotplot</button><button data-view="bipartite">Two-sided connections</button></nav>
+<nav aria-label="Choose evidence view" id="tabs"><button data-view="connectome" aria-pressed="true">Connectome-seq</button><button data-view="syndive">SynDive</button><button data-view="synaptome">Synaptome.db</button><button data-view="g2c">G2Cdb</button><button data-view="pairs">Ligand–receptor pairs</button><button data-view="overlap">Unique &amp; shared pairs</button><button data-view="circos">Directed Circos</button><button data-view="binding">Binding &amp; synaptic roles</button><button data-view="binding-heatmap">Compact binding heatmap</button><button data-view="source-target">Single dotplot</button><button data-view="bipartite">Two-sided connections</button></nav>
 <section class="card"><h2 id="title">Connectome-seq marker overlap</h2><p id="guide"></p><p id="finding" class="finding"></p>
 <button id="toPairs" type="button" hidden></button>
 <div class="controls" id="controls">
@@ -48,7 +48,7 @@
 <label class="tick" data-for="binding-heatmap"><input id="heatmapBoundary" type="checkbox">Plot boundary</label>
 <label data-for="vectorFigures">PNG resolution<select id="heatmapRasterScale"><option value="2">2×</option><option value="4" selected>4×</option><option value="6">6×</option></select></label>
 <label data-for="source-target">Dot color measurement<select id="sourceDotMetric"><option value="CA1">CA1 RNA log₂(cKO/WT)</option><option value="IN">IN RNA log₂(cKO/WT)</option><option value="rank">Native LIANA magnitude rank</option></select></label>
-<label data-for="source-target">Source panel<select id="sourceDotSource"><option value="IN_C6">IN C6 · SST parent</option><option value="CA1_Superficial">CA1 superficial · C2+C3</option><option value="CA1_Deep">CA1 deep · C1+C5</option><option value="IN_C1">IN C1 · PV-associated</option><option value="all">All four source panels</option></select></label>
+<label data-for="source-target">Source panel<select id="sourceDotSource"><option value="IN_C6">IN C6 · SST parent</option><option value="CA1_Superficial">CA1 superficial · C2+C3</option><option value="CA1_Deep">CA1 deep · C1+C5</option><option value="IN_C1">IN C1 · PV-associated</option></select></label>
 <label data-for="source-target">Figure width (px)<input id="sourceDotWidth" type="number" min="420" max="2000" step="20" value="480"></label>
 <label data-for="source-target">Row height (px)<input id="sourceDotRowHeight" type="number" min="22" max="70" step="1" value="27"></label>
 <label data-for="source-target">Dot radius (px)<input id="sourceDotRadius" type="range" min="2" max="12" step="0.5" value="5.5"></label>
@@ -98,7 +98,7 @@
 <article><h3>SynDive</h3><p>CA1 stratum protein log₂ fold changes come from Supplementary Data 2. SO, SP, SR and SLM denote oriens, pyramidale, radiatum and lacunosum-moleculare. For sorted synaptosomes, each stratum is compared with the remaining strata. The tissue comparison uses mean log₂ intensity across all four strata. A shared stratum can contain proteins from different cells or synapses. Superficial and deep pyramidal somata both lie in SP.</p><a href="https://www.nature.com/articles/s41467-025-63119-5">Study and supplementary data</a></article>
 <article><h3>Synaptome.db</h3><p>Counts are distinct study PMIDs per gene, selected species, region and fraction. A separate file records indexed interaction assays for candidate protein pairs across the database. Their experimental context may differ from mouse hippocampus.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9710567/">Database publication</a> · <a href="https://bioconductor.posit.co/packages/3.22/data/annotation/vignettes/synaptome.db/inst/doc/synaptome_db_query.html">R query documentation</a></article>
 <article><h3>G2Cdb</h3><p>Mouse and human cortical postsynaptic density (PSD) and complex membership come from the G2C authors’ supplementary tables. AMPA and mGluR5 calls cover the proteins evaluated in those tables. Shared membership describes a preparation or complex. Synaptome.db can index some of the same studies.</p><a href="https://www.genes2cognition.org/publications/human-mouse-psp/">Bayés tables S1 and S2d</a> · <a href="https://www.genes2cognition.org/publications/tap-psd-95/">Fernández table S1</a></article>
-</div><h3>Download complete tables</h3><div id="files"></div><p><a href="https://github.com/Ali-Mujahid/satb2_snRNA/raw/refs/tags/atlas-v3.16.0-pair-example-views-20261207/analysis/synaptic_evidence_20261125/synaptic_evidence.zip">Download the offline explorer and all tables (ZIP)</a></p></section></main>
+</div><h3>Download complete tables</h3><div id="files"></div><p><a href="https://github.com/Ali-Mujahid/satb2_snRNA/raw/refs/tags/atlas-v3.16.1-single-plot-loading-20261207/analysis/synaptic_evidence_20261125/synaptic_evidence.zip">Download the offline explorer and all tables (ZIP)</a></p></section></main>
 <script>
 /** @license
  *
@@ -309,25 +309,25 @@ function(t){var e=[192,193,194,195,196,197,198,199];t.processJPEG=function(t,n,r
     Copyright (c) 2008, Adobe Systems Incorporated
     All rights reserved.
 
-    Redistribution and use in source and binary forms, with or without 
+    Redistribution and use in source and binary forms, with or without
     modification, are permitted provided that the following conditions are
     met:
 
-    * Redistributions of source code must retain the above copyright notice, 
+    * Redistributions of source code must retain the above copyright notice,
       this list of conditions and the following disclaimer.
-    
+
     * Redistributions in binary form must reproduce the above copyright
-      notice, this list of conditions and the following disclaimer in the 
+      notice, this list of conditions and the following disclaimer in the
       documentation and/or other materials provided with the distribution.
-    
-    * Neither the name of Adobe Systems Incorporated nor the names of its 
-      contributors may be used to endorse or promote products derived from 
+
+    * Neither the name of Adobe Systems Incorporated nor the names of its
+      contributors may be used to endorse or promote products derived from
       this software without specific prior written permission.
 
     THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
     IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
     THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
-    PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR 
+    PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR
     CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
     EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
     PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
@@ -958,7 +958,7 @@ function sourceTargetDotFigure(rows){
   const fs=figureNumber('fontsize',13,12,24),margin=16,parts=[];
   const metric=value('sourceDotMetric')||'CA1',rank=metric==='rank',limit=exampleLimit(rows);
   const selectedSource=value('sourceDotSource')||'IN_C6';
-  const sources=selectedSource==='all'?examplePopulations:examplePopulations.filter(p=>p.id===selectedSource);
+  const sources=[examplePopulations.find(p=>p.id===selectedSource)||examplePopulations[3]];
   const pairs=[...new Set(rows.map(p=>p.corrected_pair))],allCells=exampleCanonicalCells(rows),cells=allCells.filter(c=>sources.some(s=>s.id===c.source));
   const rowLabels=pairs.map(pair=>{
     const active=cells.filter(c=>c.pair===pair),signs=[...new Set(active.map(c=>Math.sign(metric==='IN'?c.rows[0].IN_log2FC:c.rows[0].CA1_log2FC)))];
@@ -978,7 +978,7 @@ function sourceTargetDotFigure(rows){
   if(sources.length>1)parts.push(exampleText(left+(width-left-right)/2,headerTop-10,'Source / first binding partner','text-anchor="middle" font-weight="600"'));
   sources.forEach((source,s)=>{
     const x=left+s*(fw+gap);
-    parts.push('<rect x="'+x+'" y="'+headerTop+'" width="'+fw+'" height="'+headerHeight+'" fill="white" stroke="#9ca6a8" stroke-width=".8"/>',exampleText(x+fw/2,headerTop+fs+3,source.name,'text-anchor="middle" font-weight="600"'),exampleText(x+fw/2,headerTop+fs+19,source.sub,'text-anchor="middle" font-size="12"'));
+    parts.push('<rect class="source-panel-header" data-source="'+source.id+'" x="'+x+'" y="'+headerTop+'" width="'+fw+'" height="'+headerHeight+'" fill="white" stroke="#9ca6a8" stroke-width=".8"/>',exampleText(x+fw/2,headerTop+fs+3,source.name,'text-anchor="middle" font-weight="600"'),exampleText(x+fw/2,headerTop+fs+19,source.sub,'text-anchor="middle" font-size="12"'));
     if($('sourceDotGrid')?.checked!==false){
       for(let j=0;j<4;j++)parts.push('<path class="source-target-gray-wire" d="M'+(x+(j+.5)*dx)+' '+top+'V'+bottom+'" stroke="#d5dada" stroke-width=".8"/>');
       for(let i=0;i<pairs.length;i++)parts.push('<path class="source-target-gray-wire" d="M'+x+' '+(top+(i+.5)*dy)+'H'+(x+fw)+'" stroke="#d5dada" stroke-width=".8"/>');
@@ -1027,7 +1027,7 @@ function sourceTargetDotFigure(rows){
     y=exampleBlock(parts,margin,y,'↔ is adhesion. U/I placements follow archived expression roles; direct direction is unresolved. Molecular roles are not synaptic flow.',width-2*margin,fs);
     y=exampleBlock(parts,margin,y,'S superficial C2+C3 · D deep C1+C5 · C6 is the SST parent cluster. Colors show '+(rank?'saved native rank, not binding confidence.':'cKO/WT RNA effects, not factor loadings or interaction activity. ↑/↓ beside an occupied row gives the selected RNA effect direction.'),width-2*margin,fs);
   }
-  return exampleSvg(width,y+12,fs,'Single-source CA1–interneuron interaction dotplot',parts,{metric:rank?'native pooled LIANA magnitude rank':(metric==='IN'?'IN':'CA1')+' RNA log2(cKO/WT)',selected_source:selectedSource,source_records:rows.length,occupied_cells:cells.length,duplicate_rule:'Only identical corrected partners, endpoints, effects, rank and binding tier share a glyph. Full archived rows retained in downloads.',placeholder:'No entry in this selected candidate set; not a measured zero',colored_wires:'Shared target coverage for the same source and molecular candidate; not target-to-target binding',directions:'Molecular roles only; adhesion nondirectional and U/I direct direction unresolved'});
+  return exampleSvg(width,y+12,fs,'Single-source CA1–interneuron interaction dotplot',parts,{metric:rank?'native pooled LIANA magnitude rank':(metric==='IN'?'IN':'CA1')+' RNA log2(cKO/WT)',selected_source:sources[0].id,source_records:rows.length,occupied_cells:cells.length,duplicate_rule:'Only identical corrected partners, endpoints, effects, rank and binding tier share a glyph. Full archived rows retained in downloads.',placeholder:'No entry in this selected candidate set; not a measured zero',colored_wires:'Shared target coverage for the same source and molecular candidate; not target-to-target binding',directions:'Molecular roles only; adhesion nondirectional and U/I direct direction unresolved'});
 }
 function bipartitePairFigure(rows){
   const fs=figureNumber('fontsize',13,12,24),margin=16,parts=[];
@@ -1091,7 +1091,7 @@ function bipartitePairFigure(rows){
 'use strict';
 const $ = id => document.getElementById(id);
 const sources = {
-  'source-target':['Source–target candidate dotplot','One source panel with four target columns, following your cropped example. Choose the source population, dot color measurement and dot/line sizes. Gray grid lines link the dots; colored horizontal wires identify targets sharing the same retained candidate. Full candidate downloads retain all source populations. Adhesion is nondirectional; U/I direct direction is unresolved.'],
+  'source-target':['Single-panel interaction dotplot','One source panel with four target columns, following your cropped example. Choose the source population, dot color measurement and dot/line sizes. Gray grid lines link the dots; colored horizontal wires identify targets sharing the same retained candidate. Full candidate downloads retain all source populations. Adhesion is nondirectional; U/I direct direction is unresolved.'],
   bipartite:['Two-sided CA1–interneuron connections','CA1 genes appear on the left and interneuron genes on the right, grouped by population. Node color is saved RNA log₂(cKO/WT); arrowheads follow reviewed molecular roles. Click a connection to isolate it.'],
   'binding-heatmap': ['Compact CA1–interneuron binding heatmap','Poster layout keeps four gene columns and reviewed molecular arrows, with no right-hand compartment or synaptic columns. Switch between heatmap and dotplot; color is RNA log₂(cKO/WT), and dot area is absolute fold change. Turn on ligand/receptor labels to identify the protein at each end: L ligand, R receptor, T binding target, A adhesion partner. U and I do not establish direct binding. The detailed layout retains the full audit.'],
   binding: ['Binding evidence and synaptic compartments','Compare all archived population rows with primary binding studies. Choose an arrow meaning to inspect molecular interactions, predicted synaptic transmission or the original database convention.'],
@@ -1104,7 +1104,7 @@ const sources = {
   pairs: ['Directed ligand–receptor candidates', 'Read the cKO RNA change at each end of the interaction. Each row retains the original expressing populations and adds reviewed binding evidence, protein compartments and predicted synaptic direction. The table includes native pooled LIANA ranks, mouse support and the reference evidence.']
 };
 const findings = {
-  'source-target':'The default is one IN C6 source panel. Select any CA1/IN source, or optionally all four panels. A colored wire joins shared target coverage for one source and molecular pair; it is not target-to-target binding. Gray means no retained candidate, not an experimental negative. Rank is not binding confidence, genotype FDR or a factor loading.',
+  'source-target':'The default is one IN C6 source panel. Choose one CA1/IN source; changing the source replaces the same panel. A colored wire joins shared target coverage for one source and molecular pair; it is not target-to-target binding. Gray means no retained candidate, not an experimental negative. Rank is not binding confidence, genotype FDR or a factor loading.',
   bipartite:'The default view has 19 population–gene nodes and 13 distinct connections from 14 archived records. Both directions are visible: CA1 PTN/SLIT1 candidates and interneuron CNTN3/FSTL5/SLIT2 candidates. Unverified and indirect links remain dashed and tip-free.',
   'binding-heatmap': 'All 14 archived rows are retained, including the reciprocal NRXN1–NLGN1 entries. Direct, screen-supported, indirect and unverified evidence remain distinct. A molecular receptor end does not imply a postsynaptic location or a change in inhibition.',
   binding: 'APP–GRM7 and PENK–GRM7 have unverified direct binding. SLIT2–DCC is an indirect guidance candidate. GRM7 is predominantly presynaptic. All local P60 contacts require validation.',
@@ -1303,7 +1303,7 @@ function saveBlob(blob,name){
 function downloadRoot(){
   if(location.protocol==='file:')return new URL('./results/',location.href);
   if(location.pathname.includes('/site/synaptic_evidence/'))return new URL('../../analysis/synaptic_evidence_20261125/results/',location.href);
-  return 'https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/atlas-v3.16.0-pair-example-views-20261207/analysis/synaptic_evidence_20261125/results/';
+  return 'https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/atlas-v3.16.1-single-plot-loading-20261207/analysis/synaptic_evidence_20261125/results/';
 }
 function settings(){return Object.fromEntries(inputs.map(e=>[e.id,e.type==='checkbox'?e.checked:e.value]));}
 async function save(format){
@@ -1334,7 +1334,7 @@ async function init(){
   };
   for(const ep of Object.keys(data.status))option('endpoint',ep,pop(ep));
   for(const area of [...new Set(data.db.map(r=>r.region))].sort())if(area!=='Hippocampus')option('region',area,area);
-  Object.assign(defaults,settings());view=Object.hasOwn(sources,location.hash.slice(1))?location.hash.slice(1):'binding';
+  Object.assign(defaults,settings());view=Object.hasOwn(sources,location.hash.slice(1))?location.hash.slice(1):'source-target';
   for(const e of inputs)e.addEventListener('input',draw);
   $('compactBinding').onclick=()=>{$('bindingWidth').value='820';$('bindingRowHeight').value='84';$('fontsize').value='14';draw();};
   function pickRibbon(event){

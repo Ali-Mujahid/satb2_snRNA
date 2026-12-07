@@ -9,7 +9,7 @@
         480,
         558
       ],
-      "source_facets": "One selected source by default; optional all four",
+      "source_facets": "Exactly one selected source; no multi-panel option",
       "targets_per_facet": 4,
       "molecular_pair_rows": 10,
       "occupied_cells": 6,
@@ -58,5 +58,6 @@
     "typography and no clipping",
     "filter/empty and size/color controls",
     "frozen source immutability"
-  ]
+  ],
+  "startup": "Identical self-contained public/offline pages; raw reader redirects to completed sibling offline application"
 }

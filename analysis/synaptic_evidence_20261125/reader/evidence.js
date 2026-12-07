@@ -1,7 +1,7 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const sources = {
-  'source-target':['Source–target candidate dotplot','One source panel with four target columns, following your cropped example. Choose the source population, dot color measurement and dot/line sizes. Gray grid lines link the dots; colored horizontal wires identify targets sharing the same retained candidate. Full candidate downloads retain all source populations. Adhesion is nondirectional; U/I direct direction is unresolved.'],
+  'source-target':['Single-panel interaction dotplot','One source panel with four target columns, following your cropped example. Choose the source population, dot color measurement and dot/line sizes. Gray grid lines link the dots; colored horizontal wires identify targets sharing the same retained candidate. Full candidate downloads retain all source populations. Adhesion is nondirectional; U/I direct direction is unresolved.'],
   bipartite:['Two-sided CA1–interneuron connections','CA1 genes appear on the left and interneuron genes on the right, grouped by population. Node color is saved RNA log₂(cKO/WT); arrowheads follow reviewed molecular roles. Click a connection to isolate it.'],
   'binding-heatmap': ['Compact CA1–interneuron binding heatmap','Poster layout keeps four gene columns and reviewed molecular arrows, with no right-hand compartment or synaptic columns. Switch between heatmap and dotplot; color is RNA log₂(cKO/WT), and dot area is absolute fold change. Turn on ligand/receptor labels to identify the protein at each end: L ligand, R receptor, T binding target, A adhesion partner. U and I do not establish direct binding. The detailed layout retains the full audit.'],
   binding: ['Binding evidence and synaptic compartments','Compare all archived population rows with primary binding studies. Choose an arrow meaning to inspect molecular interactions, predicted synaptic transmission or the original database convention.'],
@@ -14,7 +14,7 @@ const sources = {
   pairs: ['Directed ligand–receptor candidates', 'Read the cKO RNA change at each end of the interaction. Each row retains the original expressing populations and adds reviewed binding evidence, protein compartments and predicted synaptic direction. The table includes native pooled LIANA ranks, mouse support and the reference evidence.']
 };
 const findings = {
-  'source-target':'The default is one IN C6 source panel. Select any CA1/IN source, or optionally all four panels. A colored wire joins shared target coverage for one source and molecular pair; it is not target-to-target binding. Gray means no retained candidate, not an experimental negative. Rank is not binding confidence, genotype FDR or a factor loading.',
+  'source-target':'The default is one IN C6 source panel. Choose one CA1/IN source; changing the source replaces the same panel. A colored wire joins shared target coverage for one source and molecular pair; it is not target-to-target binding. Gray means no retained candidate, not an experimental negative. Rank is not binding confidence, genotype FDR or a factor loading.',
   bipartite:'The default view has 19 population–gene nodes and 13 distinct connections from 14 archived records. Both directions are visible: CA1 PTN/SLIT1 candidates and interneuron CNTN3/FSTL5/SLIT2 candidates. Unverified and indirect links remain dashed and tip-free.',
   'binding-heatmap': 'All 14 archived rows are retained, including the reciprocal NRXN1–NLGN1 entries. Direct, screen-supported, indirect and unverified evidence remain distinct. A molecular receptor end does not imply a postsynaptic location or a change in inhibition.',
   binding: 'APP–GRM7 and PENK–GRM7 have unverified direct binding. SLIT2–DCC is an indirect guidance candidate. GRM7 is predominantly presynaptic. All local P60 contacts require validation.',
@@ -244,7 +244,7 @@ async function init(){
   };
   for(const ep of Object.keys(data.status))option('endpoint',ep,pop(ep));
   for(const area of [...new Set(data.db.map(r=>r.region))].sort())if(area!=='Hippocampus')option('region',area,area);
-  Object.assign(defaults,settings());view=Object.hasOwn(sources,location.hash.slice(1))?location.hash.slice(1):'binding';
+  Object.assign(defaults,settings());view=Object.hasOwn(sources,location.hash.slice(1))?location.hash.slice(1):'source-target';
   for(const e of inputs)e.addEventListener('input',draw);
   $('compactBinding').onclick=()=>{$('bindingWidth').value='820';$('bindingRowHeight').value='84';$('fontsize').value='14';draw();};
   function pickRibbon(event){

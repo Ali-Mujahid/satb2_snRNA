@@ -28,7 +28,7 @@ function sourceTargetDotFigure(rows){
   const fs=figureNumber('fontsize',13,12,24),margin=16,parts=[];
   const metric=value('sourceDotMetric')||'CA1',rank=metric==='rank',limit=exampleLimit(rows);
   const selectedSource=value('sourceDotSource')||'IN_C6';
-  const sources=selectedSource==='all'?examplePopulations:examplePopulations.filter(p=>p.id===selectedSource);
+  const sources=[examplePopulations.find(p=>p.id===selectedSource)||examplePopulations[3]];
   const pairs=[...new Set(rows.map(p=>p.corrected_pair))],allCells=exampleCanonicalCells(rows),cells=allCells.filter(c=>sources.some(s=>s.id===c.source));
   const rowLabels=pairs.map(pair=>{
     const active=cells.filter(c=>c.pair===pair),signs=[...new Set(active.map(c=>Math.sign(metric==='IN'?c.rows[0].IN_log2FC:c.rows[0].CA1_log2FC)))];
@@ -48,7 +48,7 @@ function sourceTargetDotFigure(rows){
   if(sources.length>1)parts.push(exampleText(left+(width-left-right)/2,headerTop-10,'Source / first binding partner','text-anchor="middle" font-weight="600"'));
   sources.forEach((source,s)=>{
     const x=left+s*(fw+gap);
-    parts.push('<rect x="'+x+'" y="'+headerTop+'" width="'+fw+'" height="'+headerHeight+'" fill="white" stroke="#9ca6a8" stroke-width=".8"/>',exampleText(x+fw/2,headerTop+fs+3,source.name,'text-anchor="middle" font-weight="600"'),exampleText(x+fw/2,headerTop+fs+19,source.sub,'text-anchor="middle" font-size="12"'));
+    parts.push('<rect class="source-panel-header" data-source="'+source.id+'" x="'+x+'" y="'+headerTop+'" width="'+fw+'" height="'+headerHeight+'" fill="white" stroke="#9ca6a8" stroke-width=".8"/>',exampleText(x+fw/2,headerTop+fs+3,source.name,'text-anchor="middle" font-weight="600"'),exampleText(x+fw/2,headerTop+fs+19,source.sub,'text-anchor="middle" font-size="12"'));
     if($('sourceDotGrid')?.checked!==false){
       for(let j=0;j<4;j++)parts.push('<path class="source-target-gray-wire" d="M'+(x+(j+.5)*dx)+' '+top+'V'+bottom+'" stroke="#d5dada" stroke-width=".8"/>');
       for(let i=0;i<pairs.length;i++)parts.push('<path class="source-target-gray-wire" d="M'+x+' '+(top+(i+.5)*dy)+'H'+(x+fw)+'" stroke="#d5dada" stroke-width=".8"/>');
@@ -97,7 +97,7 @@ function sourceTargetDotFigure(rows){
     y=exampleBlock(parts,margin,y,'↔ is adhesion. U/I placements follow archived expression roles; direct direction is unresolved. Molecular roles are not synaptic flow.',width-2*margin,fs);
     y=exampleBlock(parts,margin,y,'S superficial C2+C3 · D deep C1+C5 · C6 is the SST parent cluster. Colors show '+(rank?'saved native rank, not binding confidence.':'cKO/WT RNA effects, not factor loadings or interaction activity. ↑/↓ beside an occupied row gives the selected RNA effect direction.'),width-2*margin,fs);
   }
-  return exampleSvg(width,y+12,fs,'Single-source CA1–interneuron interaction dotplot',parts,{metric:rank?'native pooled LIANA magnitude rank':(metric==='IN'?'IN':'CA1')+' RNA log2(cKO/WT)',selected_source:selectedSource,source_records:rows.length,occupied_cells:cells.length,duplicate_rule:'Only identical corrected partners, endpoints, effects, rank and binding tier share a glyph. Full archived rows retained in downloads.',placeholder:'No entry in this selected candidate set; not a measured zero',colored_wires:'Shared target coverage for the same source and molecular candidate; not target-to-target binding',directions:'Molecular roles only; adhesion nondirectional and U/I direct direction unresolved'});
+  return exampleSvg(width,y+12,fs,'Single-source CA1–interneuron interaction dotplot',parts,{metric:rank?'native pooled LIANA magnitude rank':(metric==='IN'?'IN':'CA1')+' RNA log2(cKO/WT)',selected_source:sources[0].id,source_records:rows.length,occupied_cells:cells.length,duplicate_rule:'Only identical corrected partners, endpoints, effects, rank and binding tier share a glyph. Full archived rows retained in downloads.',placeholder:'No entry in this selected candidate set; not a measured zero',colored_wires:'Shared target coverage for the same source and molecular candidate; not target-to-target binding',directions:'Molecular roles only; adhesion nondirectional and U/I direct direction unresolved'});
 }
 function bipartitePairFigure(rows){
   const fs=figureNumber('fontsize',13,12,24),margin=16,parts=[];
