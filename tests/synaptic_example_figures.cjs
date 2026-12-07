@@ -48,8 +48,11 @@ ctx.rows=[];assert(dot().includes('No candidates match')&&network().includes('No
 assert.equal(JSON.stringify(rows),before,'No model, RNA value, binding tier or archived row is changed');
 assert(html.includes('data-view="source-target"')&&html.includes('data-view="bipartite"'));
 const published=fs.readFileSync(path.resolve(root,'../../site/synaptic_evidence/index.html'),'utf8');
-assert.equal(published,html,'Public and offline entry pages must embed exactly the same data and plot code');
-assert(!published.includes('fetch(url,{integrity:')&&!/<script\s[^>]*src=/.test(published),'No external fetch bootstrap or script is required to show charts');
+const pdfTag='<script defer src="../vendor/jspdf.umd.min.js"></script>';
+const pdfCode=fs.readFileSync(path.resolve(root,'../../site/vendor/jspdf.umd.min.js'),'utf8').replace(/<\/script/g,'<\\/script').split(/\n/).map(s=>s.trimEnd()).join('\n');
+assert.equal(published.replace(pdfTag,()=>'<script>\n'+pdfCode+'\n</script>'),html,'Only the PDF helper differs; chart data and drawing code must be embedded and identical');
+assert(!published.includes('fetch(url,{integrity:'),'No remote HTML fetch bootstrap may be required');
+assert.equal((published.match(/<script\s[^>]*src=/g)||[]).length,1);assert(published.includes(pdfTag),'The only script asset is the deferred same-origin PDF helper');
 assert(!html.includes('READER_ENTRY_START'));
 const reader=fs.readFileSync(path.join(root,'reader/index.html'),'utf8');
 assert(reader.includes('READER_ENTRY_START')&&!reader.includes('All four source panels'));

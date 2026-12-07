@@ -10,4 +10,4 @@ All SVG text and paths are editable vectors; no image is embedded. Width, spacin
 
 ## Single-panel loading correction
 
-The dotplot now permits exactly one selected source panel. The previous all-source multi-panel option has been removed. The public Pages entry directly embeds the same full application, data and PDF library as offline.html; no external HTML/data fetch is needed to render charts. Opening the raw reader/index.html source entry redirects to its complete sibling ../offline.html while preserving the query and chosen view. Both entries default to the single dotplot.
+The dotplot now permits exactly one selected source panel. The previous all-source multi-panel option has been removed. The public Pages entry directly embeds the chart application and data; its optional PDF helper reuses the existing same-origin deferred vendor asset. The offline copy embeds the PDF helper as well; no external HTML/data fetch is needed to render charts. Opening the raw reader/index.html source entry redirects to its complete sibling ../offline.html while preserving the query and chosen view. Both entries default to the single dotplot.

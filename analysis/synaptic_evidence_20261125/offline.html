@@ -98,7 +98,7 @@
 <article><h3>SynDive</h3><p>CA1 stratum protein log₂ fold changes come from Supplementary Data 2. SO, SP, SR and SLM denote oriens, pyramidale, radiatum and lacunosum-moleculare. For sorted synaptosomes, each stratum is compared with the remaining strata. The tissue comparison uses mean log₂ intensity across all four strata. A shared stratum can contain proteins from different cells or synapses. Superficial and deep pyramidal somata both lie in SP.</p><a href="https://www.nature.com/articles/s41467-025-63119-5">Study and supplementary data</a></article>
 <article><h3>Synaptome.db</h3><p>Counts are distinct study PMIDs per gene, selected species, region and fraction. A separate file records indexed interaction assays for candidate protein pairs across the database. Their experimental context may differ from mouse hippocampus.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9710567/">Database publication</a> · <a href="https://bioconductor.posit.co/packages/3.22/data/annotation/vignettes/synaptome.db/inst/doc/synaptome_db_query.html">R query documentation</a></article>
 <article><h3>G2Cdb</h3><p>Mouse and human cortical postsynaptic density (PSD) and complex membership come from the G2C authors’ supplementary tables. AMPA and mGluR5 calls cover the proteins evaluated in those tables. Shared membership describes a preparation or complex. Synaptome.db can index some of the same studies.</p><a href="https://www.genes2cognition.org/publications/human-mouse-psp/">Bayés tables S1 and S2d</a> · <a href="https://www.genes2cognition.org/publications/tap-psd-95/">Fernández table S1</a></article>
-</div><h3>Download complete tables</h3><div id="files"></div><p><a href="https://github.com/Ali-Mujahid/satb2_snRNA/raw/refs/tags/atlas-v3.16.1-single-plot-loading-20261207/analysis/synaptic_evidence_20261125/synaptic_evidence.zip">Download the offline explorer and all tables (ZIP)</a></p></section></main>
+</div><h3>Download complete tables</h3><div id="files"></div><p><a href="https://github.com/Ali-Mujahid/satb2_snRNA/raw/refs/tags/atlas-v3.16.2-single-plot-loading-20261207/analysis/synaptic_evidence_20261125/synaptic_evidence.zip">Download the offline explorer and all tables (ZIP)</a></p></section></main>
 <script>
 /** @license
  *
@@ -1303,7 +1303,7 @@ function saveBlob(blob,name){
 function downloadRoot(){
   if(location.protocol==='file:')return new URL('./results/',location.href);
   if(location.pathname.includes('/site/synaptic_evidence/'))return new URL('../../analysis/synaptic_evidence_20261125/results/',location.href);
-  return 'https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/atlas-v3.16.1-single-plot-loading-20261207/analysis/synaptic_evidence_20261125/results/';
+  return 'https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/atlas-v3.16.2-single-plot-loading-20261207/analysis/synaptic_evidence_20261125/results/';
 }
 function settings(){return Object.fromEntries(inputs.map(e=>[e.id,e.type==='checkbox'?e.checked:e.value]));}
 async function save(format){
