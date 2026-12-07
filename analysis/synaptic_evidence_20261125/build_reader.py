@@ -10,7 +10,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 site = root.parents[1] / 'site'
 source = root / 'reader'
-release = 'atlas-v3.15.1-binding-poster-20261207'
+release = 'atlas-v3.15.2-binding-roles-20261207'
 remote = f'https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/{release}/analysis/{root.name}/offline.html'
 
 def inline_script(path):

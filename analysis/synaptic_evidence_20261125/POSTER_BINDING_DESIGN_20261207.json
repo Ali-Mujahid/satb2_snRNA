@@ -16,7 +16,7 @@
   ],
   "dimensions_css_px": [
     600,
-    520
+    552
   ],
   "font_css_px": 13,
   "font_points_at_native_size": 9.75,
@@ -42,5 +42,16 @@
     "skill north-star grammar: whitespace, unboxed matrix, direct text labels",
     "top_reference_set entries 4, 5 and 10; sparse table hierarchy and heatmap grammar"
   ],
-  "validation": "Final-size / grayscale rendering; archived row-by-row gene, sign, fold-change, evidence and molecular-direction assertions; dot area scaling and color-limit independence; original frozen-data checks."
+  "validation": "Final-size / grayscale rendering; archived row-by-row gene, sign, fold-change, evidence and molecular-direction assertions; dot area scaling and color-limit independence; original frozen-data checks.",
+  "without_role_labels_css_px": [
+    600,
+    520
+  ],
+  "role_labels": {
+    "L": "ligand",
+    "R": "receptor",
+    "T": "binding target",
+    "A": "adhesion partner",
+    "?": "unresolved role"
+  }
 }

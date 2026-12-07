@@ -1,7 +1,7 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const sources = {
-  'binding-heatmap': ['Compact CA1–interneuron binding heatmap','Poster layout keeps four gene columns and reviewed molecular arrows, with no right-hand compartment or synaptic columns. Switch between heatmap and dotplot; color is RNA log₂(cKO/WT), and dot area is absolute fold change. The detailed layout retains the full audit.'],
+  'binding-heatmap': ['Compact CA1–interneuron binding heatmap','Poster layout keeps four gene columns and reviewed molecular arrows, with no right-hand compartment or synaptic columns. Switch between heatmap and dotplot; color is RNA log₂(cKO/WT), and dot area is absolute fold change. Turn on ligand/receptor labels to identify the protein at each end: L ligand, R receptor, T binding target, A adhesion partner. U and I do not establish direct binding. The detailed layout retains the full audit.'],
   binding: ['Binding evidence and synaptic compartments','Compare all archived population rows with primary binding studies. Choose an arrow meaning to inspect molecular interactions, predicted synaptic transmission or the original database convention.'],
   connectome: ['Connectome-seq marker overlap', 'Compare the 30 published Purkinje-cell markers with your CA1 and interneuron DEGs. Color shows the local RNA effect for significant genes. The default view includes genes with at least one overlap.'],
   syndive: ['CA1 stratum proteomics', 'Inspect each ligand or receptor across CA1 strata. The FASS fraction contains sorted synaptosomes. Values are median stratum log₂ fold changes across unambiguous protein groups. A star marks support from at least one group passing the authors’ significance criterion.'],

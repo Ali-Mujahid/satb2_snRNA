@@ -43,12 +43,19 @@ variants.styled=render();assert(variants.styled.includes('−0.5 to +0.5'));
 settings.heatmapKey=false;const noKey=render();assert(!noKey.includes('class="heatmap-compartment-key"'));assert(dims(noKey)[1]<dims(base)[1]);
 ctx.rows=[];assert(render().includes('No rows match'));
 ctx.rows=rows;assert.equal(JSON.stringify(rows),before,'Heatmap settings never change saved RNA/evidence values');
-Object.assign(settings,{heatmapLayout:'poster',heatmapWidth:'600',heatmapRowHeight:'24',fontsize:'13',heatmapDotSize:'7',heatmapStyle:'tile',heatmapValues:false,heatmapBoundary:false,heatmapLimit:'',low:'#276391',high:'#ae3f28'});
+Object.assign(settings,{heatmapLayout:'poster',heatmapRoles:true,heatmapWidth:'600',heatmapRowHeight:'24',fontsize:'13',heatmapDotSize:'7',heatmapStyle:'tile',heatmapValues:false,heatmapBoundary:false,heatmapLimit:'',low:'#276391',high:'#ae3f28'});
 const poster=render();variants.poster_heatmap=poster;
 assert(dims(poster)[0]*dims(poster)[1]<dims(base)[0]*dims(base)[1]*.4,'Poster area must be less than 40% of the previous compact figure');
 assert.equal((poster.match(/class="heatmap-rna-cell"/g)||[]).length,56);
 assert(!poster.includes('heatmap-compartment-key')&&!poster.includes('Pre → post')&&!poster.includes('CA1 loc.'),'No right-hand annotation columns in poster layout');
 assert(poster.includes('SST parent')&&!poster.includes('C6.0'));
+const expectedRoles=[['?','R'],['A','A'],['L','R'],['L','R'],['L','R'],['L','R'],['R','L'],['R','L'],['T','L'],['A','A'],['R','L'],['R','L'],['R','L'],['R','L']];
+for(let i=0;i<rows.length;i++){
+ ctx.roleRow=rows[i];
+ assert.deepEqual(['CA1','IN'].map(side=>vm.runInContext('posterProteinRole(roleRow,"'+side+'")',ctx)),expectedRoles[i]);
+}
+assert(poster.includes('L ligand')&&poster.includes('A adhesion partner')&&poster.includes('U / I do not establish direct'));
+settings.heatmapRoles=false;const noRoles=render();assert(!noRoles.includes('L ligand'));settings.heatmapRoles=true;
 for(const mode of ['tile','dot']){
  settings.heatmapStyle=mode;const output=render();
  assert.equal((output.match(/class="binding-heatmap-row poster-binding-row"/g)||[]).length,14);
