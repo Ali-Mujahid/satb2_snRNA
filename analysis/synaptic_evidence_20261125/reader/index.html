@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Synaptic evidence · SATB2 atlas</title><link rel="stylesheet" href="evidence.css"></head><body>
 <header><div class="wrap"><a class="back" href="../index.html">← SATB2 atlas</a><h1>Synaptic evidence in CA1</h1><p>Explore the RNA changes in superficial and deep pyramidal neurons and their inhibitory partners alongside published protein and connectivity data.</p><div class="cohort">P60 mouse &nbsp;·&nbsp; Seurat &nbsp;·&nbsp; 6 WT and 6 cKO in the full cohort &nbsp;·&nbsp; Superficial C2 + C3 &nbsp;·&nbsp; Deep C1 + C5</div></div></header>
 <main class="wrap">
-<nav aria-label="Choose evidence view" id="tabs"><button data-view="connectome" aria-pressed="true">Connectome-seq</button><button data-view="syndive">SynDive</button><button data-view="synaptome">Synaptome.db</button><button data-view="g2c">G2Cdb</button><button data-view="pairs">Ligand–receptor pairs</button><button data-view="overlap">Unique &amp; shared pairs</button><button data-view="circos">Directed Circos</button><button data-view="binding">Binding &amp; synaptic roles</button></nav>
+<nav aria-label="Choose evidence view" id="tabs"><button data-view="connectome" aria-pressed="true">Connectome-seq</button><button data-view="syndive">SynDive</button><button data-view="synaptome">Synaptome.db</button><button data-view="g2c">G2Cdb</button><button data-view="pairs">Ligand–receptor pairs</button><button data-view="overlap">Unique &amp; shared pairs</button><button data-view="circos">Directed Circos</button><button data-view="binding">Binding &amp; synaptic roles</button><button data-view="binding-heatmap">Compact binding heatmap</button></nav>
 <section class="card"><h2 id="title">Connectome-seq marker overlap</h2><p id="guide"></p><p id="finding" class="finding"></p>
 <button id="toPairs" type="button" hidden></button>
 <div class="controls" id="controls">
@@ -17,18 +17,25 @@
 <label data-for="pairViews">Reference coverage<select id="resource"><option value="">Any reference status</option><option>SynDive</option><option>Synaptome.db</option><option>G2Cdb</option><option>Connectome-seq</option></select></label>
 <label data-for="pairViews">Overlap<select id="matchCount"><option value="">Any number</option><option value="1">Unique to one</option><option value="2+">Shared by two or more</option><option value="2">Exactly two</option><option value="3">Exactly three</option><option value="4">All four</option><option value="0">No both-end match</option></select></label>
 <label data-for="pairViews">Binding evidence<select id="bindingStatus"><option value="">All 14 source rows</option><option value="direct">Direct binding supported</option><option value="screen">Binding screen support</option><option value="indirect">Indirect pathway crosstalk</option><option value="unverified">Direct binding unverified</option></select></label>
-<label data-for="directions">Arrow meaning<select id="arrowMode"><option value="molecular">Reviewed molecular interaction</option><option value="synaptic">Predicted synaptic transmission</option><option value="resource">Archived LIANA convention</option></select></label>
+<label data-for="arrowMeaning">Arrow meaning<select id="arrowMode"><option value="molecular">Reviewed molecular interaction</option><option value="synaptic">Predicted synaptic transmission</option><option value="resource">Archived LIANA convention</option></select></label>
 <label class="tick" data-for="pairViews"><input id="assay" type="checkbox">Indexed pair assay only</label>
 <label data-for="circos">Isolate a ribbon<select id="oneRibbon"><option value="">All matching pairs</option></select></label>
 <label>Gene filter<input id="filter" type="search" placeholder="e.g. Cntnap5c or Ptn"></label>
 </div>
 <details id="appearance" open><summary>Plot appearance &amp; poster sizing</summary><div class="controls">
 <label data-for="matrix">Chart style<select id="style"><option value="tile">Heatmap</option><option value="dot">Dot plot</option></select></label>
-<label data-for="matrix">Low / negative<input type="color" id="low" value="#276391"></label><label data-for="matrix">High / positive<input type="color" id="high" value="#ae3f28"></label>
+<label data-for="signedColors">Low / negative<input type="color" id="low" value="#276391"></label><label data-for="signedColors">High / positive<input type="color" id="high" value="#ae3f28"></label>
 <label>Text size (px)<input id="fontsize" type="range" min="12" max="18" value="13"></label>
 <label data-for="binding">Figure width (px)<input id="bindingWidth" type="number" min="620" max="1600" step="20" value="1180"></label>
 <label data-for="binding">Minimum row height (px)<input id="bindingRowHeight" type="number" min="64" max="160" step="2" value="110"></label>
 <button data-for="binding" id="compactBinding" type="button">Compact poster layout</button>
+<label data-for="binding-heatmap">Heatmap width (px)<input id="heatmapWidth" type="number" min="820" max="1800" step="20" value="1120"></label>
+<label data-for="binding-heatmap">Heatmap row height (px)<input id="heatmapRowHeight" type="number" min="24" max="80" step="2" value="30"></label>
+<label data-for="binding-heatmap">RNA color limit |log₂FC|<input id="heatmapLimit" type="number" min="0.01" max="100" step="0.1" placeholder="Auto"></label>
+<label class="tick" data-for="binding-heatmap"><input id="heatmapValues" type="checkbox" checked>Fold-change values</label>
+<label class="tick" data-for="binding-heatmap"><input id="heatmapKey" type="checkbox" checked>Full compartment key</label>
+<label class="tick" data-for="binding-heatmap"><input id="heatmapBoundary" type="checkbox">Plot boundary</label>
+<label data-for="binding-heatmap">PNG resolution<select id="heatmapRasterScale"><option value="2">2×</option><option value="4" selected>4×</option><option value="6">6×</option></select></label>
 <label data-for="matrix">Dot size <input id="dotsize" type="range" min="4" max="13" value="9"></label>
 <label data-for="matrix">Row height <input id="spacing" type="range" min="23" max="46" value="30"></label>
 <label class="tick" data-for="matrix"><input id="values" type="checkbox" checked>Show values</label><label data-for="directions">CA1 source color<input type="color" id="caColor" value="#187c78"></label>
@@ -59,4 +66,4 @@
 <article><h3>Synaptome.db</h3><p>Counts are distinct study PMIDs per gene, selected species, region and fraction. A separate file records indexed interaction assays for candidate protein pairs across the database. Their experimental context may differ from mouse hippocampus.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9710567/">Database publication</a> · <a href="https://bioconductor.posit.co/packages/3.22/data/annotation/vignettes/synaptome.db/inst/doc/synaptome_db_query.html">R query documentation</a></article>
 <article><h3>G2Cdb</h3><p>Mouse and human cortical postsynaptic density (PSD) and complex membership come from the G2C authors’ supplementary tables. AMPA and mGluR5 calls cover the proteins evaluated in those tables. Shared membership describes a preparation or complex. Synaptome.db can index some of the same studies.</p><a href="https://www.genes2cognition.org/publications/human-mouse-psp/">Bayés tables S1 and S2d</a> · <a href="https://www.genes2cognition.org/publications/tap-psd-95/">Fernández table S1</a></article>
 </div><h3>Download complete tables</h3><div id="files"></div><p><a href="https://github.com/Ali-Mujahid/satb2_snRNA/raw/refs/tags/ATLAS_RELEASE_TAG/analysis/synaptic_evidence_20261125/synaptic_evidence.zip">Download the offline explorer and all tables (ZIP)</a></p></section></main>
-<script src="../vendor/jspdf.umd.min.js"></script><script src="pair_views.js"></script><script src="binding_views.js"></script><script src="evidence.js"></script></body></html>
+<script src="../vendor/jspdf.umd.min.js"></script><script src="pair_views.js"></script><script src="binding_views.js"></script><script src="binding_heatmap.js"></script><script src="evidence.js"></script></body></html>

@@ -10,7 +10,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 site = root.parents[1] / 'site'
 source = root / 'reader'
-release = 'atlas-v3.14.3-poster-circos-20261130'
+release = 'atlas-v3.15.0-binding-heatmap-20261207'
 remote = f'https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/{release}/analysis/{root.name}/offline.html'
 
 def inline_script(path):
@@ -26,6 +26,7 @@ payload['pairRoles'] = compare_pairs(payload, root / 'results')
 data = json.dumps(payload, separators=(',', ':'), allow_nan=False).replace('<', r'\u003c')
 page = page.replace('<script src="pair_views.js"></script>', inline_script(source / 'pair_views.js'))
 page = page.replace('<script src="binding_views.js"></script>', inline_script(source / 'binding_views.js'))
+page = page.replace('<script src="binding_heatmap.js"></script>', inline_script(source / 'binding_heatmap.js'))
 page = page.replace('<script src="evidence.js"></script>', '<script type="application/json" id="sourceData">' + data + '</script>' + inline_script(source / 'evidence.js'))
 page = page.replace('ATLAS_RELEASE_TAG', release)
 (root / 'offline.html').write_text(page)

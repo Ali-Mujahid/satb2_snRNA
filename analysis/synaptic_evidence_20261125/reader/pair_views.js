@@ -1,7 +1,7 @@
 'use strict';
 const referenceNames = ['SynDive','Synaptome.db','G2Cdb','Connectome-seq'];
 const resourceForView = {syndive:'SynDive',synaptome:'Synaptome.db',g2c:'G2Cdb',connectome:'Connectome-seq'};
-const isPairView = name => ['pairs','overlap','circos','binding'].includes(name);
+const isPairView = name => ['pairs','overlap','circos','binding','binding-heatmap'].includes(name);
 const pairColumns = [
   ['binding_verdict','Reviewed binding evidence'],['corrected_pair','Reviewed molecular partners'],
   ['CA1_compartment','CA1 protein compartment'],['IN_compartment','IN protein compartment'],
