@@ -63,6 +63,7 @@ jobs:
           node tests/synaptic_binding_audit.cjs
           node tests/synaptic_figure_controls.cjs
           node tests/synaptic_binding_heatmap.cjs
+          node tests/synaptic_example_figures.cjs
           node tests/grm1_isoforms.cjs
           node tests/grm7_isoforms.cjs
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0

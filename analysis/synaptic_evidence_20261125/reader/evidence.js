@@ -1,6 +1,8 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const sources = {
+  'source-target':['Source–target candidate dotplot','One source panel with four target columns, following your cropped example. Choose the source population, dot color measurement and dot/line sizes. Gray grid lines link the dots; colored horizontal wires identify targets sharing the same retained candidate. Full candidate downloads retain all source populations. Adhesion is nondirectional; U/I direct direction is unresolved.'],
+  bipartite:['Two-sided CA1–interneuron connections','CA1 genes appear on the left and interneuron genes on the right, grouped by population. Node color is saved RNA log₂(cKO/WT); arrowheads follow reviewed molecular roles. Click a connection to isolate it.'],
   'binding-heatmap': ['Compact CA1–interneuron binding heatmap','Poster layout keeps four gene columns and reviewed molecular arrows, with no right-hand compartment or synaptic columns. Switch between heatmap and dotplot; color is RNA log₂(cKO/WT), and dot area is absolute fold change. Turn on ligand/receptor labels to identify the protein at each end: L ligand, R receptor, T binding target, A adhesion partner. U and I do not establish direct binding. The detailed layout retains the full audit.'],
   binding: ['Binding evidence and synaptic compartments','Compare all archived population rows with primary binding studies. Choose an arrow meaning to inspect molecular interactions, predicted synaptic transmission or the original database convention.'],
   connectome: ['Connectome-seq marker overlap', 'Compare the 30 published Purkinje-cell markers with your CA1 and interneuron DEGs. Color shows the local RNA effect for significant genes. The default view includes genes with at least one overlap.'],
@@ -12,6 +14,8 @@ const sources = {
   pairs: ['Directed ligand–receptor candidates', 'Read the cKO RNA change at each end of the interaction. Each row retains the original expressing populations and adds reviewed binding evidence, protein compartments and predicted synaptic direction. The table includes native pooled LIANA ranks, mouse support and the reference evidence.']
 };
 const findings = {
+  'source-target':'The default is one IN C6 source panel. Select any CA1/IN source, or optionally all four panels. A colored wire joins shared target coverage for one source and molecular pair; it is not target-to-target binding. Gray means no retained candidate, not an experimental negative. Rank is not binding confidence, genotype FDR or a factor loading.',
+  bipartite:'The default view has 19 population–gene nodes and 13 distinct connections from 14 archived records. Both directions are visible: CA1 PTN/SLIT1 candidates and interneuron CNTN3/FSTL5/SLIT2 candidates. Unverified and indirect links remain dashed and tip-free.',
   'binding-heatmap': 'All 14 archived rows are retained, including the reciprocal NRXN1–NLGN1 entries. Direct, screen-supported, indirect and unverified evidence remain distinct. A molecular receptor end does not imply a postsynaptic location or a change in inhibition.',
   binding: 'APP–GRM7 and PENK–GRM7 have unverified direct binding. SLIT2–DCC is an indirect guidance candidate. GRM7 is predominantly presynaptic. All local P60 contacts require validation.',
   connectome: 'Deep CA1 shares six of 25 testable panel genes (one up, five down, BH FDR 0.023). Superficial CA1 shares three of 25 (BH FDR 1.00). The enriched C5 result rests on Arhgap31, its sole DEG.',
@@ -114,7 +118,7 @@ function matrix() {
     headings=[['row','Gene'],['col','Reference collection'],['status','Source status']];
   } else {
     tableRows=selectedPairRows(pairRows).filter(x=>match(x.ligand)||match(x.receptor));
-    if(view==='circos')tableRows=isolateRibbon(tableRows);
+    if(['circos','bipartite'].includes(view))tableRows=isolateRibbon(tableRows);
     rows=[];cols=view==='overlap'?referenceNames:['CA1 RNA','Interneuron RNA'];
     for(const p of tableRows){
       const r=p.corrected_pair+'   ·   '+pop(p.corrected_source)+' / '+pop(p.corrected_target)+(p.binding_status==='unverified'?'  [UNVERIFIED]':p.binding_status==='indirect'?'  [INDIRECT]':p.binding_status==='screen'?'  [SCREEN]':'');
@@ -178,7 +182,7 @@ function svg(m){
   return parts.join('')+'</g></svg>';
 }
 function draw() {
-  document.querySelectorAll('[data-for]').forEach(el=>{el.hidden=!(el.dataset.for===view||(el.dataset.for==='other'&&view!=='connectome')||(el.dataset.for==='pairViews'&&isPairView(view))||(el.dataset.for==='matrix'&&!['circos','binding','binding-heatmap'].includes(view))||(el.dataset.for==='signedColors'&&!['circos','binding'].includes(view))||(el.dataset.for==='directions'&&['circos','binding','binding-heatmap'].includes(view))||(el.dataset.for==='bindingPoster'&&view==='binding-heatmap'&&value('heatmapLayout')==='poster')||(el.dataset.for==='bindingFull'&&view==='binding-heatmap'&&value('heatmapLayout')==='full')||(el.dataset.for==='arrowMeaning'&&['circos','binding'].includes(view)));});
+  document.querySelectorAll('[data-for]').forEach(el=>{el.hidden=!(el.dataset.for===view||(el.dataset.for==='other'&&view!=='connectome')||(el.dataset.for==='pairViews'&&isPairView(view))||(el.dataset.for==='matrix'&&!['circos','binding','binding-heatmap','source-target','bipartite'].includes(view))||(el.dataset.for==='signedColors'&&!['circos','binding'].includes(view))||(el.dataset.for==='directions'&&['circos','binding','binding-heatmap'].includes(view))||(el.dataset.for==='bindingPoster'&&view==='binding-heatmap'&&value('heatmapLayout')==='poster')||(el.dataset.for==='bindingFull'&&view==='binding-heatmap'&&value('heatmapLayout')==='full')||(el.dataset.for==='exampleFigures'&&['source-target','bipartite'].includes(view))||(el.dataset.for==='vectorFigures'&&['binding-heatmap','source-target','bipartite'].includes(view))||(el.dataset.for==='evidenceColors'&&['circos','binding','binding-heatmap','source-target','bipartite'].includes(view))||(el.dataset.for==='linkViews'&&['circos','bipartite'].includes(view))||(el.dataset.for==='arrowMeaning'&&['circos','binding'].includes(view)));});
   document.querySelectorAll('[data-view]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.view===view)));
   $('statsBox').hidden=view!=='connectome'; $('title').textContent=sources[view][0];$('guide').textContent=sources[view][1];$('message').textContent='';
   $('finding').textContent=findings[view];
@@ -188,16 +192,20 @@ function draw() {
   $('referenceBox').hidden=!isPairView(view);
   if(isPairView(view))renderOverlapTable(m.tableRows);
   renderBindingAudit(isPairView(view)?m.tableRows:[],data.bindingAudit);
-  figure=view==='circos'?circosFigure(m.tableRows):view==='binding'?bindingFigure(m.tableRows):view==='binding-heatmap'?bindingHeatmap(m.tableRows):svg(m);$('plot').innerHTML=figure;plottedRows=m.tableRows;columns=m.headings;
-  $('sizeNote').hidden=!['binding','circos','binding-heatmap'].includes(view);
+  figure=view==='circos'?circosFigure(m.tableRows):view==='binding'?bindingFigure(m.tableRows):view==='binding-heatmap'?bindingHeatmap(m.tableRows):view==='source-target'?sourceTargetDotFigure(m.tableRows):view==='bipartite'?bipartitePairFigure(m.tableRows):svg(m);$('plot').innerHTML=figure;plottedRows=m.tableRows;columns=m.headings;
+  $('sizeNote').hidden=!['binding','circos','binding-heatmap','source-target','bipartite'].includes(view);
   if(view==='binding'){
     const size=figure.match(/width="([\d.]+)" height="([\d.]+)"/);
     $('sizeNote').textContent='Figure: '+size[1]+' × '+size[2]+' px. Text stays '+Math.max(12,Number(value('fontsize')))+' px when you reduce width or row height; rows grow when needed to fit wrapped labels. SVG keeps this size, PNG exports at 2× resolution, and PDF keeps the same layout. Use the population / evidence filters above for a smaller panel.';
   }else if(view==='binding-heatmap'){
     const size=figure.match(/width="([\d.]+)" height="([\d.]+)"/);
     $('sizeNote').textContent='Figure: '+size[1]+' × '+size[2]+' px · '+m.tableRows.length+' archived rows. Gene names and arrows keep their text/mark sizes as the layout tightens; the minimum width grows when needed. Poster layout has molecular directions only; detailed layout adds separate synaptic and compartment annotations. Dot area, when selected, shows absolute RNA fold change (not detection). PNG exports at '+value('heatmapRasterScale')+'×; SVG remains vector. Full evidence, exact values and sources remain in the data table and TSV.';
+  }else if(['source-target','bipartite'].includes(view)){
+    const size=figure.match(/width="([\d.]+)" height="([\d.]+)"/);
+    $('sizeNote').textContent='Figure: '+size[1]+' × '+size[2]+' px · '+m.tableRows.length+' archived records. Width and spacing change independently of text. Colors encode the selected saved metric; line width is a display setting. SVG is editable vector; PNG exports at '+value('heatmapRasterScale')+'×. All local contacts remain predictions.';
   }else if(view==='circos')$('sizeNote').textContent='Filled arrowheads follow the selected Arrow meaning. Double heads identify adhesion; unresolved directions stay tip-free. Source colors and outer-ring colors are independent; all appearance settings apply to SVG, PNG, PDF and plot state.';
-  table('table',plottedRows,columns);$('tableTitle').textContent=isPairView(view)?'CA1 and interneuron genes and roles':'Plotted values';
+  table('table',plottedRows,columns);$('tableTitle').textContent=view==='source-target'?'Candidate records across all source populations':isPairView(view)?'CA1 and interneuron genes and roles':'Plotted values';
+  document.querySelector('[data-save="tsv"]').textContent=view==='source-target'?'Full candidate TSV':'Plotted data TSV';
 }
 function saveBlob(blob,name){
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
@@ -219,7 +227,7 @@ async function save(format){
   if(format==='json')return saveBlob(new Blob([JSON.stringify({view,settings:settings(),data:plottedRows},null,2)],{type:'application/json'}),base+'.json');
   const im=new Image(),url=URL.createObjectURL(blob);
   try {
-    im.src=url;await im.decode();const canvas=document.createElement('canvas');const rasterScale=view==='binding-heatmap'?Number(value('heatmapRasterScale')||4):2;canvas.width=im.width*rasterScale;canvas.height=im.height*rasterScale;
+    im.src=url;await im.decode();const canvas=document.createElement('canvas');const rasterScale=['binding-heatmap','source-target','bipartite'].includes(view)?Number(value('heatmapRasterScale')||4):2;canvas.width=im.width*rasterScale;canvas.height=im.height*rasterScale;
     canvas.getContext('2d').drawImage(im,0,0,canvas.width,canvas.height);
     if(format==='png'){const b=await new Promise(res=>canvas.toBlob(res,'image/png'));if(!b)throw Error('PNG conversion failed');saveBlob(b,base+'.png');}
     if(format==='pdf'){const pdf=new window.jspdf.jsPDF({unit:'pt',orientation:im.width>=im.height?'landscape':'portrait',format:[im.width,im.height],compress:true});

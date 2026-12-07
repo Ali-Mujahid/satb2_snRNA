@@ -1,0 +1,62 @@
+{
+  "claim": "Present the frozen CA1\u2013interneuron candidates as a faceted source\u2013target dotplot and a two-sided population/gene connection diagram, following the two supplied example forms.",
+  "source": "Frozen pairRoles from the existing synaptic-evidence atlas; no new scientific fits.",
+  "source_records": 14,
+  "pair_roles_sha256": "7ff2b72306c0432be8ebb55bb2e5898908495c4050a48fbb234bad895f32404c",
+  "forms": {
+    "source_target": {
+      "dimensions_px": [
+        480,
+        558
+      ],
+      "source_facets": "One selected source by default; optional all four",
+      "targets_per_facet": 4,
+      "molecular_pair_rows": 10,
+      "occupied_cells": 6,
+      "default_color": "CA1 RNA log2(cKO/WT)",
+      "other_color_choices": [
+        "IN RNA log2(cKO/WT)",
+        "Native pooled LIANA magnitude rank, lower is stronger"
+      ],
+      "dot_area": "Constant user-controlled radius; not detection or FDR.",
+      "gray": "Small gray: no entry in selected candidate set; large gray dashed: indirect/unverified. Neither means an experimental negative.",
+      "default_source": "IN_C6",
+      "all_sources_occupied_cells": 13,
+      "shared_target_wires": "Join retained direct/screen-supported target entries for the same source and molecular pair. These are shared candidate placements, not target-to-target signaling.",
+      "uncertain_style": "U/I large gray dashed dots; native values retained in metadata and source tables."
+    },
+    "bipartite": {
+      "dimensions_px": [
+        760,
+        656
+      ],
+      "left": "CA1 superficial C2+C3 / deep C1+C5",
+      "right": "Original inhibitory C1 and parent C6",
+      "population_gene_nodes": 19,
+      "distinct_connections": 13,
+      "node_color": "RNA log2(cKO/WT)",
+      "line_width": "Constant display setting; not interaction strength."
+    }
+  },
+  "alias_rule": "Only identical corrected partners, population endpoints, RNA effects, magnitude rank and binding tier share a glyph/connection. The reciprocal NRXN1\u2013NLGN1 resource records meet this rule. All original rows remain in TSV and JSON.",
+  "directions": "Single tip to reviewed receptor/binding target, two tips for adhesion. Unverified and indirect links have no directional tips; source-target U/I placements follow archived expression roles.",
+  "certainty": "Screen, indirect and unverified evidence remain distinct from direct binding. All local P60 cell contacts are predictions.",
+  "exclusions": "No C8 in superficial, no replacement of parent C6 with C6.0; no invented factor loadings, TPM, scores or absent interactions.",
+  "type_px": 13,
+  "formats": [
+    "editable vector SVG",
+    "PNG with 2x/4x/6x atlas export",
+    "PDF",
+    "full source TSV",
+    "plot state JSON"
+  ],
+  "validation": [
+    "19 exact raw node RNA values",
+    "all 14 native magnitude ranks retained in source data",
+    "all 13 reviewed arrows checked",
+    "final-size and grayscale renders",
+    "typography and no clipping",
+    "filter/empty and size/color controls",
+    "frozen source immutability"
+  ]
+}
