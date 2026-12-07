@@ -1,7 +1,7 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const sources = {
-  'binding-heatmap': ['Compact CA1–interneuron binding heatmap','Each archived row is shown across four expressing populations. RNA tiles show gene, up/down direction and saved log₂ fold change. Molecular arrows and predicted pre-to-post transmission are separate columns; the numbered compartment key retains the published protein locations.'],
+  'binding-heatmap': ['Compact CA1–interneuron binding heatmap','Poster layout keeps four gene columns and reviewed molecular arrows, with no right-hand compartment or synaptic columns. Switch between heatmap and dotplot; color is RNA log₂(cKO/WT), and dot area is absolute fold change. The detailed layout retains the full audit.'],
   binding: ['Binding evidence and synaptic compartments','Compare all archived population rows with primary binding studies. Choose an arrow meaning to inspect molecular interactions, predicted synaptic transmission or the original database convention.'],
   connectome: ['Connectome-seq marker overlap', 'Compare the 30 published Purkinje-cell markers with your CA1 and interneuron DEGs. Color shows the local RNA effect for significant genes. The default view includes genes with at least one overlap.'],
   syndive: ['CA1 stratum proteomics', 'Inspect each ligand or receptor across CA1 strata. The FASS fraction contains sorted synaptosomes. Values are median stratum log₂ fold changes across unambiguous protein groups. A star marks support from at least one group passing the authors’ significance criterion.'],
@@ -178,7 +178,7 @@ function svg(m){
   return parts.join('')+'</g></svg>';
 }
 function draw() {
-  document.querySelectorAll('[data-for]').forEach(el=>{el.hidden=!(el.dataset.for===view||(el.dataset.for==='other'&&view!=='connectome')||(el.dataset.for==='pairViews'&&isPairView(view))||(el.dataset.for==='matrix'&&!['circos','binding','binding-heatmap'].includes(view))||(el.dataset.for==='signedColors'&&!['circos','binding'].includes(view))||(el.dataset.for==='directions'&&['circos','binding','binding-heatmap'].includes(view))||(el.dataset.for==='arrowMeaning'&&['circos','binding'].includes(view)));});
+  document.querySelectorAll('[data-for]').forEach(el=>{el.hidden=!(el.dataset.for===view||(el.dataset.for==='other'&&view!=='connectome')||(el.dataset.for==='pairViews'&&isPairView(view))||(el.dataset.for==='matrix'&&!['circos','binding','binding-heatmap'].includes(view))||(el.dataset.for==='signedColors'&&!['circos','binding'].includes(view))||(el.dataset.for==='directions'&&['circos','binding','binding-heatmap'].includes(view))||(el.dataset.for==='bindingPoster'&&view==='binding-heatmap'&&value('heatmapLayout')==='poster')||(el.dataset.for==='bindingFull'&&view==='binding-heatmap'&&value('heatmapLayout')==='full')||(el.dataset.for==='arrowMeaning'&&['circos','binding'].includes(view)));});
   document.querySelectorAll('[data-view]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.view===view)));
   $('statsBox').hidden=view!=='connectome'; $('title').textContent=sources[view][0];$('guide').textContent=sources[view][1];$('message').textContent='';
   $('finding').textContent=findings[view];
@@ -195,7 +195,7 @@ function draw() {
     $('sizeNote').textContent='Figure: '+size[1]+' × '+size[2]+' px. Text stays '+Math.max(12,Number(value('fontsize')))+' px when you reduce width or row height; rows grow when needed to fit wrapped labels. SVG keeps this size, PNG exports at 2× resolution, and PDF keeps the same layout. Use the population / evidence filters above for a smaller panel.';
   }else if(view==='binding-heatmap'){
     const size=figure.match(/width="([\d.]+)" height="([\d.]+)"/);
-    $('sizeNote').textContent='Figure: '+size[1]+' × '+size[2]+' px · '+m.tableRows.length+' archived rows. Width and row spacing preserve text size; a minimum width grows with larger text. All molecular and predicted synaptic directions appear together, independent of the other views’ arrow setting. PNG exports at '+value('heatmapRasterScale')+'×; SVG remains vector. Full evidence, exact values and sources remain in the data table and TSV.';
+    $('sizeNote').textContent='Figure: '+size[1]+' × '+size[2]+' px · '+m.tableRows.length+' archived rows. Gene names and arrows keep their text/mark sizes as the layout tightens; the minimum width grows when needed. Poster layout has molecular directions only; detailed layout adds separate synaptic and compartment annotations. Dot area, when selected, shows absolute RNA fold change (not detection). PNG exports at '+value('heatmapRasterScale')+'×; SVG remains vector. Full evidence, exact values and sources remain in the data table and TSV.';
   }else if(view==='circos')$('sizeNote').textContent='Filled arrowheads follow the selected Arrow meaning. Double heads identify adhesion; unresolved directions stay tip-free. Source colors and outer-ring colors are independent; all appearance settings apply to SVG, PNG, PDF and plot state.';
   table('table',plottedRows,columns);$('tableTitle').textContent=isPairView(view)?'CA1 and interneuron genes and roles':'Plotted values';
 }
@@ -209,7 +209,7 @@ function downloadRoot(){
 }
 function settings(){return Object.fromEntries(inputs.map(e=>[e.id,e.type==='checkbox'?e.checked:e.value]));}
 async function save(format){
-  const base='SATB2_'+view,blob=new Blob([figure],{type:'image/svg+xml;charset=utf-8'});
+  const base='SATB2_'+view+(view==='binding-heatmap'&&value('heatmapLayout')==='poster'?'_poster_'+value('heatmapStyle'):''),blob=new Blob([figure],{type:'image/svg+xml;charset=utf-8'});
   if(format==='svg')return saveBlob(blob,base+'.svg');
   if(format==='tsv'){
     const keys=columns.map(c=>c[0]);const clean=s=>String(s??'').replace(/[\t\n\r]/g,' ');

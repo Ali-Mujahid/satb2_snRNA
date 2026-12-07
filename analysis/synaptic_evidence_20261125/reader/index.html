@@ -29,11 +29,14 @@
 <label data-for="binding">Figure width (px)<input id="bindingWidth" type="number" min="620" max="1600" step="20" value="1180"></label>
 <label data-for="binding">Minimum row height (px)<input id="bindingRowHeight" type="number" min="64" max="160" step="2" value="110"></label>
 <button data-for="binding" id="compactBinding" type="button">Compact poster layout</button>
-<label data-for="binding-heatmap">Heatmap width (px)<input id="heatmapWidth" type="number" min="820" max="1800" step="20" value="1120"></label>
-<label data-for="binding-heatmap">Heatmap row height (px)<input id="heatmapRowHeight" type="number" min="24" max="80" step="2" value="30"></label>
+<label data-for="binding-heatmap">Layout<select id="heatmapLayout"><option value="poster">Poster · four gene columns</option><option value="full">Detailed · compartments and synaptic roles</option></select></label>
+<label data-for="bindingPoster">Poster chart<select id="heatmapStyle"><option value="tile">Heatmap</option><option value="dot">Dotplot</option></select></label>
+<label data-for="binding-heatmap">Figure width (px)<input id="heatmapWidth" type="number" min="460" max="1800" step="20" value="600"></label>
+<label data-for="binding-heatmap">Row height (px)<input id="heatmapRowHeight" type="number" min="20" max="80" step="2" value="24"></label>
 <label data-for="binding-heatmap">RNA color limit |log₂FC|<input id="heatmapLimit" type="number" min="0.01" max="100" step="0.1" placeholder="Auto"></label>
-<label class="tick" data-for="binding-heatmap"><input id="heatmapValues" type="checkbox" checked>Fold-change values</label>
-<label class="tick" data-for="binding-heatmap"><input id="heatmapKey" type="checkbox" checked>Full compartment key</label>
+<label class="tick" data-for="binding-heatmap"><input id="heatmapValues" type="checkbox">Fold-change values</label>
+<label class="tick" data-for="bindingFull"><input id="heatmapKey" type="checkbox" checked>Full compartment key</label>
+<label data-for="bindingPoster">Maximum dot radius (px)<input id="heatmapDotSize" type="range" min="2" max="12" value="7"></label>
 <label class="tick" data-for="binding-heatmap"><input id="heatmapBoundary" type="checkbox">Plot boundary</label>
 <label data-for="binding-heatmap">PNG resolution<select id="heatmapRasterScale"><option value="2">2×</option><option value="4" selected>4×</option><option value="6">6×</option></select></label>
 <label data-for="matrix">Dot size <input id="dotsize" type="range" min="4" max="13" value="9"></label>
@@ -66,4 +69,4 @@
 <article><h3>Synaptome.db</h3><p>Counts are distinct study PMIDs per gene, selected species, region and fraction. A separate file records indexed interaction assays for candidate protein pairs across the database. Their experimental context may differ from mouse hippocampus.</p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9710567/">Database publication</a> · <a href="https://bioconductor.posit.co/packages/3.22/data/annotation/vignettes/synaptome.db/inst/doc/synaptome_db_query.html">R query documentation</a></article>
 <article><h3>G2Cdb</h3><p>Mouse and human cortical postsynaptic density (PSD) and complex membership come from the G2C authors’ supplementary tables. AMPA and mGluR5 calls cover the proteins evaluated in those tables. Shared membership describes a preparation or complex. Synaptome.db can index some of the same studies.</p><a href="https://www.genes2cognition.org/publications/human-mouse-psp/">Bayés tables S1 and S2d</a> · <a href="https://www.genes2cognition.org/publications/tap-psd-95/">Fernández table S1</a></article>
 </div><h3>Download complete tables</h3><div id="files"></div><p><a href="https://github.com/Ali-Mujahid/satb2_snRNA/raw/refs/tags/ATLAS_RELEASE_TAG/analysis/synaptic_evidence_20261125/synaptic_evidence.zip">Download the offline explorer and all tables (ZIP)</a></p></section></main>
-<script src="../vendor/jspdf.umd.min.js"></script><script src="pair_views.js"></script><script src="binding_views.js"></script><script src="binding_heatmap.js"></script><script src="evidence.js"></script></body></html>
+<script src="../vendor/jspdf.umd.min.js"></script><script src="pair_views.js"></script><script src="binding_views.js"></script><script src="binding_heatmap.js"></script><script src="binding_poster.js"></script><script src="evidence.js"></script></body></html>

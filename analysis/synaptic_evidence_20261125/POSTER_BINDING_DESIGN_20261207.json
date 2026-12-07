@@ -1,0 +1,46 @@
+{
+  "claim": "Display the archived CA1\u2013interneuron candidates and RNA effects in a compact poster panel, preserving molecular directions and evidence tiers.",
+  "source": "results/data.json + frozen binding audit / pairRoles",
+  "source_rows": 14,
+  "pair_roles_sha256": "7ff2b72306c0432be8ebb55bb2e5898908495c4050a48fbb234bad895f32404c",
+  "visual_forms": [
+    "four-column RNA heatmap",
+    "four-column RNA dotplot"
+  ],
+  "metric": "saved DESeq2 log2(cKO/WT), not LIANA score or detection",
+  "population_order": [
+    "CA1 superficial C2+C3",
+    "CA1 deep C1+C5",
+    "IN C1 PV-associated",
+    "IN C6 SST parent"
+  ],
+  "dimensions_css_px": [
+    600,
+    520
+  ],
+  "font_css_px": 13,
+  "font_points_at_native_size": 9.75,
+  "directions": "Reviewed molecular arrow orientation; a single tip identifies receptor end, double tips adhesion; U and I have no tips. Molecular arrows are not synaptic flow.",
+  "removed_visual_columns": [
+    "separate binding-verdict column (retained as D/S/I/U flags)",
+    "predicted synaptic direction",
+    "CA1 compartment code",
+    "IN compartment code",
+    "compartment key"
+  ],
+  "preserved_in_detail": "All source rows, raw fold changes, compartments, synaptic directions, FDRs, binding text and citations remain in the detailed layout / tables / downloads.",
+  "dot_encoding": "Signed RNA color; dot area proportional to abs(log2FC) / maximum absolute effect in selected rows. Dot-size control changes maximum radius independently of color limits.",
+  "uncertainty": "No new confidence intervals or mechanistic binding strengths inferred. All local P60 contacts remain predictions.",
+  "outputs": [
+    "editable SVG",
+    "high-resolution PNG",
+    "atlas export PDF",
+    "full plotted TSV",
+    "plot-state JSON"
+  ],
+  "references": [
+    "skill north-star grammar: whitespace, unboxed matrix, direct text labels",
+    "top_reference_set entries 4, 5 and 10; sparse table hierarchy and heatmap grammar"
+  ],
+  "validation": "Final-size / grayscale rendering; archived row-by-row gene, sign, fold-change, evidence and molecular-direction assertions; dot area scaling and color-limit independence; original frozen-data checks."
+}

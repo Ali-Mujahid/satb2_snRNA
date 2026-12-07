@@ -19,6 +19,9 @@ function heatmapColor(p){
   return value(p.corrected_source.startsWith('CA1')?'caColor':'inColor');
 }
 function bindingHeatmap(rows){
+  return value('heatmapLayout')==='full'?auditBindingHeatmap(rows):posterBindingFigure(rows);
+}
+function auditBindingHeatmap(rows){
   const fs=figureNumber('fontsize',13,12,24),lh=fs*1.25,margin=16;
   const width=Math.max(figureNumber('heatmapWidth',1120,820,1800),Math.ceil(fs*60+2*margin));
   const values=$('heatmapValues')?.checked!==false,key=$('heatmapKey')?.checked!==false;
