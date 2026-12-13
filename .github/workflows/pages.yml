@@ -1,6 +1,8 @@
 name: Publish SATB2 atlas
 on:
   push:
+    branches: ['main']
+    paths: ['site/brain-expression/index.html']
     tags: ['atlas-v*']
   workflow_dispatch:
 permissions:
