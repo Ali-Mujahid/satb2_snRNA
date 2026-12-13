@@ -1,0 +1,4456 @@
+code,pdf_page,label,n,mapped,positive
+U-Cortex,1,All profiles,709372,709372,369971
+U-Cortex,1,ExNeu,374558,374558,307065
+U-Cortex,1,IN,152206,152206,31955
+U-Cortex,1,AST,67868,67868,10581
+U-Cortex,1,OL,40875,40875,4146
+U-Cortex,1,OPC,31392,31392,4284
+U-Cortex,1,MG,15957,15957,1967
+U-Cortex,1,GLIALPROG,10688,10688,5811
+U-Cortex,1,VASC,10536,10536,1795
+U-Cortex,1,OUT,5292,5292,2367
+U-Prenatal,2,All profiles,691928,691928,154202
+U-Prenatal,2,neuron,329685,329685,137413
+U-Prenatal,2,interneuron,148332,148332,5294
+U-Prenatal,2,dividing,74949,74949,2953
+U-Prenatal,2,radial glia,57028,57028,3151
+U-Prenatal,2,astrocyte,27763,27763,691
+U-Prenatal,2,oligodendrocyte,21498,21498,951
+U-Prenatal,2,intermediate progenitor cell,9655,9655,719
+U-Prenatal,2,microglia,9626,9626,1100
+U-Prenatal,2,endothelial,9349,9349,731
+U-Prenatal,2,outlier,4043,4043,1199
+U-HipLife,3,All profiles,224464,224464,29549
+U-HipLife,3,Glut.N,98162,98162,26364
+U-HipLife,3,OLIG,44690,44690,1224
+U-HipLife,3,AST,27525,27525,746
+U-HipLife,3,GABA.N,25089,25089,241
+U-HipLife,3,OPC,17177,17177,278
+U-HipLife,3,MG,5877,5877,78
+U-HipLife,3,Ependymal,2417,2417,307
+U-HipLife,3,Endothelial,2133,2133,40
+U-HipLife,3,Choroid.plexus,1221,1221,270
+U-HipLife,3,Cajal-Retzius,173,173,1
+PFC-lifespan,4,All profiles,1307674,1307674,439754
+PFC-lifespan,4,Oligo,415375,415375,74654
+PFC-lifespan,4,Astro,149692,149692,31557
+PFC-lifespan,4,EN_L2_3_IT,149135,149135,144272
+PFC-lifespan,4,OPC,105589,105589,10619
+PFC-lifespan,4,Micro,64804,64804,8038
+PFC-lifespan,4,IN_VIP,63969,63969,6288
+PFC-lifespan,4,IN_SST,59700,59700,5989
+PFC-lifespan,4,IN_PVALB,44573,44573,5206
+PFC-lifespan,4,EN_L3_5_IT_3,40180,40180,39011
+PFC-lifespan,4,EN_L3_5_IT_2,39372,39372,38548
+PFC-lifespan,4,IN_ADARB2,26128,26128,2668
+PFC-lifespan,5,Endo,21596,21596,2143
+PFC-lifespan,5,IN_LAMP5_RELN,16927,16927,1636
+PFC-lifespan,5,EN_L6_IT_1,15535,15535,15169
+PFC-lifespan,5,EN_L3_5_IT_1,15047,15047,14778
+PFC-lifespan,5,EN_L6_CT,11677,11677,10760
+PFC-lifespan,5,PC,11078,11078,2420
+PFC-lifespan,5,EN_L6B,9624,9624,9396
+PFC-lifespan,5,IN_PVALB_CHC,9291,9291,879
+PFC-lifespan,5,VLMC,9230,9230,1109
+PFC-lifespan,5,IN_LAMP5_LHX6,7842,7842,844
+PFC-lifespan,5,EN_L5_6_NP,7834,7834,7613
+PFC-lifespan,5,EN_L6_IT_2,4943,4943,4867
+PFC-lifespan,6,PVM,3268,3268,415
+PFC-lifespan,6,SMC,2623,2623,437
+PFC-lifespan,6,Adaptive,2331,2331,146
+PFC-lifespan,6,EN_L5_ET,311,311,292
+U-Regions,7,All profiles,1353074,1353074,377114
+U-Regions,7,Exc,436014,436014,306720
+U-Regions,7,Oli,408956,408956,41116
+U-Regions,7,Inh,159838,159838,1735
+U-Regions,7,Ast,127213,127213,11807
+U-Regions,7,Mic/Immune,107050,107050,7568
+U-Regions,7,Opc,80805,80805,2659
+U-Regions,7,Vasc/Epithelia,33198,33198,5509
+U-HipAxis,8,All profiles,129908,129908,13712
+U-HipAxis,8,Olig1,32123,32123,3334
+U-HipAxis,8,Olig2,22442,22442,1930
+U-HipAxis,8,OPC1,10111,10111,711
+U-HipAxis,8,Micro1,9532,9532,650
+U-HipAxis,8,Astro1,8411,8411,851
+U-HipAxis,8,Den.Gyr1,7267,7267,1038
+U-HipAxis,8,Micro2,6585,6585,535
+U-HipAxis,8,Olig3,5987,5987,143
+U-HipAxis,8,Olig4,4365,4365,680
+U-HipAxis,8,Pyr1,3472,3472,1855
+U-HipAxis,8,In1,3116,3116,201
+U-HipAxis,9,Olig5,2295,2295,112
+U-HipAxis,9,Astro2,2243,2243,251
+U-HipAxis,9,Pyr2,1982,1982,748
+U-HipAxis,9,In2,1766,1766,115
+U-HipAxis,9,Den.Gyr2,1487,1487,157
+U-HipAxis,9,Micro3,1445,1445,33
+U-HipAxis,9,Endo,1439,1439,138
+U-HipAxis,9,In3,1385,1385,85
+U-HipAxis,9,OPC2,849,849,20
+U-HipAxis,9,Den.Gyr3,465,465,28
+U-HipAxis,9,OPC3,465,465,46
+U-HipAxis,9,OPC4,370,370,24
+U-HipAxis,10,Astro3,306,306,27
+Biopsy,11,All profiles,11934,11934,608
+Biopsy,11,Unannotated nuclei,11934,11934,608
+CX001,12,All profiles,2092520,2092520,641306
+CX001,12,oligodendrocyte,1092600,1092600,223271
+CX001,12,L2/3 intratelencephalic projecting glutamatergic neuron,136661,136661,132629
+CX001,12,protoplasmic astrocyte,126971,126971,27654
+CX001,12,microglial cell,114636,114636,14476
+CX001,12,oligodendrocyte precursor cell,112575,112575,11686
+CX001,12,fibrous astrocyte,100422,100422,22637
+CX001,12,intratelencephalic-projecting glutamatergic cortical neuron,84131,84131,82425
+CX001,12,L4 intratelencephalic projecting glutamatergic neuron,59353,59353,57936
+CX001,12,pvalb GABAergic interneuron,46168,46168,4409
+CX001,12,VIP GABAergic interneuron,41455,41455,2971
+CX001,12,sst GABAergic interneuron,32419,32419,2224
+CX001,13,L6 intratelencephalic projecting glutamatergic neuron,20104,20104,19379
+CX001,13,lamp5 GABAergic interneuron,19881,19881,1868
+CX001,13,cholinergic neuron,12282,12282,1102
+CX001,13,cerebral cortex GABAergic interneuron,12242,12242,863
+CX001,13,L6 corticothalamic-projecting glutamatergic cortical neuron,12197,12197,8964
+CX001,13,ependymal cell,12090,12090,8188
+CX001,13,endothelial cell,11067,11067,728
+CX001,13,vascular leptomeningeal cell,9513,9513,1173
+CX001,13,L6b glutamatergic neuron of the primary motor cortex,7724,7724,7482
+CX001,13,L5/6 near-projecting glutamatergic neuron,7237,7237,6246
+CX001,13,pericyte,6443,6443,1254
+CX001,13,medium spiny neuron,5974,5974,607
+CX001,14,perivascular macrophage,3856,3856,495
+CX001,14,leukocyte,2358,2358,144
+CX001,14,smooth muscle cell,1908,1908,253
+CX001,14,L5 extratelencephalic projecting glutamatergic cortical neuron,253,253,242
+CX002,15,All profiles,638930,638930,68353
+CX002,15,neoplastic cell,352437,352437,51553
+CX002,15,microglial cell,103828,103828,1771
+CX002,15,oligodendrocyte,92295,92295,7435
+CX002,15,macrophage,38999,38999,549
+CX002,15,cycling myeloid cell,9037,9037,187
+CX002,15,myeloid cell,7321,7321,1075
+CX002,15,"CD8-positive, alpha-beta T cell",6734,6734,16
+CX002,15,epithelial cell,6566,6566,920
+CX002,15,glutamatergic neuron,4419,4419,3782
+CX002,15,GABAergic neuron,3800,3800,479
+CX002,15,"CD4-positive, alpha-beta T cell",3089,3089,11
+CX002,16,T cell,2650,2650,74
+CX002,16,vascular leptomeningeal cell,2024,2024,426
+CX002,16,"CD4-positive, CD25-positive, alpha-beta regulatory T cell",1910,1910,4
+CX002,16,"CD16-negative, CD56-bright natural killer cell, human",1419,1419,3
+CX002,16,"CD16-positive, CD56-dim natural killer cell, human",967,967,7
+CX002,16,B cell,651,651,26
+CX002,16,mast cell,248,248,0
+CX002,16,dendritic cell,242,242,0
+CX002,16,endothelial cell,183,183,35
+CX002,16,erythrocyte,71,71,0
+CX002,16,keratinocyte,40,40,0
+CX004,17,All profiles,543012,543012,21972
+CX004,17,microglial cell,502413,502413,19693
+CX004,17,perivascular macrophage,40599,40599,2279
+CX006,18,All profiles,1004112,1004112,13291
+CX006,18,granule cell,585936,585936,6258
+CX006,18,Bergmann glial cell,97153,97153,2173
+CX006,18,molecular layer interneuron,75727,75727,738
+CX006,18,astrocyte,43457,43457,764
+CX006,18,oligodendrocyte,37138,37138,1155
+CX006,18,Purkinje cell,36911,36911,226
+CX006,18,oligodendrocyte precursor cell,32354,32354,570
+CX006,18,microglial cell,24564,24564,473
+CX006,18,cerebellar Golgi cell,22424,22424,226
+CX006,18,unipolar brush cell,15561,15561,141
+CX006,18,endothelial cell,12598,12598,357
+CX006,19,interneuron,11888,11888,153
+CX006,19,pericyte,8401,8401,57
+CX007,20,All profiles,4502568,4502568,662679
+CX007,20,oligodendrocyte,1656143,1656143,124646
+CX007,20,granule cell,849359,849359,774
+CX007,20,glutamatergic neuron,689084,689084,473447
+CX007,20,astrocyte,423209,423209,36604
+CX007,20,microglial cell,247942,247942,10981
+CX007,20,matrix D2 medium spiny neuron,115968,115968,1732
+CX007,20,oligodendrocyte precursor cell,100041,100041,1194
+CX007,20,matrix D1 medium spiny neuron,78138,78138,1825
+CX007,20,VIP GABAergic interneuron,62177,62177,494
+CX007,20,pvalb GABAergic interneuron,51518,51518,570
+CX007,20,dopaminergic neuron,43647,43647,3236
+CX007,21,sst GABAergic interneuron,41445,41445,683
+CX007,21,lamp5 GABAergic interneuron,24453,24453,187
+CX007,21,cerebellar Golgi cell,22149,22149,1923
+CX007,21,capillary endothelial cell,19838,19838,1091
+CX007,21,Bergmann glial cell,15062,15062,586
+CX007,21,perivascular macrophage,13539,13539,755
+CX007,21,medium spiny neuron,9405,9405,118
+CX007,21,molecular layer interneuron,9124,9124,26
+CX007,21,fibroblast,8178,8178,982
+CX007,21,pvalb chandelier GABAergic interneuron,6655,6655,54
+CX007,21,pericyte,5671,5671,464
+CX007,21,T cell,3357,3357,30
+CX007,22,GABAergic neuron,3109,3109,29
+CX007,22,ependymal cell,1978,1978,203
+CX007,22,smooth muscle cell,895,895,41
+CX007,22,Purkinje cell,484,484,4
+CX010,23,All profiles,248998,248998,113995
+CX010,23,glutamatergic neuron,128653,128653,91315
+CX010,23,forebrain radial glial cell,55944,55944,8408
+CX010,23,neuronal-restricted precursor,31083,31083,5493
+CX010,23,GABAergic neuron,28110,28110,6883
+CX010,23,neuron,1856,1856,1003
+CX010,23,oligodendrocyte precursor cell,1580,1580,446
+CX010,23,brain vascular cell,887,887,285
+CX010,23,microglial cell,885,885,162
+CX013,24,All profiles,401253,401253,107682
+CX013,24,glial cell,335682,335682,98347
+CX013,24,myeloid cell,29836,29836,3547
+CX013,24,oligodendrocyte,15599,15599,2455
+CX013,24,T cell,8249,8249,749
+CX013,24,pericyte,4518,4518,1206
+CX013,24,neuron,4509,4509,967
+CX013,24,endothelial cell,2860,2860,411
+CX016,25,All profiles,77358,77358,11730
+CX016,25,oligodendrocyte,33262,33262,3036
+CX016,25,microglial cell,12150,12150,551
+CX016,25,oligodendrocyte precursor cell,7459,7459,437
+CX016,25,astrocyte,5950,5950,704
+CX016,25,L2/3 intratelencephalic projecting glutamatergic neuron,3320,3320,3034
+CX016,25,committed oligodendrocyte precursor,3185,3185,417
+CX016,25,caudal ganglionic eminence derived interneuron,3176,3176,170
+CX016,25,medial ganglionic eminence derived GABAergic interneuron,2817,2817,158
+CX016,25,L5 intratelencephalic projecting glutamatergic neuron,2361,2361,2096
+CX016,25,amygdala excitatory neuron,738,738,247
+CX016,25,lamp5 GABAergic interneuron,645,645,40
+CX016,26,brain vascular cell,623,623,43
+CX016,26,dentate gyrus neuron,622,622,226
+CX016,26,glutamatergic neuron,472,472,351
+CX016,26,fibroblast,313,313,20
+CX016,26,L5/6 near-projecting glutamatergic neuron,233,233,185
+CX016,26,hippocampal CA1-3 neuron,32,32,15
+CX017,27,All profiles,75583,75583,22758
+CX017,27,oligodendrocyte,37431,37431,3688
+CX017,27,glutamatergic neuron,18177,18177,17194
+CX017,27,GABAergic neuron,8310,8310,795
+CX017,27,astrocyte,5042,5042,571
+CX017,27,microglial cell,3038,3038,243
+CX017,27,oligodendrocyte precursor cell,3016,3016,218
+CX017,27,endothelial cell,247,247,16
+CX017,27,central nervous system macrophage,113,113,10
+CX017,27,perivascular cell,105,105,11
+CX017,27,pericyte,104,104,12
+CX018,28,All profiles,15177,15177,1481
+CX018,28,oligodendrocyte,6080,6080,805
+CX018,28,astrocyte,1638,1638,243
+CX018,28,oligodendrocyte precursor cell,1459,1459,65
+CX018,28,pvalb GABAergic interneuron,1296,1296,62
+CX018,28,microglial cell,1201,1201,87
+CX018,28,unknown,1138,1138,9
+CX018,28,TAC3-positive striatal interneuron,728,728,65
+CX018,28,GABAergic interneuron,679,679,21
+CX018,28,glutamatergic neuron,443,443,107
+CX018,28,sst GABAergic interneuron,414,414,14
+CX018,28,mural cell,39,39,2
+CX018,29,T cell,31,31,0
+CX018,29,endothelial cell,31,31,1
+CX019,30,All profiles,20571,20571,2038
+CX019,30,oligodendrocyte,6134,6134,851
+CX019,30,direct pathway medium spiny neuron,5891,5891,427
+CX019,30,indirect pathway medium spiny neuron,4919,4919,423
+CX019,30,astrocyte,1099,1099,186
+CX019,30,unknown,679,679,76
+CX019,30,oligodendrocyte precursor cell,669,669,28
+CX019,30,microglial cell,429,429,31
+CX019,30,pvalb GABAergic interneuron,338,338,1
+CX019,30,GABAergic interneuron,328,328,8
+CX019,30,immature microglial cell,63,63,2
+CX019,30,macrophage,22,22,5
+CX020,31,All profiles,15669,15669,5573
+CX020,31,oligodendrocyte,4584,4584,757
+CX020,31,glutamatergic neuron,4163,4163,4090
+CX020,31,GABAergic interneuron,1692,1692,143
+CX020,31,pvalb GABAergic interneuron,1370,1370,130
+CX020,31,VIP GABAergic interneuron,912,912,85
+CX020,31,oligodendrocyte precursor cell,911,911,103
+CX020,31,astrocyte,907,907,144
+CX020,31,microglial cell,784,784,87
+CX020,31,unknown,326,326,32
+CX020,31,neuron,20,20,2
+CX021,32,All profiles,10268,10268,1618
+CX021,32,oligodendrocyte,5912,5912,918
+CX021,32,astrocyte,1170,1170,192
+CX021,32,microglial cell,1161,1161,80
+CX021,32,oligodendrocyte precursor cell,838,838,58
+CX021,32,glutamatergic neuron,623,623,348
+CX021,32,GABAergic interneuron,330,330,9
+CX021,32,unknown,129,129,4
+CX021,32,mural cell,43,43,8
+CX021,32,pvalb GABAergic interneuron,36,36,1
+CX021,32,T cell,26,26,0
+CX022,33,All profiles,11202,11202,3632
+CX022,33,oligodendrocyte,5455,5455,963
+CX022,33,glutamatergic neuron,2388,2388,2373
+CX022,33,GABAergic interneuron,794,794,38
+CX022,33,pvalb GABAergic interneuron,786,786,70
+CX022,33,astrocyte,782,782,103
+CX022,33,oligodendrocyte precursor cell,572,572,53
+CX022,33,microglial cell,388,388,30
+CX022,33,mural cell,18,18,2
+CX022,33,macrophage,10,10,0
+CX022,33,T cell,9,9,0
+CX026,34,All profiles,65479,65479,6887
+CX026,34,microglial cell,10092,10092,1106
+CX026,34,capillary endothelial cell,8620,8620,155
+CX026,34,smooth muscle cell,7952,7952,682
+CX026,34,fibroblast,7633,7633,340
+CX026,34,endothelial cell of artery,7388,7388,170
+CX026,34,oligodendrocyte,6221,6221,475
+CX026,34,vein endothelial cell,4112,4112,155
+CX026,34,pericyte,3877,3877,357
+CX026,34,glutamatergic neuron,3583,3583,3155
+CX026,34,GABAergic neuron,1667,1667,68
+CX026,34,astrocyte,1482,1482,140
+CX026,35,T cell,1217,1217,20
+CX026,35,perivascular macrophage,1044,1044,45
+CX026,35,oligodendrocyte precursor cell,591,591,19
+CX034,36,All profiles,166785,166785,13472
+CX034,36,glioblast,41345,41345,2902
+CX034,36,glutamatergic neuron,27069,27069,5716
+CX034,36,radial glial cell,20655,20655,1684
+CX034,36,Purkinje cell,15088,15088,427
+CX034,36,microglial cell,9410,9410,170
+CX034,36,GABAergic neuron,9361,9361,231
+CX034,36,pericyte,6484,6484,290
+CX034,36,unknown,5801,5801,298
+CX034,36,endothelial cell,5139,5139,82
+CX034,36,interneuron,4586,4586,153
+CX034,36,oligodendrocyte precursor cell,3943,3943,421
+CX034,37,glycinergic neuron,2458,2458,89
+CX034,37,vascular leptomeningeal cell,2334,2334,97
+CX034,37,progenitor cell,2248,2248,209
+CX034,37,neuroblast (sensu Nematoda and Protostomia),1889,1889,230
+CX034,37,neural progenitor cell,1784,1784,134
+CX034,37,oligodendrocyte,1586,1586,113
+CX034,37,Schwann cell,1216,1216,72
+CX034,37,leukocyte,964,964,40
+CX034,37,dopaminergic neuron,578,578,7
+CX034,37,vascular associated smooth muscle cell,567,567,34
+CX034,37,serotonergic neuron,547,547,18
+CX034,37,sensory neuron of dorsal root ganglion,449,449,4
+CX034,38,perivascular macrophage,363,363,10
+CX034,38,committed oligodendrocyte precursor,358,358,18
+CX034,38,neuron,265,265,6
+CX034,38,neuroblast (sensu Vertebrata),190,190,14
+CX034,38,immature T cell,108,108,3
+CX045,39,All profiles,156726,156726,5366
+CX045,39,leptomeningeal cell,39277,39277,1385
+CX045,39,mesenchymal cell,17421,17421,499
+CX045,39,reticulocyte,16262,16262,9
+CX045,39,erythroblast,14174,14174,14
+CX045,39,choroid plexus epithelial cell,7903,7903,992
+CX045,39,erythroid progenitor cell,6203,6203,1
+CX045,39,fibroblast of choroid plexus,5889,5889,161
+CX045,39,mucosa-associated lymphoid tissue macrophage,4765,4765,109
+CX045,39,fibroblast,4453,4453,245
+CX045,39,pericyte,3953,3953,364
+CX045,39,neural progenitor cell,3942,3942,274
+CX045,40,capillary endothelial cell,3418,3418,108
+CX045,40,epithelial cell,2986,2986,167
+CX045,40,mesenchyme condensation cell,2315,2315,57
+CX045,40,Schwann cell precursor,2154,2154,97
+CX045,40,perivascular cell,1922,1922,129
+CX045,40,neuroblast (sensu Vertebrata),1863,1863,47
+CX045,40,smooth muscle cell,1280,1280,77
+CX045,40,neuronal-restricted precursor,1244,1244,118
+CX045,40,mesothelial cell of dura mater,1119,1119,29
+CX045,40,radial glial cell,1042,1042,47
+CX045,40,meningeal macrophage,1039,1039,43
+CX045,40,endothelial cell of artery,1020,1020,23
+CX045,41,embryonic blood vessel endothelial progenitor cell,977,977,19
+CX045,41,monocyte,946,946,14
+CX045,41,pinealocyte,827,827,36
+CX045,41,Schwann cell,806,806,32
+CX045,41,arachnoid barrier cell,681,681,10
+CX045,41,tip cell,647,647,20
+CX045,41,forebrain radial glial cell,598,598,37
+CX045,41,neuron,589,589,32
+CX045,41,vein endothelial cell,525,525,20
+CX045,41,glioblast (sensu Vertebrata),467,467,29
+CX045,41,endothelial cell of arteriole,447,447,19
+CX045,41,chondrocyte,443,443,9
+CX045,42,microglial cell,426,426,5
+CX045,42,endothelial cell,412,412,23
+CX045,42,neural crest cell,341,341,8
+CX045,42,choroid plexus macrophage,306,306,16
+CX045,42,dendritic cell,272,272,10
+CX045,42,interneuron,235,235,14
+CX045,42,metamyelocyte,206,206,0
+CX045,42,forebrain neuroblast,104,104,5
+CX045,42,megakaryocyte,100,100,2
+CX045,42,promyelocyte,98,98,1
+CX045,42,natural killer cell,93,93,0
+CX045,42,innate lymphoid cell,81,81,0
+CX045,43,retinal ganglion cell,80,80,4
+CX045,43,mast cell,79,79,0
+CX045,43,circulating fibrocyte,59,59,2
+CX045,43,mechanoreceptor cell,54,54,0
+CX045,43,platelet,45,45,0
+CX045,43,oligodendrocyte precursor cell,38,38,0
+CX045,43,retinal cell,27,27,2
+CX045,43,B cell,26,26,0
+CX045,43,common myeloid progenitor,19,19,1
+CX045,43,perivascular macrophage,16,16,1
+CX045,43,spinal cord radial glial cell,12,12,0
+CX054,44,All profiles,311964,311964,21774
+CX054,44,oligodendrocyte,160718,160718,11981
+CX054,44,neuron,69496,69496,2495
+CX054,44,astrocyte,56344,56344,5643
+CX054,44,microglial cell,20055,20055,1108
+CX054,44,mural cell,2163,2163,119
+CX054,44,endothelial cell,1323,1323,57
+CX054,44,ependymal cell,1165,1165,343
+CX054,44,fibroblast,700,700,28
+CX055,45,All profiles,101924,101924,15266
+CX055,45,oligodendrocyte,33143,33143,4289
+CX055,45,astrocyte,19071,19071,2203
+CX055,45,oligodendrocyte precursor cell,14090,14090,940
+CX055,45,glutamatergic neuron,9869,9869,6338
+CX055,45,GABAergic neuron,8941,8941,317
+CX055,45,microglial cell,6410,6410,279
+CX055,45,perivascular cell,4552,4552,299
+CX055,45,endothelial cell,2476,2476,92
+CX055,45,pericyte,1930,1930,350
+CX055,45,vascular leptomeningeal cell,986,986,45
+CX055,45,ependymal cell,456,456,114
+CX056,46,All profiles,10895,10895,1048
+CX056,46,T cell,5700,5700,162
+CX056,46,malignant cell,4990,4990,880
+CX056,46,monocyte,118,118,3
+CX056,46,B cell,50,50,1
+CX056,46,microglial cell,37,37,2
+CX057,47,All profiles,2096155,2096155,643010
+CX057,47,oligodendrocyte,1093520,1093520,223614
+CX057,47,glutamatergic neuron,328856,328856,316196
+CX057,47,astrocyte,227452,227452,50323
+CX057,47,GABAergic neuron,152393,152393,12380
+CX057,47,central nervous system macrophage,118515,118515,14977
+CX057,47,oligodendrocyte precursor cell,112585,112585,11687
+CX057,47,central nervous system neuron,18979,18979,1796
+CX057,47,mural cell,17865,17865,2681
+CX057,47,ependymal cell,12559,12559,8481
+CX057,47,endothelial cell,11070,11070,730
+CX057,47,leukocyte,2361,2361,145
+CX058,48,All profiles,417596,417596,187963
+CX058,48,glutamatergic neuron,277147,277147,182036
+CX058,48,GABAergic neuron,78411,78411,1991
+CX058,48,oligodendrocyte,36558,36558,2420
+CX058,48,astrocyte,14586,14586,1081
+CX058,48,oligodendrocyte precursor cell,5643,5643,186
+CX058,48,microglial cell,5070,5070,243
+CX058,48,blood vessel endothelial cell,181,181,6
+CX062,49,All profiles,191529,191529,22282
+CX062,49,oligodendrocyte,70957,70957,5783
+CX062,49,hippocampal granule cell,33950,33950,6195
+CX062,49,hippocampal astrocyte,25919,25919,1780
+CX062,49,oligodendrocyte precursor cell,17917,17917,587
+CX062,49,mature microglial cell,14917,14917,547
+CX062,49,hippocampal pyramidal neuron,12012,12012,6793
+CX062,49,hippocampal interneuron,9646,9646,283
+CX062,49,endothelial cell,3209,3209,95
+CX062,49,pericyte,687,687,94
+CX062,49,smooth muscle cell of the brain vasculature,668,668,64
+CX062,49,vascular leptomeningeal cell,558,558,21
+CX062,50,T cell,437,437,7
+CX062,50,vascular associated smooth muscle cell,414,414,25
+CX062,50,macrophage,238,238,8
+CX063,51,All profiles,61525,61525,17908
+CX063,51,oligodendrocyte,17108,17108,1549
+CX063,51,glutamatergic neuron,8984,8984,6601
+CX063,51,L2/3 intratelencephalic projecting glutamatergic neuron,8686,8686,6988
+CX063,51,astrocyte,5347,5347,682
+CX063,51,microglial cell,4674,4674,367
+CX063,51,oligodendrocyte precursor cell,4008,4008,298
+CX063,51,sst GABAergic interneuron,2636,2636,240
+CX063,51,pvalb GABAergic interneuron,2240,2240,250
+CX063,51,VIP GABAergic interneuron,2157,2157,185
+CX063,51,endothelial cell,1620,1620,301
+CX063,51,cerebral cortex GABAergic interneuron,1359,1359,112
+CX063,52,unknown,1308,1308,176
+CX063,52,lamp5 GABAergic interneuron,944,944,91
+CX063,52,committed oligodendrocyte precursor,291,291,58
+CX063,52,vascular leptomeningeal cell,163,163,10
+CX068,53,All profiles,61747,61747,11546
+CX068,53,oligodendrocyte,26882,26882,2966
+CX068,53,astrocyte,19054,19054,3236
+CX068,53,glutamatergic neuron,6015,6015,4629
+CX068,53,oligodendrocyte precursor cell,3393,3393,380
+CX068,53,inhibitory interneuron,2739,2739,96
+CX068,53,microglial cell,2018,2018,150
+CX068,53,vascular leptomeningeal cell,1060,1060,64
+CX068,53,endothelial cell,586,586,25
+CX069,54,All profiles,7629,7629,352
+CX069,54,malignant cell,6846,6846,346
+CX069,54,macrophage,305,305,2
+CX069,54,blood vessel endothelial cell,304,304,4
+CX069,54,T cell,172,172,0
+CX069,54,fibroblast,2,2,0
+CX088,55,All profiles,432555,432555,126749
+CX088,55,oligodendrocyte,142243,142243,15478
+CX088,55,glutamatergic neuron,134457,134457,97951
+CX088,55,astrocyte,59096,59096,6799
+CX088,55,inhibitory interneuron,39002,39002,2222
+CX088,55,oligodendrocyte precursor cell,27413,27413,1544
+CX088,55,microglial cell,21575,21575,2193
+CX088,55,endothelial cell of vascular tree,5920,5920,352
+CX088,55,pericyte,2570,2570,203
+CX088,55,T cell,279,279,7
+CX091,56,All profiles,232328,232328,131984
+CX091,56,glutamatergic neuron,30760,30760,23618
+CX091,56,oligodendrocyte,23357,23357,4000
+CX091,56,L4 intratelencephalic projecting glutamatergic neuron,20288,20288,18810
+CX091,56,forebrain radial glial cell,16662,16662,4220
+CX091,56,intratelencephalic-projecting glutamatergic cortical neuron,14400,14400,13897
+CX091,56,oligodendrocyte precursor cell,12105,12105,5162
+CX091,56,L2/3 intratelencephalic projecting glutamatergic neuron,11928,11928,11390
+CX091,56,neural progenitor cell,10609,10609,3650
+CX091,56,sst GABAergic interneuron,9893,9893,2059
+CX091,56,L5 intratelencephalic projecting glutamatergic neuron,9638,9638,9270
+CX091,56,L6 intratelencephalic projecting glutamatergic neuron,7868,7868,7670
+CX091,57,pvalb GABAergic interneuron,7506,7506,1204
+CX091,57,L6b glutamatergic cortical neuron,7466,7466,5967
+CX091,57,astrocyte,7244,7244,3423
+CX091,57,microglial cell,6446,6446,2781
+CX091,57,immature astrocyte,4741,4741,2014
+CX091,57,VIP GABAergic interneuron,4617,4617,747
+CX091,57,medial ganglionic eminence derived GABAergic interneuron,4213,4213,2059
+CX091,57,corticothalamic-projecting glutamatergic cortical neuron,4010,4010,2272
+CX091,57,caudal ganglionic eminence derived interneuron,2816,2816,1307
+CX091,57,GABAergic neuron,2597,2597,1387
+CX091,57,lamp5 GABAergic interneuron,2582,2582,215
+CX091,57,brain vascular cell,2572,2572,760
+CX091,58,near-projecting glutamatergic cortical neuron,1778,1778,1446
+CX091,58,sncg GABAergic interneuron,1640,1640,322
+CX091,58,unknown,1322,1322,596
+CX091,58,committed oligodendrocyte precursor,1256,1256,419
+CX091,58,L5 extratelencephalic projecting glutamatergic cortical neuron,1149,1149,1007
+CX091,58,Cajal-Retzius cell,865,865,312
+CX092,59,All profiles,637,637,130
+CX092,59,vascular leptomeningeal cell,637,637,130
+CX093,60,All profiles,16319,16319,5286
+CX093,60,astrocyte of the cerebral cortex,16319,16319,5286
+CX094,61,All profiles,57855,57855,12168
+CX094,61,oligodendrocyte,57855,57855,12168
+CX095,62,All profiles,4683,4683,778
+CX095,62,lamp5 GABAergic interneuron,4683,4683,778
+CX096,63,All profiles,8093,8093,1337
+CX096,63,lamp5 GABAergic interneuron,8093,8093,1337
+CX097,64,All profiles,3934,3934,628
+CX097,64,microglial cell,3934,3934,628
+CX098,65,All profiles,8213,8213,8110
+CX098,65,L6b glutamatergic cortical neuron,8213,8213,8110
+CX099,66,All profiles,35171,35171,34294
+CX099,66,L2/3-6 intratelencephalic projecting glutamatergic neuron,35171,35171,34294
+CX100,67,All profiles,28718,28718,4471
+CX100,67,VIP GABAergic interneuron,28718,28718,4471
+CX101,68,All profiles,1465,1465,283
+CX101,68,caudal ganglionic eminence derived interneuron,1465,1465,283
+CX102,69,All profiles,1875,1875,339
+CX102,69,pvalb chandelier GABAergic interneuron,1875,1875,339
+CX103,70,All profiles,563,563,547
+CX103,70,L5 extratelencephalic projecting glutamatergic cortical neuron,563,563,547
+CX104,71,All profiles,19711,19711,3453
+CX104,71,pvalb GABAergic interneuron,19711,19711,3453
+CX105,72,All profiles,582,582,122
+CX105,72,cerebral cortex endothelial cell,582,582,122
+CX106,73,All profiles,4112,4112,653
+CX106,73,sncg GABAergic interneuron,4112,4112,653
+CX107,74,All profiles,31924,31924,30677
+CX107,74,L2/3-6 intratelencephalic projecting glutamatergic neuron,31924,31924,30677
+CX108,75,All profiles,11244,11244,2247
+CX108,75,oligodendrocyte precursor cell,11244,11244,2247
+CX109,76,All profiles,28943,28943,4638
+CX109,76,sst GABAergic interneuron,28943,28943,4638
+CX110,77,All profiles,79631,79631,77192
+CX110,77,L2/3-6 intratelencephalic projecting glutamatergic neuron,79631,79631,77192
+CX111,78,All profiles,16668,16668,16500
+CX111,78,L2/3-6 intratelencephalic projecting glutamatergic neuron,16668,16668,16500
+CX112,79,All profiles,7156,7156,6177
+CX112,79,corticothalamic-projecting glutamatergic cortical neuron,7156,7156,6177
+CX113,80,All profiles,301,301,48
+CX113,80,sst GABAergic interneuron,301,301,48
+CX114,81,All profiles,6133,6133,5363
+CX114,81,near-projecting glutamatergic cortical neuron,6133,6133,5363
+CX115,82,All profiles,5399,5399,5351
+CX115,82,L2/3-6 intratelencephalic projecting glutamatergic neuron,5399,5399,5351
+CX117,83,All profiles,98848,98848,12389
+CX117,83,oligodendrocyte,62982,62982,9135
+CX117,83,astrocyte,8463,8463,1510
+CX117,83,oligodendrocyte precursor cell,6632,6632,156
+CX117,83,microglial cell,6630,6630,487
+CX117,83,indirect pathway medium spiny neuron,6172,6172,509
+CX117,83,direct pathway medium spiny neuron,5385,5385,469
+CX117,83,inhibitory interneuron,1167,1167,40
+CX117,83,medium spiny neuron,593,593,32
+CX117,83,endothelial cell,581,581,44
+CX117,83,mural cell,243,243,7
+CX118,84,All profiles,27092,27092,6772
+CX118,84,choroid plexus epithelial cell,21198,21198,6357
+CX118,84,mesenchymal cell,3208,3208,117
+CX118,84,neural cell,906,906,59
+CX118,84,macrophage,709,709,32
+CX118,84,ependymal cell,608,608,175
+CX118,84,glial cell,318,318,20
+CX118,84,cerebral cortex endothelial cell,145,145,12
+CX119,85,All profiles,38217,38217,11556
+CX119,85,oligodendrocyte,10259,10259,1460
+CX119,85,astrocyte,5632,5632,682
+CX119,85,L2/3 intratelencephalic projecting glutamatergic neuron,5425,5425,4382
+CX119,85,L4 intratelencephalic projecting glutamatergic neuron,3978,3978,3086
+CX119,85,oligodendrocyte precursor cell,2671,2671,146
+CX119,85,cerebral cortex neuron,2060,2060,493
+CX119,85,VIP GABAergic interneuron,1964,1964,58
+CX119,85,microglial cell,1949,1949,193
+CX119,85,pvalb GABAergic interneuron,1274,1274,31
+CX119,85,L5/6 near-projecting glutamatergic neuron,1186,1186,944
+CX119,85,sst GABAergic interneuron,935,935,46
+CX119,86,cerebral cortex GABAergic interneuron,595,595,8
+CX119,86,endothelial cell,289,289,27
+CX129,87,All profiles,66719,66719,29640
+CX129,87,neuron,34506,34506,25871
+CX129,87,oligodendrocyte,18584,18584,2328
+CX129,87,astrocyte,8532,8532,1054
+CX129,87,oligodendrocyte precursor cell,2591,2591,133
+CX129,87,microglial cell,1638,1638,145
+CX129,87,endothelial cell,868,868,109
+CX130,88,All profiles,160658,160658,77295
+CX130,88,neuron,89343,89343,66908
+CX130,88,oligodendrocyte,44062,44062,6164
+CX130,88,astrocyte,14802,14802,2795
+CX130,88,oligodendrocyte precursor cell,6089,6089,588
+CX130,88,microglial cell,4748,4748,555
+CX130,88,endothelial cell,1614,1614,285
+CX131,89,All profiles,113106,113106,45580
+CX131,89,neuron,50346,50346,36832
+CX131,89,oligodendrocyte,36238,36238,4938
+CX131,89,astrocyte,15755,15755,2732
+CX131,89,oligodendrocyte precursor cell,3952,3952,293
+CX131,89,microglial cell,3741,3741,363
+CX131,89,endothelial cell,3074,3074,422
+CX132,90,All profiles,120807,120807,58337
+CX132,90,neuron,67959,67959,51604
+CX132,90,oligodendrocyte,31415,31415,4297
+CX132,90,astrocyte,12914,12914,1788
+CX132,90,oligodendrocyte precursor cell,4362,4362,257
+CX132,90,microglial cell,2912,2912,254
+CX132,90,endothelial cell,1245,1245,137
+CX133,91,All profiles,124917,124917,34052
+CX133,91,glutamatergic neuron,38483,38483,29166
+CX133,91,cortical interneuron,20470,20470,299
+CX133,91,astrocyte,14403,14403,1019
+CX133,91,neural progenitor cell,13700,13700,1192
+CX133,91,oligodendrocyte,11431,11431,926
+CX133,91,oligodendrocyte precursor cell,9295,9295,581
+CX133,91,brain vascular cell,7283,7283,500
+CX133,91,inhibitory interneuron,4305,4305,28
+CX133,91,microglial cell,4012,4012,208
+CX133,91,ependymal cell,1535,1535,133
+CX134,92,All profiles,20470,20470,299
+CX134,92,forebrain neuroblast,9696,9696,140
+CX134,92,VIP GABAergic interneuron,3319,3319,81
+CX134,92,pvalb GABAergic interneuron,2095,2095,13
+CX134,92,sst GABAergic interneuron,1968,1968,12
+CX134,92,lamp5 GABAergic interneuron,1740,1740,19
+CX134,92,sncg GABAergic interneuron,605,605,19
+CX134,92,pvalb chandelier GABAergic interneuron,490,490,3
+CX134,92,caudal ganglionic eminence derived interneuron,457,457,5
+CX134,92,sst chodl GABAergic interneuron,100,100,7
+CX136,93,All profiles,172120,172120,56263
+CX136,93,oligodendrocyte,45918,45918,4719
+CX136,93,L2/3 intratelencephalic projecting glutamatergic neuron,35993,35993,34977
+CX136,93,astrocyte,23359,23359,2950
+CX136,93,oligodendrocyte precursor cell,9302,9302,623
+CX136,93,microglial cell,7556,7556,378
+CX136,93,sst GABAergic interneuron,7087,7087,533
+CX136,93,endothelial cell,6866,6866,466
+CX136,93,VIP GABAergic interneuron,6047,6047,443
+CX136,93,pvalb GABAergic interneuron,4949,4949,502
+CX136,93,L6 intratelencephalic projecting glutamatergic neuron of the primary motor cortex,4206,4206,4116
+CX136,93,pericyte,4030,4030,524
+CX136,94,lamp5 GABAergic interneuron,3236,3236,281
+CX136,94,inhibitory interneuron,2399,2399,204
+CX136,94,L6 corticothalamic-projecting glutamatergic cortical neuron,2150,2150,1864
+CX136,94,smooth muscle cell,2106,2106,308
+CX136,94,L6b glutamatergic cortical neuron,1739,1739,1710
+CX136,94,L5/6 near-projecting glutamatergic neuron of the primary motor cortex,1215,1215,1153
+CX136,94,pvalb chandelier GABAergic interneuron,1008,1008,70
+CX136,94,T cell,885,885,53
+CX136,94,macrophage,760,760,44
+CX136,94,vascular leptomeningeal cell,680,680,54
+CX136,94,L5 extratelencephalic projecting glutamatergic cortical neuron,256,256,247
+CX136,94,erythroid lineage cell,239,239,39
+CX136,95,myeloid cell,81,81,4
+CX136,95,B cell,53,53,1
+CX137,96,All profiles,180956,180956,12823
+CX137,96,cerebellar granule cell,66303,66303,6339
+CX137,96,Purkinje cell,42188,42188,1069
+CX137,96,macroglial cell,19623,19623,1547
+CX137,96,unknown,10154,10154,555
+CX137,96,oligodendrocyte,9431,9431,1457
+CX137,96,neuroblast (sensu Vertebrata),7232,7232,552
+CX137,96,interneuron,6805,6805,244
+CX137,96,unipolar brush cell,3847,3847,84
+CX137,96,GABAergic neuron,3828,3828,70
+CX137,96,glutamatergic neuron,2739,2739,100
+CX137,96,cerebellar granule cell precursor,2714,2714,475
+CX137,97,microglial cell,1581,1581,52
+CX137,97,Bergmann glial cell,1314,1314,83
+CX137,97,committed oligodendrocyte precursor,836,836,38
+CX137,97,oligodendrocyte precursor cell,697,697,59
+CX137,97,glioblast,540,540,24
+CX137,97,immature astrocyte,356,356,41
+CX137,97,meningeal macrophage,224,224,5
+CX137,97,noradrenergic cell,138,138,8
+CX137,97,progenitor cell,100,100,10
+CX137,97,leukocyte,86,86,2
+CX137,97,brain vascular cell,79,79,6
+CX137,97,T cell,64,64,2
+CX137,98,central nervous system macrophage,39,39,1
+CX137,98,erythroid lineage cell,38,38,0
+CX139,99,All profiles,17799,12896,2691
+CX139,99,oligodendrocyte,8180,7179,321
+CX139,99,neuron,5031,2662,2207
+CX139,99,astrocyte,1242,813,79
+CX139,99,endothelial cell,836,371,8
+CX139,99,pericyte,585,351,17
+CX139,99,microglial cell,428,232,12
+CX139,99,leukocyte,423,333,3
+CX139,99,macrophage,368,338,0
+CX139,99,progenitor cell,352,342,8
+CX139,99,oligodendrocyte precursor cell,242,213,34
+CX139,99,vascular associated smooth muscle cell,112,62,2
+CX141,100,All profiles,156285,156285,100673
+CX141,100,L2/3-6 intratelencephalic projecting glutamatergic neuron,85276,85276,84672
+CX141,100,sst GABAergic interneuron,13593,13593,1313
+CX141,100,pvalb GABAergic interneuron,11778,11778,1302
+CX141,100,VIP GABAergic interneuron,10219,10219,905
+CX141,100,oligodendrocyte,7876,7876,830
+CX141,100,lamp5 GABAergic interneuron,6416,6416,703
+CX141,100,near-projecting glutamatergic cortical neuron,3461,3461,3213
+CX141,100,L6b glutamatergic cortical neuron,3415,3415,3406
+CX141,100,corticothalamic-projecting glutamatergic cortical neuron,3116,3116,2776
+CX141,100,astrocyte of the cerebral cortex,3047,3047,495
+CX141,100,oligodendrocyte precursor cell,2392,2392,165
+CX141,101,sncg GABAergic interneuron,2025,2025,198
+CX141,101,microglial cell,1263,1263,117
+CX141,101,caudal ganglionic eminence derived interneuron,844,844,92
+CX141,101,pvalb chandelier GABAergic interneuron,728,728,46
+CX141,101,L5 extratelencephalic projecting glutamatergic cortical neuron,392,392,388
+CX141,101,vascular leptomeningeal cell,276,276,36
+CX141,101,cerebral cortex endothelial cell,168,168,16
+CX142,102,All profiles,110752,110752,67230
+CX142,102,L2/3-6 intratelencephalic projecting glutamatergic neuron,57226,57226,56482
+CX142,102,sst GABAergic interneuron,10156,10156,1021
+CX142,102,VIP GABAergic interneuron,8153,8153,865
+CX142,102,oligodendrocyte,7861,7861,1261
+CX142,102,pvalb GABAergic interneuron,6599,6599,825
+CX142,102,lamp5 GABAergic interneuron,4054,4054,395
+CX142,102,astrocyte of the cerebral cortex,3832,3832,692
+CX142,102,oligodendrocyte precursor cell,2724,2724,261
+CX142,102,microglial cell,1856,1856,197
+CX142,102,corticothalamic-projecting glutamatergic cortical neuron,1811,1811,1667
+CX142,102,sncg GABAergic interneuron,1767,1767,167
+CX142,103,L6b glutamatergic cortical neuron,1698,1698,1685
+CX142,103,near-projecting glutamatergic cortical neuron,1509,1509,1408
+CX142,103,caudal ganglionic eminence derived interneuron,617,617,75
+CX142,103,pvalb chandelier GABAergic interneuron,548,548,49
+CX142,103,L5 extratelencephalic projecting glutamatergic cortical neuron,155,155,149
+CX142,103,cerebral cortex endothelial cell,97,97,13
+CX142,103,vascular leptomeningeal cell,89,89,18
+CX144,104,All profiles,139054,139054,87595
+CX144,104,L2/3-6 intratelencephalic projecting glutamatergic neuron,76433,76433,75668
+CX144,104,sst GABAergic interneuron,13688,13688,811
+CX144,104,VIP GABAergic interneuron,10016,10016,517
+CX144,104,pvalb GABAergic interneuron,9050,9050,714
+CX144,104,oligodendrocyte,5949,5949,692
+CX144,104,lamp5 GABAergic interneuron,5310,5310,338
+CX144,104,corticothalamic-projecting glutamatergic cortical neuron,3431,3431,3038
+CX144,104,astrocyte of the cerebral cortex,2820,2820,348
+CX144,104,L6b glutamatergic cortical neuron,2598,2598,2580
+CX144,104,near-projecting glutamatergic cortical neuron,2356,2356,2018
+CX144,104,sncg GABAergic interneuron,2249,2249,120
+CX144,105,oligodendrocyte precursor cell,1281,1281,61
+CX144,105,microglial cell,1224,1224,87
+CX144,105,pvalb chandelier GABAergic interneuron,1198,1198,82
+CX144,105,caudal ganglionic eminence derived interneuron,820,820,50
+CX144,105,L5 extratelencephalic projecting glutamatergic cortical neuron,451,451,447
+CX144,105,cerebral cortex endothelial cell,94,94,8
+CX144,105,vascular leptomeningeal cell,86,86,16
+CX147,106,All profiles,135462,135462,80905
+CX147,106,L2/3-6 intratelencephalic projecting glutamatergic neuron,58492,58492,57721
+CX147,106,sst GABAergic interneuron,13464,13464,1075
+CX147,106,pvalb GABAergic interneuron,10447,10447,999
+CX147,106,VIP GABAergic interneuron,8342,8342,639
+CX147,106,lamp5 GABAergic interneuron,5971,5971,541
+CX147,106,corticothalamic-projecting glutamatergic cortical neuron,5878,5878,5621
+CX147,106,oligodendrocyte,5267,5267,728
+CX147,106,astrocyte of the cerebral cortex,5004,5004,832
+CX147,106,near-projecting glutamatergic cortical neuron,4141,4141,4028
+CX147,106,L6b glutamatergic cortical neuron,4084,4084,4065
+CX147,106,L5 extratelencephalic projecting glutamatergic cortical neuron,3826,3826,3745
+CX147,107,oligodendrocyte precursor cell,2978,2978,274
+CX147,107,microglial cell,2477,2477,199
+CX147,107,sncg GABAergic interneuron,2138,2138,155
+CX147,107,pvalb chandelier GABAergic interneuron,1425,1425,112
+CX147,107,caudal ganglionic eminence derived interneuron,1250,1250,122
+CX147,107,cerebral cortex endothelial cell,165,165,22
+CX147,107,vascular leptomeningeal cell,113,113,27
+CX150,108,All profiles,153159,153159,96314
+CX150,108,L2/3-6 intratelencephalic projecting glutamatergic neuron,78731,78731,78196
+CX150,108,sst GABAergic interneuron,14382,14382,964
+CX150,108,pvalb GABAergic interneuron,10724,10724,1132
+CX150,108,VIP GABAergic interneuron,10017,10017,631
+CX150,108,oligodendrocyte,8426,8426,1080
+CX150,108,lamp5 GABAergic interneuron,6729,6729,483
+CX150,108,corticothalamic-projecting glutamatergic cortical neuron,4924,4924,4644
+CX150,108,L6b glutamatergic cortical neuron,4390,4390,4375
+CX150,108,near-projecting glutamatergic cortical neuron,3273,3273,2939
+CX150,108,astrocyte of the cerebral cortex,3210,3210,345
+CX150,108,pvalb chandelier GABAergic interneuron,1889,1889,121
+CX150,109,sncg GABAergic interneuron,1821,1821,96
+CX150,109,microglial cell,1304,1304,85
+CX150,109,oligodendrocyte precursor cell,1141,1141,60
+CX150,109,L5 extratelencephalic projecting glutamatergic cortical neuron,1073,1073,1064
+CX150,109,caudal ganglionic eminence derived interneuron,877,877,64
+CX150,109,cerebral cortex endothelial cell,141,141,14
+CX150,109,vascular leptomeningeal cell,107,107,21
+CX151,110,All profiles,241077,241077,181472
+CX151,110,L2/3-6 intratelencephalic projecting glutamatergic neuron,166467,166467,163547
+CX151,110,sst GABAergic interneuron,14511,14511,823
+CX151,110,corticothalamic-projecting glutamatergic cortical neuron,13707,13707,9119
+CX151,110,pvalb GABAergic interneuron,12816,12816,964
+CX151,110,oligodendrocyte,7442,7442,873
+CX151,110,VIP GABAergic interneuron,6247,6247,340
+CX151,110,astrocyte of the cerebral cortex,4703,4703,640
+CX151,110,L6b glutamatergic cortical neuron,3531,3531,3486
+CX151,110,lamp5 GABAergic interneuron,3468,3468,235
+CX151,110,oligodendrocyte precursor cell,2264,2264,108
+CX151,110,microglial cell,1712,1712,109
+CX151,111,near-projecting glutamatergic cortical neuron,1565,1565,812
+CX151,111,pvalb chandelier GABAergic interneuron,1096,1096,64
+CX151,111,sncg GABAergic interneuron,816,816,39
+CX151,111,L5 extratelencephalic projecting glutamatergic cortical neuron,295,295,278
+CX151,111,caudal ganglionic eminence derived interneuron,243,243,17
+CX151,111,cerebral cortex endothelial cell,102,102,4
+CX151,111,vascular leptomeningeal cell,92,92,14
+CX152,112,All profiles,18400,18400,11909
+CX152,112,L2/3-6 intratelencephalic projecting glutamatergic neuron,9775,9775,9612
+CX152,112,sst GABAergic interneuron,2323,2323,149
+CX152,112,pvalb GABAergic interneuron,2175,2175,164
+CX152,112,VIP GABAergic interneuron,1131,1131,87
+CX152,112,lamp5 GABAergic interneuron,819,819,72
+CX152,112,near-projecting glutamatergic cortical neuron,706,706,676
+CX152,112,corticothalamic-projecting glutamatergic cortical neuron,552,552,517
+CX152,112,L5 extratelencephalic projecting glutamatergic cortical neuron,330,330,317
+CX152,112,L6b glutamatergic cortical neuron,296,296,296
+CX152,112,pvalb chandelier GABAergic interneuron,137,137,6
+CX152,112,caudal ganglionic eminence derived interneuron,66,66,6
+CX152,113,sncg GABAergic interneuron,50,50,4
+CX152,113,oligodendrocyte,13,13,2
+CX152,113,astrocyte of the cerebral cortex,10,10,0
+CX152,113,microglial cell,8,8,1
+CX152,113,cerebral cortex endothelial cell,3,3,0
+CX152,113,oligodendrocyte precursor cell,3,3,0
+CX152,113,vascular leptomeningeal cell,3,3,0
+CX168,114,All profiles,16286,16286,2009
+CX168,114,microglial cell,15693,15693,1943
+CX168,114,macrophage,593,593,66
+CX169,115,All profiles,6811,6811,466
+CX169,115,endothelial cell,6811,6811,466
+CX170,116,All profiles,104097,104097,17132
+CX170,116,neuron,103436,103436,17022
+CX170,116,dopaminergic neuron,661,661,110
+CX171,117,All profiles,80576,80576,4289
+CX171,117,neuron,64139,64139,3787
+CX171,117,dopaminergic neuron,16437,16437,502
+CX172,118,All profiles,101978,101978,15966
+CX172,118,oligodendrocyte,101978,101978,15966
+CX173,119,All profiles,7825,7825,480
+CX173,119,oligodendrocyte precursor cell,7825,7825,480
+CX174,120,All profiles,6364,6364,250
+CX174,120,dopaminergic neuron,6364,6364,250
+CX175,121,All profiles,44619,44619,1737
+CX175,121,neuron,28965,28965,1208
+CX175,121,inhibitory interneuron,15654,15654,529
+CX176,122,All profiles,18927,18927,3895
+CX176,122,astrocyte,18753,18753,3855
+CX176,122,ependymal cell,174,174,40
+CX177,123,All profiles,709372,709372,369971
+CX177,123,neural cell,537452,537452,344831
+CX177,123,astrocyte,67868,67868,10581
+CX177,123,oligodendrocyte,40875,40875,4146
+CX177,123,oligodendrocyte precursor cell,31392,31392,4284
+CX177,123,microglial cell,15957,15957,1967
+CX177,123,unknown,15828,15828,4162
+CX179,124,All profiles,69174,69174,6780
+CX179,124,Purkinje cell,25724,25724,1998
+CX179,124,interneuron,7588,7588,312
+CX179,124,granule cell,6727,6727,1809
+CX179,124,glial cell,4721,4721,540
+CX179,124,ependymal cell,4408,4408,541
+CX179,124,inhibitory interneuron,4141,4141,235
+CX179,124,Bergmann glial cell,2957,2957,137
+CX179,124,brainstem motor neuron,2849,2849,109
+CX179,124,cerebellar granule cell precursor,2677,2677,396
+CX179,124,choroid plexus epithelial cell,1544,1544,41
+CX179,124,astrocyte,1225,1225,80
+CX179,125,GABAergic interneuron,1202,1202,56
+CX179,125,endothelial cell,990,990,256
+CX179,125,oligodendrocyte precursor cell,986,986,91
+CX179,125,microglial cell,867,867,110
+CX179,125,meningeal macrophage,379,379,39
+CX179,125,pericyte,189,189,30
+CX180,126,All profiles,45549,45549,17953
+CX180,126,glutamatergic neuron,13146,13146,11367
+CX180,126,astrocyte,6245,6245,1118
+CX180,126,oligodendrocyte,5459,5459,1915
+CX180,126,oligodendrocyte precursor cell,4896,4896,409
+CX180,126,microglial cell,4528,4528,1267
+CX180,126,inhibitory interneuron,3479,3479,746
+CX180,126,medial ganglionic eminence derived interneuron,2386,2386,191
+CX180,126,caudal ganglionic eminence derived interneuron,1888,1888,111
+CX180,126,radial glial cell,1322,1322,345
+CX180,126,endothelial cell,754,754,100
+CX180,126,pericyte,677,677,153
+CX180,127,neural progenitor cell,414,414,145
+CX180,127,vascular associated smooth muscle cell,355,355,86
+CX181,128,All profiles,129905,129905,13712
+CX181,128,oligodendrocyte,67212,67212,6199
+CX181,128,microglial cell,17562,17562,1218
+CX181,128,oligodendrocyte precursor cell,11792,11792,801
+CX181,128,astrocyte,10960,10960,1129
+CX181,128,cerebral cortex neuron,9219,9219,1223
+CX181,128,interneuron,6267,6267,401
+CX181,128,pyramidal neuron,5454,5454,2603
+CX181,128,endothelial cell,1439,1439,138
+CX191,129,All profiles,1395601,1395601,806439
+CX191,129,L2/3-6 intratelencephalic projecting glutamatergic neuron,589217,589217,583289
+CX191,129,oligodendrocyte,145995,145995,34916
+CX191,129,pvalb GABAergic interneuron,116142,116142,22205
+CX191,129,VIP GABAergic interneuron,100215,100215,17354
+CX191,129,astrocyte of the cerebral cortex,87444,87444,26415
+CX191,129,lamp5 GABAergic interneuron,78859,78859,14354
+CX191,129,sst GABAergic interneuron,77583,77583,13169
+CX191,129,microglial cell,42486,42486,9572
+CX191,129,corticothalamic-projecting glutamatergic cortical neuron,29343,29343,28103
+CX191,129,oligodendrocyte precursor cell,29041,29041,4902
+CX191,129,sncg GABAergic interneuron,24792,24792,4157
+CX191,130,near-projecting glutamatergic cortical neuron,19191,19191,18738
+CX191,130,L6b glutamatergic cortical neuron,18903,18903,18729
+CX191,130,pvalb chandelier GABAergic interneuron,15412,15412,2717
+CX191,130,caudal ganglionic eminence derived interneuron,9446,9446,1734
+CX191,130,vascular leptomeningeal cell,4860,4860,1490
+CX191,130,L5 extratelencephalic projecting glutamatergic cortical neuron,4097,4097,4076
+CX191,130,cerebral cortex endothelial cell,2575,2575,519
+CX208,131,All profiles,25878,25878,3150
+CX208,131,oligodendrocyte,9419,9419,1571
+CX208,131,cerebellar granule cell,4530,4530,65
+CX208,131,glutamatergic neuron,1924,1924,988
+CX208,131,oligodendrocyte precursor cell,1873,1873,98
+CX208,131,microglial cell,1826,1826,78
+CX208,131,astrocyte,1588,1588,146
+CX208,131,GABAergic neuron,1573,1573,14
+CX208,131,capillary endothelial cell,1053,1053,28
+CX208,131,mural cell,1020,1020,105
+CX208,131,endothelial cell of artery,420,420,6
+CX208,131,committed oligodendrocyte precursor,219,219,26
+CX208,132,leukocyte,176,176,4
+CX208,132,vascular associated smooth muscle cell,146,146,15
+CX208,132,central nervous system macrophage,60,60,5
+CX208,132,neuron,51,51,1
+CX216,133,All profiles,1301107,1301107,807048
+CX216,133,L2/3-6 intratelencephalic projecting glutamatergic neuron,654504,654504,646535
+CX216,133,oligodendrocyte,107007,107007,24416
+CX216,133,VIP GABAergic interneuron,98916,98916,14611
+CX216,133,pvalb GABAergic interneuron,86183,86183,14215
+CX216,133,astrocyte of the cerebral cortex,68072,68072,19446
+CX216,133,lamp5 GABAergic interneuron,61330,61330,9498
+CX216,133,sst GABAergic interneuron,54244,54244,7577
+CX216,133,microglial cell,39227,39227,8530
+CX216,133,oligodendrocyte precursor cell,31132,31132,4924
+CX216,133,sncg GABAergic interneuron,21066,21066,3160
+CX216,133,near-projecting glutamatergic cortical neuron,19636,19636,17558
+CX216,134,corticothalamic-projecting glutamatergic cortical neuron,16979,16979,15127
+CX216,134,L6b glutamatergic cortical neuron,14779,14779,14638
+CX216,134,pvalb chandelier GABAergic interneuron,10525,10525,1626
+CX216,134,caudal ganglionic eminence derived interneuron,8756,8756,1335
+CX216,134,vascular leptomeningeal cell,4261,4261,1132
+CX216,134,L5 extratelencephalic projecting glutamatergic cortical neuron,2458,2458,2411
+CX216,134,cerebral cortex endothelial cell,2032,2032,309
+CX218,135,All profiles,35637,35637,3306
+CX218,135,T cell,16864,16864,564
+CX218,135,neuron,6951,6951,1810
+CX218,135,macrophage,5735,5735,233
+CX218,135,oligodendrocyte precursor cell,3425,3425,509
+CX218,135,Bergmann glial cell,1104,1104,65
+CX218,135,astrocyte,486,486,62
+CX218,135,endothelial cell,447,447,18
+CX218,135,oligodendrocyte,447,447,40
+CX218,135,interneuron,178,178,5
+CX224,136,All profiles,28051,28051,18363
+CX224,136,intratelencephalic-projecting glutamatergic cortical neuron,16765,16765,16511
+CX224,136,medial ganglionic eminence derived interneuron,3639,3639,170
+CX224,136,caudal ganglionic eminence derived interneuron,2859,2859,105
+CX224,136,oligodendrocyte,1241,1241,140
+CX224,136,cerebral cortex neuron,1182,1182,900
+CX224,136,astrocyte,728,728,101
+CX224,136,oligodendrocyte precursor cell,432,432,17
+CX224,136,near-projecting glutamatergic cortical neuron,304,304,249
+CX224,136,microglial cell,295,295,16
+CX224,136,pvalb chandelier GABAergic interneuron,193,193,6
+CX224,136,Lamp5 Lhx6 neuron,189,189,8
+CX224,137,neuron,144,144,136
+CX224,137,endothelial cell,17,17,0
+CX224,137,committed oligodendrocyte precursor,16,16,1
+CX224,137,fibroblast,12,12,1
+CX224,137,central nervous system macrophage,11,11,0
+CX224,137,sst chodl GABAergic interneuron,9,9,0
+CX224,137,pericyte,7,7,2
+CX224,137,T cell,5,5,0
+CX224,137,natural killer cell,2,2,0
+CX224,137,vascular associated smooth muscle cell,1,1,0
+CX225,138,All profiles,17660,17660,3139
+CX225,138,oligodendrocyte,14025,14025,2879
+CX225,138,midbrain-derived inhibitory neuron,1210,1210,26
+CX225,138,astrocyte,742,742,97
+CX225,138,microglial cell,644,644,39
+CX225,138,oligodendrocyte precursor cell,573,573,48
+CX225,138,thalamic excitatory neuron,226,226,19
+CX225,138,fibroblast,94,94,11
+CX225,138,pericyte,67,67,13
+CX225,138,neuron,13,13,2
+CX225,138,T cell,12,12,0
+CX225,138,committed oligodendrocyte precursor,12,12,4
+CX225,139,endothelial cell,11,11,0
+CX225,139,caudal ganglionic eminence derived interneuron,10,10,0
+CX225,139,central nervous system macrophage,6,6,0
+CX225,139,natural killer cell,5,5,1
+CX225,139,vascular associated smooth muscle cell,5,5,0
+CX225,139,monocyte,3,3,0
+CX225,139,Lamp5 Lhx6 neuron,1,1,0
+CX225,139,pvalb chandelier GABAergic interneuron,1,1,0
+CX226,140,All profiles,29674,29674,18354
+CX226,140,intratelencephalic-projecting glutamatergic cortical neuron,16770,16770,16461
+CX226,140,medial ganglionic eminence derived interneuron,4640,4640,232
+CX226,140,caudal ganglionic eminence derived interneuron,3558,3558,204
+CX226,140,oligodendrocyte,1422,1422,175
+CX226,140,cerebral cortex neuron,826,826,730
+CX226,140,astrocyte,819,819,103
+CX226,140,near-projecting glutamatergic cortical neuron,386,386,349
+CX226,140,oligodendrocyte precursor cell,340,340,13
+CX226,140,Lamp5 Lhx6 neuron,312,312,15
+CX226,140,microglial cell,245,245,19
+CX226,140,pvalb chandelier GABAergic interneuron,233,233,6
+CX226,141,neuron,39,39,37
+CX226,141,committed oligodendrocyte precursor,18,18,3
+CX226,141,fibroblast,12,12,0
+CX226,141,central nervous system macrophage,11,11,2
+CX226,141,pericyte,10,10,0
+CX226,141,sst chodl GABAergic interneuron,10,10,0
+CX226,141,T cell,8,8,2
+CX226,141,endothelial cell,5,5,1
+CX226,141,natural killer cell,4,4,0
+CX226,141,vascular associated smooth muscle cell,4,4,1
+CX226,141,cerebellar granule cell,1,1,1
+CX226,141,monocyte,1,1,0
+CX227,142,All profiles,23120,23120,1683
+CX227,142,neuron,10053,10053,162
+CX227,142,oligodendrocyte,5274,5274,994
+CX227,142,cerebellar granule cell,3861,3861,43
+CX227,142,astrocyte,1282,1282,178
+CX227,142,microglial cell,1101,1101,52
+CX227,142,oligodendrocyte precursor cell,799,799,28
+CX227,142,ependymal cell,315,315,166
+CX227,142,fibroblast,98,98,3
+CX227,142,endothelial cell,54,54,1
+CX227,142,pericyte,45,45,7
+CX227,142,cerebellar inhibitory GABAergic interneuron,38,38,0
+CX227,143,choroid plexus epithelial cell,37,37,36
+CX227,143,T cell,35,35,0
+CX227,143,central nervous system macrophage,35,35,2
+CX227,143,midbrain-derived inhibitory neuron,27,27,0
+CX227,143,Bergmann glial cell,19,19,2
+CX227,143,committed oligodendrocyte precursor,18,18,6
+CX227,143,vascular associated smooth muscle cell,9,9,2
+CX227,143,monocyte,8,8,0
+CX227,143,natural killer cell,6,6,0
+CX227,143,caudal ganglionic eminence derived interneuron,2,2,0
+CX227,143,B cell,1,1,0
+CX227,143,Lamp5 Lhx6 neuron,1,1,0
+CX227,144,intratelencephalic-projecting glutamatergic cortical neuron,1,1,1
+CX227,144,unipolar brush cell,1,1,0
+CX228,145,All profiles,31899,31899,19249
+CX228,145,intratelencephalic-projecting glutamatergic cortical neuron,17702,17702,17410
+CX228,145,medial ganglionic eminence derived interneuron,5450,5450,185
+CX228,145,caudal ganglionic eminence derived interneuron,3975,3975,101
+CX228,145,oligodendrocyte,1232,1232,114
+CX228,145,cerebral cortex neuron,1030,1030,800
+CX228,145,astrocyte,693,693,64
+CX228,145,near-projecting glutamatergic cortical neuron,565,565,472
+CX228,145,Lamp5 Lhx6 neuron,476,476,12
+CX228,145,oligodendrocyte precursor cell,295,295,14
+CX228,145,microglial cell,214,214,13
+CX228,145,pvalb chandelier GABAergic interneuron,108,108,1
+CX228,146,neuron,68,68,59
+CX228,146,sst chodl GABAergic interneuron,21,21,0
+CX228,146,fibroblast,16,16,0
+CX228,146,committed oligodendrocyte precursor,12,12,1
+CX228,146,endothelial cell,9,9,0
+CX228,146,cerebellar granule cell,8,8,0
+CX228,146,pericyte,8,8,2
+CX228,146,T cell,7,7,0
+CX228,146,central nervous system macrophage,5,5,0
+CX228,146,vascular associated smooth muscle cell,2,2,1
+CX228,146,B cell,1,1,0
+CX228,146,monocyte,1,1,0
+CX228,147,natural killer cell,1,1,0
+CX230,148,All profiles,6877,6877,313
+CX230,148,oligodendrocyte,3485,3485,257
+CX230,148,midbrain-derived inhibitory neuron,1458,1458,12
+CX230,148,thalamic excitatory neuron,671,671,6
+CX230,148,oligodendrocyte precursor cell,380,380,4
+CX230,148,microglial cell,373,373,14
+CX230,148,astrocyte,182,182,9
+CX230,148,neuron,113,113,0
+CX230,148,caudal ganglionic eminence derived interneuron,61,61,0
+CX230,148,fibroblast,57,57,5
+CX230,148,central nervous system macrophage,27,27,3
+CX230,148,pericyte,22,22,1
+CX230,149,endothelial cell,20,20,0
+CX230,149,T cell,8,8,0
+CX230,149,committed oligodendrocyte precursor,6,6,0
+CX230,149,monocyte,4,4,0
+CX230,149,medial ganglionic eminence derived interneuron,3,3,0
+CX230,149,natural killer cell,3,3,0
+CX230,149,intratelencephalic-projecting glutamatergic cortical neuron,2,2,2
+CX230,149,pvalb chandelier GABAergic interneuron,1,1,0
+CX230,149,vascular associated smooth muscle cell,1,1,0
+CX231,150,All profiles,34416,34416,2586
+CX231,150,medium spiny neuron,26169,26169,1459
+CX231,150,oligodendrocyte,2000,2000,132
+CX231,150,eccentric medium spiny neuron,1532,1532,32
+CX231,150,neuron,1309,1309,18
+CX231,150,astrocyte,865,865,118
+CX231,150,intratelencephalic-projecting glutamatergic cortical neuron,683,683,673
+CX231,150,caudal ganglionic eminence derived interneuron,425,425,6
+CX231,150,oligodendrocyte precursor cell,398,398,6
+CX231,150,microglial cell,267,267,15
+CX231,150,sst chodl GABAergic interneuron,221,221,8
+CX231,150,medial ganglionic eminence derived interneuron,191,191,5
+CX231,151,cerebral cortex neuron,108,108,106
+CX231,151,Lamp5 Lhx6 neuron,59,59,2
+CX231,151,fibroblast,58,58,2
+CX231,151,pvalb chandelier GABAergic interneuron,25,25,1
+CX231,151,central nervous system macrophage,24,24,0
+CX231,151,endothelial cell,22,22,0
+CX231,151,pericyte,20,20,1
+CX231,151,committed oligodendrocyte precursor,17,17,0
+CX231,151,T cell,10,10,0
+CX231,151,monocyte,6,6,1
+CX231,151,vascular associated smooth muscle cell,4,4,0
+CX231,151,B cell,1,1,0
+CX231,152,amygdala excitatory neuron,1,1,1
+CX231,152,natural killer cell,1,1,0
+CX232,153,All profiles,116576,116576,77929
+CX232,153,intratelencephalic-projecting glutamatergic cortical neuron,65432,65432,64659
+CX232,153,medial ganglionic eminence derived interneuron,17544,17544,852
+CX232,153,caudal ganglionic eminence derived interneuron,12727,12727,515
+CX232,153,cerebral cortex neuron,7232,7232,6960
+CX232,153,oligodendrocyte,3832,3832,443
+CX232,153,near-projecting glutamatergic cortical neuron,2665,2665,2431
+CX232,153,Lamp5 Lhx6 neuron,1836,1836,67
+CX232,153,astrocyte,1492,1492,118
+CX232,153,neuron,1153,1153,976
+CX232,153,pvalb chandelier GABAergic interneuron,640,640,25
+CX232,153,hippocampal CA1-3 neuron,602,602,596
+CX232,154,oligodendrocyte precursor cell,550,550,25
+CX232,154,microglial cell,264,264,12
+CX232,154,cerebellar granule cell,86,86,34
+CX232,154,sst chodl GABAergic interneuron,84,84,2
+CX232,154,thalamic excitatory neuron,82,82,77
+CX232,154,amygdala excitatory neuron,78,78,73
+CX232,154,endothelial cell,55,55,4
+CX232,154,fibroblast,47,47,3
+CX232,154,pericyte,33,33,2
+CX232,154,committed oligodendrocyte precursor,24,24,3
+CX232,154,dentate gyrus granule cell,18,18,17
+CX232,154,eccentric medium spiny neuron,15,15,8
+CX232,155,medium spiny neuron,13,13,11
+CX232,155,vascular associated smooth muscle cell,12,12,0
+CX232,155,central nervous system macrophage,10,10,0
+CX232,155,midbrain-derived inhibitory neuron,10,10,3
+CX232,155,mammillary body neuron,9,9,5
+CX232,155,unipolar brush cell,9,9,3
+CX232,155,cerebellar inhibitory GABAergic interneuron,8,8,1
+CX232,155,T cell,5,5,0
+CX232,155,hippocampal CA4 neuron,3,3,3
+CX232,155,natural killer cell,3,3,0
+CX232,155,monocyte,2,2,0
+CX232,155,choroid plexus epithelial cell,1,1,1
+CX233,156,All profiles,18728,18728,527
+CX233,156,neuron,11799,11799,344
+CX233,156,mammillary body neuron,4121,4121,41
+CX233,156,oligodendrocyte,1355,1355,90
+CX233,156,midbrain-derived inhibitory neuron,467,467,2
+CX233,156,microglial cell,297,297,4
+CX233,156,oligodendrocyte precursor cell,243,243,4
+CX233,156,astrocyte,227,227,21
+CX233,156,caudal ganglionic eminence derived interneuron,48,48,0
+CX233,156,fibroblast,41,41,2
+CX233,156,Lamp5 Lhx6 neuron,18,18,1
+CX233,156,central nervous system macrophage,16,16,0
+CX233,157,amygdala excitatory neuron,12,12,6
+CX233,157,hippocampal CA1-3 neuron,12,12,4
+CX233,157,endothelial cell,11,11,1
+CX233,157,pvalb chandelier GABAergic interneuron,11,11,0
+CX233,157,pericyte,10,10,0
+CX233,157,intratelencephalic-projecting glutamatergic cortical neuron,9,9,7
+CX233,157,committed oligodendrocyte precursor,8,8,0
+CX233,157,thalamic excitatory neuron,7,7,0
+CX233,157,medial ganglionic eminence derived interneuron,6,6,0
+CX233,157,T cell,2,2,0
+CX233,157,ependymal cell,2,2,0
+CX233,157,monocyte,2,2,0
+CX233,158,choroid plexus epithelial cell,1,1,0
+CX233,158,natural killer cell,1,1,0
+CX233,158,near-projecting glutamatergic cortical neuron,1,1,0
+CX233,158,sst chodl GABAergic interneuron,1,1,0
+CX235,159,All profiles,32638,32638,20756
+CX235,159,intratelencephalic-projecting glutamatergic cortical neuron,20026,20026,19170
+CX235,159,medial ganglionic eminence derived interneuron,4257,4257,207
+CX235,159,caudal ganglionic eminence derived interneuron,3560,3560,146
+CX235,159,oligodendrocyte,1367,1367,175
+CX235,159,astrocyte,903,903,143
+CX235,159,cerebral cortex neuron,860,860,572
+CX235,159,oligodendrocyte precursor cell,391,391,23
+CX235,159,near-projecting glutamatergic cortical neuron,370,370,253
+CX235,159,Lamp5 Lhx6 neuron,272,272,12
+CX235,159,pvalb chandelier GABAergic interneuron,264,264,10
+CX235,159,microglial cell,223,223,18
+CX235,160,fibroblast,32,32,1
+CX235,160,endothelial cell,31,31,1
+CX235,160,neuron,29,29,18
+CX235,160,central nervous system macrophage,12,12,2
+CX235,160,pericyte,12,12,2
+CX235,160,sst chodl GABAergic interneuron,10,10,0
+CX235,160,committed oligodendrocyte precursor,8,8,2
+CX235,160,T cell,3,3,0
+CX235,160,natural killer cell,3,3,0
+CX235,160,vascular associated smooth muscle cell,3,3,1
+CX235,160,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX235,160,monocyte,1,1,0
+CX236,161,All profiles,8573,8573,827
+CX236,161,oligodendrocyte,3171,3171,536
+CX236,161,medium spiny neuron,2743,2743,126
+CX236,161,astrocyte,577,577,77
+CX236,161,neuron,547,547,17
+CX236,161,eccentric medium spiny neuron,541,541,5
+CX236,161,oligodendrocyte precursor cell,221,221,7
+CX236,161,midbrain-derived inhibitory neuron,186,186,1
+CX236,161,microglial cell,174,174,14
+CX236,161,caudal ganglionic eminence derived interneuron,148,148,0
+CX236,161,fibroblast,73,73,5
+CX236,161,ependymal cell,44,44,27
+CX236,162,medial ganglionic eminence derived interneuron,23,23,0
+CX236,162,T cell,17,17,0
+CX236,162,central nervous system macrophage,16,16,0
+CX236,162,sst chodl GABAergic interneuron,16,16,0
+CX236,162,thalamic excitatory neuron,13,13,0
+CX236,162,endothelial cell,12,12,0
+CX236,162,pericyte,11,11,0
+CX236,162,committed oligodendrocyte precursor,10,10,2
+CX236,162,intratelencephalic-projecting glutamatergic cortical neuron,9,9,8
+CX236,162,natural killer cell,6,6,0
+CX236,162,amygdala excitatory neuron,5,5,1
+CX236,162,monocyte,5,5,0
+CX236,163,Lamp5 Lhx6 neuron,2,2,0
+CX236,163,cerebral cortex neuron,1,1,1
+CX236,163,pvalb chandelier GABAergic interneuron,1,1,0
+CX236,163,vascular associated smooth muscle cell,1,1,0
+CX238,164,All profiles,35359,35359,21211
+CX238,164,intratelencephalic-projecting glutamatergic cortical neuron,19622,19622,18547
+CX238,164,medial ganglionic eminence derived interneuron,5856,5856,236
+CX238,164,caudal ganglionic eminence derived interneuron,4324,4324,149
+CX238,164,cerebral cortex neuron,1800,1800,1518
+CX238,164,oligodendrocyte,1147,1147,85
+CX238,164,astrocyte,759,759,90
+CX238,164,near-projecting glutamatergic cortical neuron,589,589,457
+CX238,164,Lamp5 Lhx6 neuron,406,406,7
+CX238,164,oligodendrocyte precursor cell,303,303,11
+CX238,164,pvalb chandelier GABAergic interneuron,243,243,5
+CX238,164,microglial cell,113,113,9
+CX238,165,neuron,106,106,90
+CX238,165,sst chodl GABAergic interneuron,33,33,0
+CX238,165,fibroblast,18,18,1
+CX238,165,committed oligodendrocyte precursor,14,14,2
+CX238,165,endothelial cell,9,9,0
+CX238,165,pericyte,6,6,3
+CX238,165,central nervous system macrophage,5,5,0
+CX238,165,T cell,2,2,0
+CX238,165,vascular associated smooth muscle cell,2,2,1
+CX238,165,monocyte,1,1,0
+CX238,165,natural killer cell,1,1,0
+CX240,166,All profiles,107301,107301,61180
+CX240,166,intratelencephalic-projecting glutamatergic cortical neuron,54242,54242,53097
+CX240,166,medial ganglionic eminence derived interneuron,12656,12656,712
+CX240,166,oligodendrocyte,11530,11530,1002
+CX240,166,caudal ganglionic eminence derived interneuron,11311,11311,605
+CX240,166,astrocyte,4947,4947,702
+CX240,166,cerebral cortex neuron,3610,3610,3260
+CX240,166,oligodendrocyte precursor cell,3015,3015,87
+CX240,166,microglial cell,2138,2138,124
+CX240,166,near-projecting glutamatergic cortical neuron,1376,1376,1233
+CX240,166,Lamp5 Lhx6 neuron,1118,1118,69
+CX240,166,pvalb chandelier GABAergic interneuron,446,446,18
+CX240,167,neuron,261,261,227
+CX240,167,endothelial cell,131,131,5
+CX240,167,fibroblast,117,117,7
+CX240,167,central nervous system macrophage,103,103,7
+CX240,167,pericyte,76,76,10
+CX240,167,committed oligodendrocyte precursor,72,72,8
+CX240,167,sst chodl GABAergic interneuron,65,65,3
+CX240,167,T cell,51,51,0
+CX240,167,natural killer cell,15,15,1
+CX240,167,monocyte,7,7,0
+CX240,167,vascular associated smooth muscle cell,5,5,1
+CX240,167,amygdala excitatory neuron,3,3,1
+CX240,168,hippocampal CA1-3 neuron,2,2,0
+CX240,168,B cell,1,1,0
+CX240,168,dentate gyrus granule cell,1,1,0
+CX240,168,medium spiny neuron,1,1,0
+CX240,168,unipolar brush cell,1,1,1
+CX241,169,All profiles,23732,23732,9735
+CX241,169,intratelencephalic-projecting glutamatergic cortical neuron,7382,7382,7318
+CX241,169,amygdala excitatory neuron,6721,6721,1531
+CX241,169,caudal ganglionic eminence derived interneuron,3156,3156,112
+CX241,169,medial ganglionic eminence derived interneuron,2049,2049,129
+CX241,169,eccentric medium spiny neuron,1123,1123,20
+CX241,169,oligodendrocyte,863,863,87
+CX241,169,astrocyte,458,458,75
+CX241,169,oligodendrocyte precursor cell,389,389,13
+CX241,169,cerebral cortex neuron,296,296,282
+CX241,169,Lamp5 Lhx6 neuron,285,285,14
+CX241,169,neuron,270,270,46
+CX241,170,microglial cell,238,238,15
+CX241,170,pvalb chandelier GABAergic interneuron,229,229,6
+CX241,170,near-projecting glutamatergic cortical neuron,92,92,78
+CX241,170,medium spiny neuron,60,60,2
+CX241,170,sst chodl GABAergic interneuron,45,45,1
+CX241,170,fibroblast,33,33,2
+CX241,170,committed oligodendrocyte precursor,14,14,3
+CX241,170,endothelial cell,10,10,0
+CX241,170,central nervous system macrophage,8,8,1
+CX241,170,T cell,4,4,0
+CX241,170,pericyte,4,4,0
+CX241,170,vascular associated smooth muscle cell,3,3,0
+CX242,171,All profiles,31065,31065,18389
+CX242,171,intratelencephalic-projecting glutamatergic cortical neuron,16230,16230,15906
+CX242,171,medial ganglionic eminence derived interneuron,5268,5268,216
+CX242,171,caudal ganglionic eminence derived interneuron,3951,3951,155
+CX242,171,oligodendrocyte,1443,1443,130
+CX242,171,cerebral cortex neuron,1393,1393,1330
+CX242,171,astrocyte,965,965,108
+CX242,171,oligodendrocyte precursor cell,472,472,24
+CX242,171,near-projecting glutamatergic cortical neuron,408,408,403
+CX242,171,Lamp5 Lhx6 neuron,329,329,17
+CX242,171,pvalb chandelier GABAergic interneuron,246,246,13
+CX242,171,microglial cell,208,208,15
+CX242,172,neuron,78,78,64
+CX242,172,sst chodl GABAergic interneuron,17,17,1
+CX242,172,committed oligodendrocyte precursor,16,16,3
+CX242,172,pericyte,10,10,1
+CX242,172,fibroblast,8,8,2
+CX242,172,endothelial cell,6,6,0
+CX242,172,central nervous system macrophage,5,5,0
+CX242,172,T cell,4,4,0
+CX242,172,vascular associated smooth muscle cell,3,3,0
+CX242,172,eccentric medium spiny neuron,2,2,0
+CX242,172,natural killer cell,2,2,0
+CX242,172,hippocampal CA1-3 neuron,1,1,1
+CX243,173,All profiles,34919,34919,21826
+CX243,173,intratelencephalic-projecting glutamatergic cortical neuron,20043,20043,19127
+CX243,173,medial ganglionic eminence derived interneuron,5366,5366,273
+CX243,173,caudal ganglionic eminence derived interneuron,4262,4262,177
+CX243,173,cerebral cortex neuron,1649,1649,1534
+CX243,173,oligodendrocyte,998,998,74
+CX243,173,astrocyte,749,749,71
+CX243,173,Lamp5 Lhx6 neuron,500,500,24
+CX243,173,near-projecting glutamatergic cortical neuron,420,420,394
+CX243,173,oligodendrocyte precursor cell,331,331,18
+CX243,173,pvalb chandelier GABAergic interneuron,223,223,12
+CX243,173,microglial cell,156,156,10
+CX243,174,neuron,129,129,110
+CX243,174,sst chodl GABAergic interneuron,31,31,0
+CX243,174,fibroblast,15,15,0
+CX243,174,committed oligodendrocyte precursor,10,10,1
+CX243,174,eccentric medium spiny neuron,10,10,0
+CX243,174,pericyte,9,9,1
+CX243,174,endothelial cell,8,8,0
+CX243,174,T cell,2,2,0
+CX243,174,central nervous system macrophage,2,2,0
+CX243,174,monocyte,2,2,0
+CX243,174,natural killer cell,2,2,0
+CX243,174,medium spiny neuron,1,1,0
+CX243,175,vascular associated smooth muscle cell,1,1,0
+CX244,176,All profiles,36886,36886,22000
+CX244,176,hippocampal CA1-3 neuron,21859,21859,20756
+CX244,176,caudal ganglionic eminence derived interneuron,4778,4778,161
+CX244,176,medial ganglionic eminence derived interneuron,2761,2761,116
+CX244,176,oligodendrocyte,2429,2429,269
+CX244,176,astrocyte,957,957,147
+CX244,176,dentate gyrus granule cell,849,849,158
+CX244,176,Lamp5 Lhx6 neuron,776,776,31
+CX244,176,cerebral cortex neuron,675,675,153
+CX244,176,microglial cell,478,478,29
+CX244,176,hippocampal CA4 neuron,466,466,58
+CX244,176,oligodendrocyte precursor cell,390,390,28
+CX244,177,pvalb chandelier GABAergic interneuron,158,158,4
+CX244,177,committed oligodendrocyte precursor,56,56,8
+CX244,177,ependymal cell,50,50,23
+CX244,177,fibroblast,43,43,4
+CX244,177,intratelencephalic-projecting glutamatergic cortical neuron,39,39,36
+CX244,177,neuron,34,34,15
+CX244,177,sst chodl GABAergic interneuron,34,34,1
+CX244,177,endothelial cell,30,30,1
+CX244,177,pericyte,7,7,1
+CX244,177,T cell,5,5,0
+CX244,177,central nervous system macrophage,5,5,0
+CX244,177,cerebellar granule cell,3,3,0
+CX244,178,vascular associated smooth muscle cell,3,3,1
+CX244,178,monocyte,1,1,0
+CX245,179,All profiles,39053,39053,22876
+CX245,179,intratelencephalic-projecting glutamatergic cortical neuron,21312,21312,20889
+CX245,179,medial ganglionic eminence derived interneuron,7155,7155,340
+CX245,179,caudal ganglionic eminence derived interneuron,5683,5683,233
+CX245,179,oligodendrocyte,1294,1294,120
+CX245,179,astrocyte,966,966,125
+CX245,179,cerebral cortex neuron,718,718,664
+CX245,179,oligodendrocyte precursor cell,459,459,18
+CX245,179,near-projecting glutamatergic cortical neuron,458,458,406
+CX245,179,Lamp5 Lhx6 neuron,420,420,14
+CX245,179,microglial cell,269,269,21
+CX245,179,pvalb chandelier GABAergic interneuron,185,185,5
+CX245,180,neuron,44,44,38
+CX245,180,fibroblast,20,20,0
+CX245,180,committed oligodendrocyte precursor,18,18,1
+CX245,180,sst chodl GABAergic interneuron,16,16,0
+CX245,180,pericyte,10,10,0
+CX245,180,central nervous system macrophage,6,6,0
+CX245,180,endothelial cell,6,6,0
+CX245,180,natural killer cell,5,5,0
+CX245,180,T cell,4,4,0
+CX245,180,vascular associated smooth muscle cell,2,2,0
+CX245,180,amygdala excitatory neuron,1,1,1
+CX245,180,eccentric medium spiny neuron,1,1,1
+CX245,181,monocyte,1,1,0
+CX246,182,All profiles,36941,36941,15517
+CX246,182,intratelencephalic-projecting glutamatergic cortical neuron,9790,9790,9487
+CX246,182,amygdala excitatory neuron,9048,9048,3662
+CX246,182,caudal ganglionic eminence derived interneuron,5304,5304,198
+CX246,182,medial ganglionic eminence derived interneuron,3217,3217,163
+CX246,182,oligodendrocyte,1962,1962,260
+CX246,182,astrocyte,1201,1201,158
+CX246,182,neuron,1003,1003,234
+CX246,182,eccentric medium spiny neuron,947,947,88
+CX246,182,cerebral cortex neuron,932,932,884
+CX246,182,oligodendrocyte precursor cell,852,852,60
+CX246,182,Lamp5 Lhx6 neuron,674,674,37
+CX246,183,medium spiny neuron,528,528,72
+CX246,183,microglial cell,518,518,39
+CX246,183,pvalb chandelier GABAergic interneuron,508,508,23
+CX246,183,near-projecting glutamatergic cortical neuron,126,126,115
+CX246,183,sst chodl GABAergic interneuron,96,96,8
+CX246,183,committed oligodendrocyte precursor,81,81,11
+CX246,183,fibroblast,46,46,6
+CX246,183,endothelial cell,43,43,4
+CX246,183,vascular associated smooth muscle cell,27,27,6
+CX246,183,central nervous system macrophage,14,14,1
+CX246,183,pericyte,11,11,1
+CX246,183,T cell,7,7,0
+CX246,184,monocyte,2,2,0
+CX246,184,natural killer cell,2,2,0
+CX246,184,hippocampal CA1-3 neuron,1,1,0
+CX246,184,thalamic excitatory neuron,1,1,0
+CX249,185,All profiles,14352,14352,10062
+CX249,185,intratelencephalic-projecting glutamatergic cortical neuron,8158,8158,8107
+CX249,185,medial ganglionic eminence derived interneuron,2060,2060,187
+CX249,185,caudal ganglionic eminence derived interneuron,1279,1279,124
+CX249,185,neuron,859,859,602
+CX249,185,cerebral cortex neuron,665,665,644
+CX249,185,astrocyte,341,341,75
+CX249,185,oligodendrocyte,254,254,42
+CX249,185,near-projecting glutamatergic cortical neuron,220,220,217
+CX249,185,oligodendrocyte precursor cell,202,202,23
+CX249,185,Lamp5 Lhx6 neuron,196,196,24
+CX249,185,microglial cell,55,55,5
+CX249,186,sst chodl GABAergic interneuron,16,16,2
+CX249,186,pvalb chandelier GABAergic interneuron,15,15,2
+CX249,186,fibroblast,11,11,4
+CX249,186,committed oligodendrocyte precursor,8,8,1
+CX249,186,eccentric medium spiny neuron,4,4,2
+CX249,186,endothelial cell,3,3,0
+CX249,186,pericyte,2,2,1
+CX249,186,T cell,1,1,0
+CX249,186,hippocampal CA1-3 neuron,1,1,0
+CX249,186,monocyte,1,1,0
+CX249,186,vascular associated smooth muscle cell,1,1,0
+CX250,187,All profiles,14094,14094,624
+CX250,187,neuron,7406,7406,143
+CX250,187,midbrain-derived inhibitory neuron,2650,2650,4
+CX250,187,oligodendrocyte,1882,1882,257
+CX250,187,astrocyte,669,669,65
+CX250,187,oligodendrocyte precursor cell,381,381,5
+CX250,187,microglial cell,274,274,6
+CX250,187,cerebellar granule cell,192,192,2
+CX250,187,thalamic excitatory neuron,148,148,4
+CX250,187,intratelencephalic-projecting glutamatergic cortical neuron,110,110,83
+CX250,187,ependymal cell,107,107,47
+CX250,187,caudal ganglionic eminence derived interneuron,79,79,0
+CX250,188,medial ganglionic eminence derived interneuron,48,48,0
+CX250,188,fibroblast,41,41,1
+CX250,188,T cell,18,18,0
+CX250,188,pericyte,18,18,1
+CX250,188,endothelial cell,14,14,1
+CX250,188,Lamp5 Lhx6 neuron,13,13,0
+CX250,188,central nervous system macrophage,9,9,1
+CX250,188,pvalb chandelier GABAergic interneuron,9,9,0
+CX250,188,committed oligodendrocyte precursor,7,7,3
+CX250,188,cerebellar inhibitory GABAergic interneuron,6,6,0
+CX250,188,vascular associated smooth muscle cell,4,4,0
+CX250,188,amygdala excitatory neuron,2,2,1
+CX250,189,monocyte,2,2,0
+CX250,189,natural killer cell,2,2,0
+CX250,189,B cell,1,1,0
+CX250,189,cerebral cortex neuron,1,1,0
+CX250,189,medium spiny neuron,1,1,0
+CX251,190,All profiles,11265,11265,5860
+CX251,190,hippocampal CA1-3 neuron,4061,4061,3743
+CX251,190,caudal ganglionic eminence derived interneuron,1446,1446,57
+CX251,190,neuron,1322,1322,1296
+CX251,190,medial ganglionic eminence derived interneuron,955,955,73
+CX251,190,cerebral cortex neuron,953,953,243
+CX251,190,oligodendrocyte,851,851,137
+CX251,190,dentate gyrus granule cell,452,452,164
+CX251,190,Lamp5 Lhx6 neuron,270,270,15
+CX251,190,oligodendrocyte precursor cell,265,265,19
+CX251,190,astrocyte,261,261,56
+CX251,190,hippocampal CA4 neuron,142,142,29
+CX251,191,microglial cell,127,127,9
+CX251,191,pvalb chandelier GABAergic interneuron,64,64,4
+CX251,191,sst chodl GABAergic interneuron,21,21,2
+CX251,191,endothelial cell,19,19,0
+CX251,191,fibroblast,16,16,2
+CX251,191,committed oligodendrocyte precursor,15,15,2
+CX251,191,central nervous system macrophage,5,5,0
+CX251,191,intratelencephalic-projecting glutamatergic cortical neuron,5,5,5
+CX251,191,pericyte,4,4,1
+CX251,191,vascular associated smooth muscle cell,4,4,1
+CX251,191,amygdala excitatory neuron,3,3,0
+CX251,191,ependymal cell,2,2,1
+CX251,192,eccentric medium spiny neuron,1,1,0
+CX251,192,near-projecting glutamatergic cortical neuron,1,1,1
+CX253,193,All profiles,37642,37642,23191
+CX253,193,intratelencephalic-projecting glutamatergic cortical neuron,20100,20100,19917
+CX253,193,medial ganglionic eminence derived interneuron,5665,5665,466
+CX253,193,caudal ganglionic eminence derived interneuron,5613,5613,384
+CX253,193,cerebral cortex neuron,1476,1476,1313
+CX253,193,oligodendrocyte,1224,1224,140
+CX253,193,astrocyte,819,819,150
+CX253,193,oligodendrocyte precursor cell,635,635,39
+CX253,193,Lamp5 Lhx6 neuron,564,564,39
+CX253,193,near-projecting glutamatergic cortical neuron,554,554,497
+CX253,193,microglial cell,405,405,28
+CX253,193,neuron,230,230,196
+CX253,194,pvalb chandelier GABAergic interneuron,221,221,7
+CX253,194,fibroblast,35,35,4
+CX253,194,sst chodl GABAergic interneuron,35,35,2
+CX253,194,committed oligodendrocyte precursor,32,32,4
+CX253,194,T cell,9,9,0
+CX253,194,amygdala excitatory neuron,6,6,2
+CX253,194,central nervous system macrophage,5,5,0
+CX253,194,pericyte,5,5,2
+CX253,194,endothelial cell,4,4,1
+CX253,194,natural killer cell,2,2,0
+CX253,194,cerebellar granule cell,1,1,0
+CX253,194,medium spiny neuron,1,1,0
+CX253,195,vascular associated smooth muscle cell,1,1,0
+CX257,196,All profiles,12461,12461,8640
+CX257,196,hippocampal CA1-3 neuron,7821,7821,7500
+CX257,196,cerebral cortex neuron,1294,1294,405
+CX257,196,caudal ganglionic eminence derived interneuron,715,715,31
+CX257,196,dentate gyrus granule cell,631,631,307
+CX257,196,oligodendrocyte,450,450,66
+CX257,196,microglial cell,421,421,28
+CX257,196,medial ganglionic eminence derived interneuron,405,405,30
+CX257,196,intratelencephalic-projecting glutamatergic cortical neuron,196,196,196
+CX257,196,astrocyte,164,164,41
+CX257,196,Lamp5 Lhx6 neuron,124,124,8
+CX257,196,oligodendrocyte precursor cell,118,118,8
+CX257,197,hippocampal CA4 neuron,40,40,9
+CX257,197,pvalb chandelier GABAergic interneuron,22,22,0
+CX257,197,sst chodl GABAergic interneuron,12,12,0
+CX257,197,ependymal cell,8,8,6
+CX257,197,endothelial cell,7,7,0
+CX257,197,committed oligodendrocyte precursor,6,6,1
+CX257,197,pericyte,6,6,0
+CX257,197,neuron,5,5,1
+CX257,197,T cell,4,4,0
+CX257,197,vascular associated smooth muscle cell,3,3,1
+CX257,197,B cell,2,2,0
+CX257,197,central nervous system macrophage,2,2,0
+CX257,198,natural killer cell,2,2,0
+CX257,198,near-projecting glutamatergic cortical neuron,2,2,2
+CX257,198,amygdala excitatory neuron,1,1,0
+CX258,199,All profiles,13382,13382,748
+CX258,199,midbrain-derived inhibitory neuron,5293,5293,36
+CX258,199,oligodendrocyte,2798,2798,487
+CX258,199,thalamic excitatory neuron,2304,2304,37
+CX258,199,neuron,1296,1296,24
+CX258,199,astrocyte,564,564,90
+CX258,199,microglial cell,444,444,13
+CX258,199,oligodendrocyte precursor cell,379,379,23
+CX258,199,fibroblast,98,98,5
+CX258,199,pericyte,54,54,6
+CX258,199,ependymal cell,32,32,16
+CX258,199,endothelial cell,22,22,0
+CX258,200,vascular associated smooth muscle cell,20,20,3
+CX258,200,committed oligodendrocyte precursor,19,19,4
+CX258,200,T cell,14,14,0
+CX258,200,caudal ganglionic eminence derived interneuron,14,14,0
+CX258,200,central nervous system macrophage,7,7,1
+CX258,200,medial ganglionic eminence derived interneuron,7,7,0
+CX258,200,monocyte,5,5,0
+CX258,200,natural killer cell,5,5,0
+CX258,200,Lamp5 Lhx6 neuron,3,3,0
+CX258,200,choroid plexus epithelial cell,2,2,2
+CX258,200,B cell,1,1,0
+CX258,200,intratelencephalic-projecting glutamatergic cortical neuron,1,1,1
+CX259,201,All profiles,27111,27111,1445
+CX259,201,midbrain-derived inhibitory neuron,7965,7965,51
+CX259,201,oligodendrocyte,7521,7521,824
+CX259,201,thalamic excitatory neuron,5486,5486,220
+CX259,201,astrocyte,1369,1369,107
+CX259,201,oligodendrocyte precursor cell,1349,1349,52
+CX259,201,microglial cell,947,947,43
+CX259,201,committed oligodendrocyte precursor,941,941,94
+CX259,201,neuron,849,849,19
+CX259,201,fibroblast,291,291,22
+CX259,201,caudal ganglionic eminence derived interneuron,113,113,1
+CX259,201,pericyte,64,64,1
+CX259,202,endothelial cell,52,52,2
+CX259,202,central nervous system macrophage,29,29,0
+CX259,202,medial ganglionic eminence derived interneuron,21,21,1
+CX259,202,eccentric medium spiny neuron,20,20,0
+CX259,202,T cell,16,16,0
+CX259,202,monocyte,15,15,0
+CX259,202,medium spiny neuron,14,14,0
+CX259,202,natural killer cell,12,12,0
+CX259,202,vascular associated smooth muscle cell,10,10,1
+CX259,202,ependymal cell,9,9,3
+CX259,202,Lamp5 Lhx6 neuron,5,5,0
+CX259,202,pvalb chandelier GABAergic interneuron,5,5,0
+CX259,203,intratelencephalic-projecting glutamatergic cortical neuron,4,4,4
+CX259,203,cerebellar granule cell,2,2,0
+CX259,203,amygdala excitatory neuron,1,1,0
+CX259,203,sst chodl GABAergic interneuron,1,1,0
+CX260,204,All profiles,20162,20162,1602
+CX260,204,oligodendrocyte,16182,16182,1399
+CX260,204,astrocyte,1312,1312,120
+CX260,204,oligodendrocyte precursor cell,985,985,17
+CX260,204,microglial cell,785,785,30
+CX260,204,neuron,358,358,9
+CX260,204,midbrain-derived inhibitory neuron,162,162,0
+CX260,204,fibroblast,154,154,12
+CX260,204,central nervous system macrophage,51,51,3
+CX260,204,pericyte,45,45,2
+CX260,204,T cell,24,24,0
+CX260,204,committed oligodendrocyte precursor,20,20,2
+CX260,205,caudal ganglionic eminence derived interneuron,19,19,0
+CX260,205,endothelial cell,17,17,0
+CX260,205,monocyte,14,14,0
+CX260,205,vascular associated smooth muscle cell,8,8,1
+CX260,205,natural killer cell,7,7,0
+CX260,205,mammillary body neuron,5,5,0
+CX260,205,intratelencephalic-projecting glutamatergic cortical neuron,4,4,3
+CX260,205,Lamp5 Lhx6 neuron,3,3,0
+CX260,205,thalamic excitatory neuron,2,2,1
+CX260,205,B cell,1,1,0
+CX260,205,cerebral cortex neuron,1,1,1
+CX260,205,dentate gyrus granule cell,1,1,1
+CX260,206,hippocampal CA1-3 neuron,1,1,1
+CX260,206,medial ganglionic eminence derived interneuron,1,1,0
+CX261,207,All profiles,28028,28028,595
+CX261,207,cerebellar granule cell,23783,23783,266
+CX261,207,oligodendrocyte,1103,1103,186
+CX261,207,Bergmann glial cell,1070,1070,92
+CX261,207,cerebellar inhibitory GABAergic interneuron,960,960,5
+CX261,207,oligodendrocyte precursor cell,564,564,15
+CX261,207,microglial cell,218,218,9
+CX261,207,astrocyte,108,108,14
+CX261,207,fibroblast,69,69,0
+CX261,207,unipolar brush cell,53,53,0
+CX261,207,endothelial cell,34,34,0
+CX261,207,pericyte,25,25,5
+CX261,208,central nervous system macrophage,23,23,1
+CX261,208,T cell,7,7,0
+CX261,208,committed oligodendrocyte precursor,2,2,0
+CX261,208,monocyte,2,2,0
+CX261,208,natural killer cell,2,2,0
+CX261,208,vascular associated smooth muscle cell,2,2,1
+CX261,208,Purkinje cell,1,1,0
+CX261,208,intratelencephalic-projecting glutamatergic cortical neuron,1,1,1
+CX261,208,neuron,1,1,0
+CX263,209,All profiles,29907,29907,1821
+CX263,209,neuron,20381,20381,1468
+CX263,209,midbrain-derived inhibitory neuron,6025,6025,22
+CX263,209,oligodendrocyte,1193,1193,126
+CX263,209,astrocyte,657,657,55
+CX263,209,oligodendrocyte precursor cell,478,478,14
+CX263,209,caudal ganglionic eminence derived interneuron,353,353,2
+CX263,209,microglial cell,263,263,7
+CX263,209,medial ganglionic eminence derived interneuron,89,89,0
+CX263,209,cerebellar granule cell,61,61,0
+CX263,209,thalamic excitatory neuron,61,61,1
+CX263,209,intratelencephalic-projecting glutamatergic cortical neuron,57,57,53
+CX263,210,cerebral cortex neuron,52,52,48
+CX263,210,fibroblast,41,41,2
+CX263,210,ependymal cell,36,36,17
+CX263,210,cerebellar inhibitory GABAergic interneuron,34,34,0
+CX263,210,Lamp5 Lhx6 neuron,24,24,0
+CX263,210,committed oligodendrocyte precursor,24,24,1
+CX263,210,pericyte,20,20,3
+CX263,210,endothelial cell,16,16,0
+CX263,210,pvalb chandelier GABAergic interneuron,16,16,0
+CX263,210,central nervous system macrophage,11,11,0
+CX263,210,T cell,10,10,0
+CX263,210,near-projecting glutamatergic cortical neuron,2,2,2
+CX263,211,amygdala excitatory neuron,1,1,0
+CX263,211,choroid plexus epithelial cell,1,1,0
+CX263,211,vascular associated smooth muscle cell,1,1,0
+CX264,212,All profiles,40677,40677,22154
+CX264,212,intratelencephalic-projecting glutamatergic cortical neuron,18178,18178,17964
+CX264,212,medial ganglionic eminence derived interneuron,5263,5263,232
+CX264,212,caudal ganglionic eminence derived interneuron,4825,4825,188
+CX264,212,oligodendrocyte,2949,2949,364
+CX264,212,astrocyte,2646,2646,449
+CX264,212,oligodendrocyte precursor cell,1939,1939,76
+CX264,212,cerebral cortex neuron,1569,1569,1249
+CX264,212,neuron,1249,1249,1210
+CX264,212,microglial cell,715,715,50
+CX264,212,Lamp5 Lhx6 neuron,463,463,16
+CX264,212,near-projecting glutamatergic cortical neuron,362,362,316
+CX264,213,pvalb chandelier GABAergic interneuron,286,286,13
+CX264,213,fibroblast,62,62,1
+CX264,213,committed oligodendrocyte precursor,41,41,6
+CX264,213,endothelial cell,31,31,0
+CX264,213,central nervous system macrophage,23,23,2
+CX264,213,amygdala excitatory neuron,15,15,13
+CX264,213,sst chodl GABAergic interneuron,13,13,0
+CX264,213,T cell,11,11,1
+CX264,213,natural killer cell,10,10,1
+CX264,213,pericyte,10,10,1
+CX264,213,vascular associated smooth muscle cell,7,7,1
+CX264,213,cerebellar granule cell,4,4,1
+CX264,214,cerebellar inhibitory GABAergic interneuron,2,2,0
+CX264,214,monocyte,2,2,0
+CX264,214,B cell,1,1,0
+CX264,214,hippocampal CA1-3 neuron,1,1,0
+CX265,215,All profiles,56367,56367,9723
+CX265,215,dentate gyrus granule cell,19087,19087,3031
+CX265,215,oligodendrocyte,11809,11809,1255
+CX265,215,hippocampal CA4 neuron,5957,5957,470
+CX265,215,hippocampal CA1-3 neuron,4783,4783,4101
+CX265,215,caudal ganglionic eminence derived interneuron,3850,3850,52
+CX265,215,astrocyte,3761,3761,466
+CX265,215,oligodendrocyte precursor cell,1896,1896,129
+CX265,215,microglial cell,1764,1764,69
+CX265,215,medial ganglionic eminence derived interneuron,1176,1176,20
+CX265,215,Lamp5 Lhx6 neuron,977,977,6
+CX265,215,medium spiny neuron,430,430,29
+CX265,216,endothelial cell,174,174,5
+CX265,216,neuron,125,125,2
+CX265,216,ependymal cell,111,111,53
+CX265,216,pvalb chandelier GABAergic interneuron,101,101,1
+CX265,216,fibroblast,86,86,2
+CX265,216,committed oligodendrocyte precursor,66,66,6
+CX265,216,eccentric medium spiny neuron,47,47,1
+CX265,216,pericyte,39,39,1
+CX265,216,T cell,23,23,0
+CX265,216,sst chodl GABAergic interneuron,20,20,0
+CX265,216,intratelencephalic-projecting glutamatergic cortical neuron,19,19,18
+CX265,216,vascular associated smooth muscle cell,19,19,1
+CX265,217,central nervous system macrophage,18,18,2
+CX265,217,cerebellar granule cell,8,8,0
+CX265,217,cerebral cortex neuron,8,8,3
+CX265,217,natural killer cell,7,7,0
+CX265,217,B cell,3,3,0
+CX265,217,monocyte,3,3,0
+CX266,218,All profiles,49110,49110,5341
+CX266,218,oligodendrocyte,25296,25296,4383
+CX266,218,neuron,5810,5810,189
+CX266,218,midbrain-derived inhibitory neuron,4964,4964,31
+CX266,218,microglial cell,4278,4278,187
+CX266,218,oligodendrocyte precursor cell,3993,3993,146
+CX266,218,astrocyte,3618,3618,364
+CX266,218,thalamic excitatory neuron,411,411,9
+CX266,218,fibroblast,152,152,6
+CX266,218,central nervous system macrophage,145,145,4
+CX266,218,endothelial cell,84,84,2
+CX266,218,T cell,79,79,0
+CX266,219,pericyte,74,74,6
+CX266,219,vascular associated smooth muscle cell,42,42,5
+CX266,219,cerebellar granule cell,41,41,2
+CX266,219,committed oligodendrocyte precursor,35,35,2
+CX266,219,natural killer cell,22,22,0
+CX266,219,ependymal cell,19,19,3
+CX266,219,monocyte,15,15,0
+CX266,219,caudal ganglionic eminence derived interneuron,13,13,0
+CX266,219,mammillary body neuron,8,8,0
+CX266,219,B cell,5,5,0
+CX266,219,cerebellar inhibitory GABAergic interneuron,2,2,0
+CX266,219,intratelencephalic-projecting glutamatergic cortical neuron,2,2,2
+CX266,220,choroid plexus epithelial cell,1,1,0
+CX266,220,unipolar brush cell,1,1,0
+CX269,221,All profiles,38937,38937,25893
+CX269,221,intratelencephalic-projecting glutamatergic cortical neuron,23281,23281,22970
+CX269,221,medial ganglionic eminence derived interneuron,5331,5331,313
+CX269,221,caudal ganglionic eminence derived interneuron,3872,3872,221
+CX269,221,oligodendrocyte,1498,1498,155
+CX269,221,cerebral cortex neuron,1470,1470,1370
+CX269,221,astrocyte,1157,1157,173
+CX269,221,near-projecting glutamatergic cortical neuron,530,530,460
+CX269,221,oligodendrocyte precursor cell,530,530,30
+CX269,221,Lamp5 Lhx6 neuron,391,391,20
+CX269,221,microglial cell,331,331,28
+CX269,221,pvalb chandelier GABAergic interneuron,242,242,8
+CX269,222,neuron,166,166,132
+CX269,222,central nervous system macrophage,26,26,3
+CX269,222,fibroblast,24,24,1
+CX269,222,sst chodl GABAergic interneuron,22,22,3
+CX269,222,endothelial cell,20,20,2
+CX269,222,committed oligodendrocyte precursor,11,11,2
+CX269,222,pericyte,11,11,1
+CX269,222,vascular associated smooth muscle cell,9,9,1
+CX269,222,T cell,8,8,0
+CX269,222,monocyte,3,3,0
+CX269,222,eccentric medium spiny neuron,2,2,0
+CX269,222,B cell,1,1,0
+CX269,223,medium spiny neuron,1,1,0
+CX270,224,All profiles,33794,33794,2758
+CX270,224,neuron,12256,12256,284
+CX270,224,oligodendrocyte,11662,11662,2133
+CX270,224,midbrain-derived inhibitory neuron,4253,4253,18
+CX270,224,oligodendrocyte precursor cell,1909,1909,49
+CX270,224,microglial cell,1714,1714,56
+CX270,224,astrocyte,1648,1648,181
+CX270,224,fibroblast,108,108,7
+CX270,224,ependymal cell,43,43,13
+CX270,224,T cell,40,40,1
+CX270,224,endothelial cell,30,30,2
+CX270,224,central nervous system macrophage,29,29,1
+CX270,225,pericyte,23,23,7
+CX270,225,natural killer cell,18,18,1
+CX270,225,cerebellar granule cell,16,16,0
+CX270,225,committed oligodendrocyte precursor,13,13,2
+CX270,225,thalamic excitatory neuron,11,11,0
+CX270,225,vascular associated smooth muscle cell,8,8,0
+CX270,225,caudal ganglionic eminence derived interneuron,3,3,0
+CX270,225,intratelencephalic-projecting glutamatergic cortical neuron,3,3,3
+CX270,225,B cell,2,2,0
+CX270,225,unipolar brush cell,2,2,0
+CX270,225,Lamp5 Lhx6 neuron,1,1,0
+CX270,225,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX270,226,monocyte,1,1,0
+CX271,227,All profiles,24327,24327,491
+CX271,227,midbrain-derived inhibitory neuron,8405,8405,41
+CX271,227,neuron,6845,6845,43
+CX271,227,thalamic excitatory neuron,6784,6784,109
+CX271,227,oligodendrocyte,1218,1218,181
+CX271,227,oligodendrocyte precursor cell,242,242,16
+CX271,227,astrocyte,239,239,30
+CX271,227,microglial cell,181,181,6
+CX271,227,Lamp5 Lhx6 neuron,100,100,0
+CX271,227,caudal ganglionic eminence derived interneuron,63,63,0
+CX271,227,fibroblast,60,60,0
+CX271,227,ependymal cell,58,58,25
+CX271,228,intratelencephalic-projecting glutamatergic cortical neuron,32,32,32
+CX271,228,pericyte,24,24,3
+CX271,228,endothelial cell,15,15,1
+CX271,228,medial ganglionic eminence derived interneuron,15,15,0
+CX271,228,T cell,14,14,0
+CX271,228,cerebellar granule cell,9,9,0
+CX271,228,committed oligodendrocyte precursor,4,4,1
+CX271,228,pvalb chandelier GABAergic interneuron,4,4,0
+CX271,228,vascular associated smooth muscle cell,4,4,1
+CX271,228,central nervous system macrophage,3,3,0
+CX271,228,cerebral cortex neuron,2,2,2
+CX271,228,natural killer cell,2,2,0
+CX271,229,B cell,1,1,0
+CX271,229,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX271,229,eccentric medium spiny neuron,1,1,0
+CX271,229,monocyte,1,1,0
+CX274,230,All profiles,40565,40565,18625
+CX274,230,intratelencephalic-projecting glutamatergic cortical neuron,16785,16785,16368
+CX274,230,oligodendrocyte,8220,8220,518
+CX274,230,medial ganglionic eminence derived interneuron,4693,4693,150
+CX274,230,caudal ganglionic eminence derived interneuron,3973,3973,104
+CX274,230,astrocyte,2648,2648,256
+CX274,230,oligodendrocyte precursor cell,1112,1112,19
+CX274,230,microglial cell,1042,1042,42
+CX274,230,cerebral cortex neuron,976,976,843
+CX274,230,near-projecting glutamatergic cortical neuron,330,330,252
+CX274,230,Lamp5 Lhx6 neuron,307,307,7
+CX274,230,pvalb chandelier GABAergic interneuron,217,217,10
+CX274,231,fibroblast,50,50,2
+CX274,231,neuron,46,46,38
+CX274,231,central nervous system macrophage,43,43,4
+CX274,231,pericyte,34,34,2
+CX274,231,endothelial cell,26,26,3
+CX274,231,T cell,19,19,0
+CX274,231,committed oligodendrocyte precursor,19,19,4
+CX274,231,sst chodl GABAergic interneuron,9,9,0
+CX274,231,natural killer cell,8,8,0
+CX274,231,medium spiny neuron,2,2,0
+CX274,231,monocyte,2,2,0
+CX274,231,amygdala excitatory neuron,1,1,1
+CX274,232,choroid plexus epithelial cell,1,1,1
+CX274,232,eccentric medium spiny neuron,1,1,0
+CX274,232,vascular associated smooth muscle cell,1,1,1
+CX275,233,All profiles,17535,17535,980
+CX275,233,oligodendrocyte precursor cell,6404,6404,85
+CX275,233,astrocyte,5319,5319,543
+CX275,233,oligodendrocyte,3962,3962,290
+CX275,233,microglial cell,753,753,27
+CX275,233,endothelial cell,544,544,10
+CX275,233,fibroblast,305,305,9
+CX275,233,committed oligodendrocyte precursor,111,111,9
+CX275,233,pericyte,68,68,3
+CX275,233,natural killer cell,21,21,0
+CX275,233,central nervous system macrophage,17,17,2
+CX275,233,T cell,14,14,0
+CX275,234,vascular associated smooth muscle cell,8,8,1
+CX275,234,monocyte,4,4,0
+CX275,234,B cell,2,2,0
+CX275,234,neuron,2,2,0
+CX275,234,amygdala excitatory neuron,1,1,1
+CX276,235,All profiles,42834,42834,26752
+CX276,235,intratelencephalic-projecting glutamatergic cortical neuron,23886,23886,23572
+CX276,235,medial ganglionic eminence derived interneuron,7115,7115,405
+CX276,235,caudal ganglionic eminence derived interneuron,5024,5024,280
+CX276,235,oligodendrocyte,1522,1522,185
+CX276,235,cerebral cortex neuron,1351,1351,1279
+CX276,235,astrocyte,1215,1215,190
+CX276,235,near-projecting glutamatergic cortical neuron,587,587,559
+CX276,235,oligodendrocyte precursor cell,527,527,36
+CX276,235,Lamp5 Lhx6 neuron,451,451,21
+CX276,235,microglial cell,417,417,20
+CX276,235,pvalb chandelier GABAergic interneuron,356,356,10
+CX276,236,neuron,220,220,184
+CX276,236,fibroblast,38,38,1
+CX276,236,sst chodl GABAergic interneuron,31,31,2
+CX276,236,endothelial cell,21,21,0
+CX276,236,central nervous system macrophage,20,20,1
+CX276,236,pericyte,18,18,4
+CX276,236,committed oligodendrocyte precursor,17,17,1
+CX276,236,eccentric medium spiny neuron,6,6,1
+CX276,236,T cell,5,5,0
+CX276,236,monocyte,4,4,0
+CX276,236,amygdala excitatory neuron,1,1,1
+CX276,236,ependymal cell,1,1,0
+CX276,237,natural killer cell,1,1,0
+CX278,238,All profiles,37767,37767,23036
+CX278,238,intratelencephalic-projecting glutamatergic cortical neuron,19172,19172,18851
+CX278,238,medial ganglionic eminence derived interneuron,6738,6738,400
+CX278,238,caudal ganglionic eminence derived interneuron,4614,4614,244
+CX278,238,cerebral cortex neuron,2005,2005,1921
+CX278,238,near-projecting glutamatergic cortical neuron,909,909,891
+CX278,238,oligodendrocyte,804,804,74
+CX278,238,oligodendrocyte precursor cell,732,732,58
+CX278,238,astrocyte,713,713,131
+CX278,238,Lamp5 Lhx6 neuron,642,642,31
+CX278,238,neuron,451,451,376
+CX278,238,pvalb chandelier GABAergic interneuron,382,382,12
+CX278,239,microglial cell,359,359,25
+CX278,239,amygdala excitatory neuron,107,107,6
+CX278,239,sst chodl GABAergic interneuron,35,35,3
+CX278,239,medium spiny neuron,32,32,2
+CX278,239,committed oligodendrocyte precursor,23,23,3
+CX278,239,eccentric medium spiny neuron,12,12,0
+CX278,239,endothelial cell,11,11,0
+CX278,239,fibroblast,9,9,1
+CX278,239,pericyte,9,9,4
+CX278,239,central nervous system macrophage,2,2,0
+CX278,239,monocyte,2,2,1
+CX278,239,B cell,1,1,0
+CX278,240,T cell,1,1,1
+CX278,240,hippocampal CA1-3 neuron,1,1,1
+CX278,240,vascular associated smooth muscle cell,1,1,0
+CX279,241,All profiles,40191,40191,10707
+CX279,241,dentate gyrus granule cell,20825,20825,8006
+CX279,241,oligodendrocyte,5941,5941,895
+CX279,241,astrocyte,4149,4149,593
+CX279,241,hippocampal CA4 neuron,2368,2368,540
+CX279,241,microglial cell,2328,2328,103
+CX279,241,oligodendrocyte precursor cell,1652,1652,69
+CX279,241,caudal ganglionic eminence derived interneuron,1250,1250,21
+CX279,241,Lamp5 Lhx6 neuron,407,407,1
+CX279,241,medial ganglionic eminence derived interneuron,277,277,17
+CX279,241,neuron,269,269,212
+CX279,241,hippocampal CA1-3 neuron,167,167,148
+CX279,242,endothelial cell,88,88,2
+CX279,242,committed oligodendrocyte precursor,87,87,16
+CX279,242,fibroblast,69,69,2
+CX279,242,choroid plexus epithelial cell,65,65,43
+CX279,242,ependymal cell,59,59,22
+CX279,242,central nervous system macrophage,41,41,3
+CX279,242,pericyte,35,35,3
+CX279,242,pvalb chandelier GABAergic interneuron,28,28,0
+CX279,242,T cell,18,18,0
+CX279,242,medium spiny neuron,17,17,0
+CX279,242,cerebral cortex neuron,14,14,5
+CX279,242,natural killer cell,9,9,2
+CX279,243,thalamic excitatory neuron,7,7,0
+CX279,243,vascular associated smooth muscle cell,6,6,1
+CX279,243,monocyte,5,5,0
+CX279,243,B cell,3,3,0
+CX279,243,intratelencephalic-projecting glutamatergic cortical neuron,2,2,2
+CX279,243,amygdala excitatory neuron,1,1,1
+CX279,243,cerebellar granule cell,1,1,0
+CX279,243,eccentric medium spiny neuron,1,1,0
+CX279,243,midbrain-derived inhibitory neuron,1,1,0
+CX279,243,sst chodl GABAergic interneuron,1,1,0
+CX281,244,All profiles,38259,38259,24268
+CX281,244,intratelencephalic-projecting glutamatergic cortical neuron,21306,21306,20947
+CX281,244,medial ganglionic eminence derived interneuron,6389,6389,546
+CX281,244,caudal ganglionic eminence derived interneuron,5033,5033,384
+CX281,244,cerebral cortex neuron,1461,1461,1396
+CX281,244,oligodendrocyte,1085,1085,120
+CX281,244,astrocyte,829,829,119
+CX281,244,near-projecting glutamatergic cortical neuron,559,559,545
+CX281,244,Lamp5 Lhx6 neuron,467,467,40
+CX281,244,oligodendrocyte precursor cell,359,359,18
+CX281,244,pvalb chandelier GABAergic interneuron,315,315,20
+CX281,244,microglial cell,203,203,8
+CX281,245,neuron,131,131,115
+CX281,245,sst chodl GABAergic interneuron,31,31,2
+CX281,245,endothelial cell,28,28,2
+CX281,245,committed oligodendrocyte precursor,22,22,3
+CX281,245,pericyte,14,14,2
+CX281,245,fibroblast,11,11,1
+CX281,245,T cell,4,4,0
+CX281,245,monocyte,3,3,0
+CX281,245,natural killer cell,3,3,0
+CX281,245,vascular associated smooth muscle cell,3,3,0
+CX281,245,eccentric medium spiny neuron,2,2,0
+CX281,245,central nervous system macrophage,1,1,0
+CX284,246,All profiles,35290,35290,22333
+CX284,246,intratelencephalic-projecting glutamatergic cortical neuron,20616,20616,20296
+CX284,246,medial ganglionic eminence derived interneuron,5630,5630,286
+CX284,246,caudal ganglionic eminence derived interneuron,4244,4244,204
+CX284,246,oligodendrocyte,1523,1523,144
+CX284,246,cerebral cortex neuron,999,999,923
+CX284,246,astrocyte,667,667,89
+CX284,246,near-projecting glutamatergic cortical neuron,354,354,300
+CX284,246,Lamp5 Lhx6 neuron,322,322,12
+CX284,246,pvalb chandelier GABAergic interneuron,306,306,5
+CX284,246,oligodendrocyte precursor cell,276,276,13
+CX284,246,microglial cell,255,255,18
+CX284,247,neuron,42,42,37
+CX284,247,sst chodl GABAergic interneuron,13,13,0
+CX284,247,endothelial cell,11,11,1
+CX284,247,committed oligodendrocyte precursor,7,7,1
+CX284,247,central nervous system macrophage,6,6,1
+CX284,247,pericyte,6,6,1
+CX284,247,fibroblast,5,5,0
+CX284,247,natural killer cell,3,3,1
+CX284,247,T cell,1,1,0
+CX284,247,choroid plexus epithelial cell,1,1,1
+CX284,247,eccentric medium spiny neuron,1,1,0
+CX284,247,monocyte,1,1,0
+CX284,248,vascular associated smooth muscle cell,1,1,0
+CX285,249,All profiles,32306,32306,852
+CX285,249,neuron,16489,16489,303
+CX285,249,cerebellar granule cell,8849,8849,61
+CX285,249,midbrain-derived inhibitory neuron,2326,2326,10
+CX285,249,oligodendrocyte,2007,2007,310
+CX285,249,oligodendrocyte precursor cell,803,803,11
+CX285,249,astrocyte,627,627,67
+CX285,249,microglial cell,592,592,25
+CX285,249,cerebellar inhibitory GABAergic interneuron,276,276,1
+CX285,249,fibroblast,74,74,4
+CX285,249,ependymal cell,64,64,38
+CX285,249,endothelial cell,30,30,1
+CX285,250,Bergmann glial cell,28,28,1
+CX285,250,T cell,25,25,0
+CX285,250,committed oligodendrocyte precursor,22,22,3
+CX285,250,caudal ganglionic eminence derived interneuron,19,19,0
+CX285,250,central nervous system macrophage,19,19,0
+CX285,250,pericyte,14,14,2
+CX285,250,intratelencephalic-projecting glutamatergic cortical neuron,12,12,12
+CX285,250,natural killer cell,10,10,1
+CX285,250,vascular associated smooth muscle cell,9,9,0
+CX285,250,B cell,2,2,0
+CX285,250,Purkinje cell,2,2,0
+CX285,250,thalamic excitatory neuron,2,2,0
+CX285,251,cerebral cortex neuron,1,1,1
+CX285,251,choroid plexus epithelial cell,1,1,1
+CX285,251,medial ganglionic eminence derived interneuron,1,1,0
+CX285,251,monocyte,1,1,0
+CX285,251,unipolar brush cell,1,1,0
+CX286,252,All profiles,20916,20916,701
+CX286,252,midbrain-derived inhibitory neuron,9766,9766,74
+CX286,252,thalamic excitatory neuron,7366,7366,206
+CX286,252,oligodendrocyte,1830,1830,235
+CX286,252,astrocyte,533,533,75
+CX286,252,microglial cell,390,390,16
+CX286,252,oligodendrocyte precursor cell,335,335,15
+CX286,252,Lamp5 Lhx6 neuron,125,125,0
+CX286,252,neuron,124,124,3
+CX286,252,ependymal cell,120,120,53
+CX286,252,fibroblast,88,88,7
+CX286,252,caudal ganglionic eminence derived interneuron,68,68,0
+CX286,253,pericyte,36,36,4
+CX286,253,endothelial cell,29,29,1
+CX286,253,medial ganglionic eminence derived interneuron,28,28,1
+CX286,253,vascular associated smooth muscle cell,17,17,1
+CX286,253,committed oligodendrocyte precursor,12,12,1
+CX286,253,cerebellar granule cell,8,8,0
+CX286,253,intratelencephalic-projecting glutamatergic cortical neuron,8,8,8
+CX286,253,T cell,7,7,0
+CX286,253,natural killer cell,7,7,0
+CX286,253,central nervous system macrophage,6,6,0
+CX286,253,monocyte,6,6,0
+CX286,253,pvalb chandelier GABAergic interneuron,3,3,0
+CX286,254,amygdala excitatory neuron,1,1,1
+CX286,254,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX286,254,eccentric medium spiny neuron,1,1,0
+CX286,254,sst chodl GABAergic interneuron,1,1,0
+CX291,255,All profiles,59505,59505,7111
+CX291,255,oligodendrocyte,34626,34626,5458
+CX291,255,microglial cell,6385,6385,351
+CX291,255,neuron,5371,5371,128
+CX291,255,astrocyte,5312,5312,890
+CX291,255,oligodendrocyte precursor cell,3871,3871,121
+CX291,255,midbrain-derived inhibitory neuron,2232,2232,10
+CX291,255,dentate gyrus granule cell,362,362,77
+CX291,255,fibroblast,191,191,12
+CX291,255,caudal ganglionic eminence derived interneuron,186,186,3
+CX291,255,T cell,184,184,2
+CX291,255,central nervous system macrophage,170,170,12
+CX291,256,endothelial cell,94,94,1
+CX291,256,pericyte,87,87,17
+CX291,256,thalamic excitatory neuron,79,79,2
+CX291,256,committed oligodendrocyte precursor,62,62,5
+CX291,256,hippocampal CA4 neuron,51,51,3
+CX291,256,Lamp5 Lhx6 neuron,37,37,0
+CX291,256,vascular associated smooth muscle cell,36,36,3
+CX291,256,natural killer cell,32,32,0
+CX291,256,medial ganglionic eminence derived interneuron,30,30,0
+CX291,256,pvalb chandelier GABAergic interneuron,19,19,1
+CX291,256,cerebellar granule cell,18,18,0
+CX291,256,monocyte,15,15,1
+CX291,257,amygdala excitatory neuron,13,13,1
+CX291,257,B cell,12,12,0
+CX291,257,intratelencephalic-projecting glutamatergic cortical neuron,11,11,10
+CX291,257,mammillary body neuron,4,4,0
+CX291,257,cerebral cortex neuron,3,3,1
+CX291,257,ependymal cell,3,3,0
+CX291,257,hippocampal CA1-3 neuron,3,3,1
+CX291,257,cerebellar inhibitory GABAergic interneuron,2,2,0
+CX291,257,medium spiny neuron,2,2,0
+CX291,257,eccentric medium spiny neuron,1,1,0
+CX291,257,sst chodl GABAergic interneuron,1,1,1
+CX292,258,All profiles,50362,50362,25207
+CX292,258,amygdala excitatory neuron,14217,14217,13860
+CX292,258,caudal ganglionic eminence derived interneuron,11071,11071,433
+CX292,258,cerebral cortex neuron,6486,6486,4324
+CX292,258,medial ganglionic eminence derived interneuron,6404,6404,298
+CX292,258,intratelencephalic-projecting glutamatergic cortical neuron,3812,3812,3779
+CX292,258,neuron,2712,2712,2104
+CX292,258,Lamp5 Lhx6 neuron,1559,1559,59
+CX292,258,oligodendrocyte,1468,1468,128
+CX292,258,astrocyte,990,990,140
+CX292,258,pvalb chandelier GABAergic interneuron,530,530,11
+CX292,258,oligodendrocyte precursor cell,457,457,25
+CX292,259,microglial cell,421,421,26
+CX292,259,sst chodl GABAergic interneuron,67,67,3
+CX292,259,committed oligodendrocyte precursor,65,65,5
+CX292,259,fibroblast,42,42,2
+CX292,259,central nervous system macrophage,16,16,2
+CX292,259,endothelial cell,8,8,0
+CX292,259,hippocampal CA1-3 neuron,8,8,7
+CX292,259,pericyte,8,8,0
+CX292,259,T cell,6,6,0
+CX292,259,vascular associated smooth muscle cell,5,5,1
+CX292,259,eccentric medium spiny neuron,4,4,0
+CX292,259,cerebellar granule cell,3,3,0
+CX292,260,natural killer cell,2,2,0
+CX292,260,medium spiny neuron,1,1,0
+CX293,261,All profiles,32678,32678,1606
+CX293,261,medium spiny neuron,25597,25597,1295
+CX293,261,neuron,2441,2441,34
+CX293,261,eccentric medium spiny neuron,1551,1551,27
+CX293,261,oligodendrocyte,1281,1281,99
+CX293,261,astrocyte,753,753,77
+CX293,261,oligodendrocyte precursor cell,406,406,7
+CX293,261,caudal ganglionic eminence derived interneuron,187,187,0
+CX293,261,microglial cell,174,174,8
+CX293,261,ependymal cell,113,113,46
+CX293,261,sst chodl GABAergic interneuron,78,78,3
+CX293,261,medial ganglionic eminence derived interneuron,17,17,0
+CX293,262,committed oligodendrocyte precursor,16,16,2
+CX293,262,fibroblast,16,16,1
+CX293,262,Lamp5 Lhx6 neuron,11,11,0
+CX293,262,pericyte,9,9,1
+CX293,262,endothelial cell,8,8,0
+CX293,262,central nervous system macrophage,7,7,0
+CX293,262,intratelencephalic-projecting glutamatergic cortical neuron,5,5,5
+CX293,262,vascular associated smooth muscle cell,4,4,1
+CX293,262,monocyte,2,2,0
+CX293,262,cerebellar granule cell,1,1,0
+CX293,262,pvalb chandelier GABAergic interneuron,1,1,0
+CX295,263,All profiles,24808,24808,12303
+CX295,263,intratelencephalic-projecting glutamatergic cortical neuron,11439,11439,10888
+CX295,263,caudal ganglionic eminence derived interneuron,5300,5300,148
+CX295,263,medial ganglionic eminence derived interneuron,4570,4570,205
+CX295,263,astrocyte,978,978,156
+CX295,263,oligodendrocyte precursor cell,524,524,37
+CX295,263,cerebral cortex neuron,503,503,475
+CX295,263,pvalb chandelier GABAergic interneuron,324,324,7
+CX295,263,Lamp5 Lhx6 neuron,285,285,14
+CX295,263,oligodendrocyte,267,267,39
+CX295,263,microglial cell,250,250,30
+CX295,263,near-projecting glutamatergic cortical neuron,204,204,196
+CX295,264,neuron,118,118,106
+CX295,264,sst chodl GABAergic interneuron,14,14,0
+CX295,264,committed oligodendrocyte precursor,8,8,1
+CX295,264,endothelial cell,6,6,0
+CX295,264,fibroblast,6,6,1
+CX295,264,central nervous system macrophage,4,4,0
+CX295,264,pericyte,4,4,0
+CX295,264,vascular associated smooth muscle cell,2,2,0
+CX295,264,T cell,1,1,0
+CX295,264,monocyte,1,1,0
+CX296,265,All profiles,71874,71874,1690
+CX296,265,cerebellar granule cell,44334,44334,412
+CX296,265,cerebellar inhibitory GABAergic interneuron,9616,9616,55
+CX296,265,Bergmann glial cell,6614,6614,385
+CX296,265,oligodendrocyte,4357,4357,626
+CX296,265,oligodendrocyte precursor cell,3862,3862,93
+CX296,265,microglial cell,1373,1373,43
+CX296,265,unipolar brush cell,716,716,11
+CX296,265,endothelial cell,278,278,8
+CX296,265,astrocyte,203,203,15
+CX296,265,pericyte,176,176,31
+CX296,265,fibroblast,173,173,5
+CX296,266,central nervous system macrophage,58,58,4
+CX296,266,T cell,31,31,0
+CX296,266,committed oligodendrocyte precursor,30,30,2
+CX296,266,natural killer cell,25,25,0
+CX296,266,Purkinje cell,10,10,0
+CX296,266,vascular associated smooth muscle cell,8,8,0
+CX296,266,neuron,4,4,0
+CX296,266,monocyte,3,3,0
+CX296,266,B cell,2,2,0
+CX296,266,ependymal cell,1,1,0
+CX298,267,All profiles,35350,35350,9698
+CX298,267,dentate gyrus granule cell,17043,17043,5738
+CX298,267,oligodendrocyte,5623,5623,813
+CX298,267,astrocyte,3720,3720,560
+CX298,267,hippocampal CA1-3 neuron,2271,2271,2193
+CX298,267,microglial cell,2089,2089,96
+CX298,267,oligodendrocyte precursor cell,1596,1596,56
+CX298,267,caudal ganglionic eminence derived interneuron,1405,1405,9
+CX298,267,hippocampal CA4 neuron,448,448,161
+CX298,267,medial ganglionic eminence derived interneuron,414,414,8
+CX298,267,Lamp5 Lhx6 neuron,360,360,2
+CX298,267,ependymal cell,91,91,43
+CX298,268,committed oligodendrocyte precursor,70,70,13
+CX298,268,endothelial cell,46,46,2
+CX298,268,fibroblast,40,40,0
+CX298,268,central nervous system macrophage,37,37,2
+CX298,268,pvalb chandelier GABAergic interneuron,33,33,0
+CX298,268,pericyte,17,17,2
+CX298,268,neuron,15,15,0
+CX298,268,T cell,12,12,0
+CX298,268,cerebral cortex neuron,7,7,0
+CX298,268,natural killer cell,4,4,0
+CX298,268,monocyte,3,3,0
+CX298,268,sst chodl GABAergic interneuron,3,3,0
+CX298,269,vascular associated smooth muscle cell,2,2,0
+CX298,269,cerebellar granule cell,1,1,0
+CX299,270,All profiles,32745,32745,17112
+CX299,270,intratelencephalic-projecting glutamatergic cortical neuron,7837,7837,7696
+CX299,270,amygdala excitatory neuron,7494,7494,6290
+CX299,270,caudal ganglionic eminence derived interneuron,5912,5912,179
+CX299,270,medial ganglionic eminence derived interneuron,3996,3996,159
+CX299,270,cerebral cortex neuron,2188,2188,1852
+CX299,270,oligodendrocyte,1185,1185,96
+CX299,270,neuron,950,950,589
+CX299,270,Lamp5 Lhx6 neuron,927,927,36
+CX299,270,astrocyte,820,820,93
+CX299,270,oligodendrocyte precursor cell,452,452,12
+CX299,270,pvalb chandelier GABAergic interneuron,376,376,9
+CX299,271,microglial cell,328,328,18
+CX299,271,sst chodl GABAergic interneuron,79,79,3
+CX299,271,near-projecting glutamatergic cortical neuron,77,77,74
+CX299,271,fibroblast,36,36,2
+CX299,271,committed oligodendrocyte precursor,23,23,1
+CX299,271,central nervous system macrophage,17,17,1
+CX299,271,eccentric medium spiny neuron,14,14,1
+CX299,271,T cell,12,12,0
+CX299,271,pericyte,9,9,1
+CX299,271,endothelial cell,4,4,0
+CX299,271,vascular associated smooth muscle cell,4,4,0
+CX299,271,cerebellar granule cell,2,2,0
+CX299,272,B cell,1,1,0
+CX299,272,monocyte,1,1,0
+CX299,272,natural killer cell,1,1,0
+CX300,273,All profiles,34949,34949,21852
+CX300,273,intratelencephalic-projecting glutamatergic cortical neuron,16444,16444,16344
+CX300,273,medial ganglionic eminence derived interneuron,5772,5772,513
+CX300,273,caudal ganglionic eminence derived interneuron,4681,4681,412
+CX300,273,cerebral cortex neuron,2868,2868,2804
+CX300,273,Lamp5 Lhx6 neuron,805,805,85
+CX300,273,near-projecting glutamatergic cortical neuron,772,772,762
+CX300,273,oligodendrocyte,666,666,75
+CX300,273,astrocyte,622,622,129
+CX300,273,neuron,614,614,536
+CX300,273,oligodendrocyte precursor cell,580,580,49
+CX300,273,pvalb chandelier GABAergic interneuron,393,393,29
+CX300,274,microglial cell,329,329,35
+CX300,274,sst chodl GABAergic interneuron,93,93,15
+CX300,274,eccentric medium spiny neuron,71,71,12
+CX300,274,medium spiny neuron,60,60,11
+CX300,274,endothelial cell,40,40,8
+CX300,274,fibroblast,39,39,4
+CX300,274,amygdala excitatory neuron,34,34,19
+CX300,274,committed oligodendrocyte precursor,24,24,7
+CX300,274,pericyte,17,17,2
+CX300,274,central nervous system macrophage,12,12,0
+CX300,274,vascular associated smooth muscle cell,9,9,1
+CX300,274,natural killer cell,2,2,0
+CX300,275,B cell,1,1,0
+CX300,275,monocyte,1,1,0
+CX302,276,All profiles,30132,30132,1727
+CX302,276,medium spiny neuron,22095,22095,1375
+CX302,276,neuron,2569,2569,30
+CX302,276,eccentric medium spiny neuron,2459,2459,42
+CX302,276,oligodendrocyte,1164,1164,86
+CX302,276,astrocyte,707,707,84
+CX302,276,oligodendrocyte precursor cell,538,538,7
+CX302,276,microglial cell,161,161,6
+CX302,276,caudal ganglionic eminence derived interneuron,99,99,1
+CX302,276,sst chodl GABAergic interneuron,99,99,1
+CX302,276,ependymal cell,94,94,54
+CX302,276,medial ganglionic eminence derived interneuron,30,30,2
+CX302,277,committed oligodendrocyte precursor,24,24,3
+CX302,277,cerebral cortex neuron,22,22,21
+CX302,277,amygdala excitatory neuron,10,10,2
+CX302,277,fibroblast,10,10,0
+CX302,277,vascular associated smooth muscle cell,9,9,1
+CX302,277,Lamp5 Lhx6 neuron,7,7,0
+CX302,277,near-projecting glutamatergic cortical neuron,7,7,6
+CX302,277,intratelencephalic-projecting glutamatergic cortical neuron,6,6,6
+CX302,277,pericyte,6,6,0
+CX302,277,central nervous system macrophage,5,5,0
+CX302,277,T cell,3,3,0
+CX302,277,pvalb chandelier GABAergic interneuron,3,3,0
+CX302,278,endothelial cell,2,2,0
+CX302,278,natural killer cell,2,2,0
+CX302,278,monocyte,1,1,0
+CX303,279,All profiles,37911,37911,13533
+CX303,279,hippocampal CA1-3 neuron,10678,10678,9164
+CX303,279,caudal ganglionic eminence derived interneuron,5642,5642,112
+CX303,279,oligodendrocyte,3969,3969,254
+CX303,279,medial ganglionic eminence derived interneuron,3420,3420,116
+CX303,279,cerebral cortex neuron,2858,2858,1199
+CX303,279,neuron,2622,2622,1026
+CX303,279,amygdala excitatory neuron,2058,2058,239
+CX303,279,dentate gyrus granule cell,1974,1974,910
+CX303,279,astrocyte,1514,1514,136
+CX303,279,Lamp5 Lhx6 neuron,1275,1275,26
+CX303,279,oligodendrocyte precursor cell,458,458,11
+CX303,280,microglial cell,415,415,8
+CX303,280,pvalb chandelier GABAergic interneuron,296,296,2
+CX303,280,intratelencephalic-projecting glutamatergic cortical neuron,238,238,230
+CX303,280,ependymal cell,178,178,78
+CX303,280,fibroblast,135,135,3
+CX303,280,sst chodl GABAergic interneuron,69,69,2
+CX303,280,committed oligodendrocyte precursor,27,27,1
+CX303,280,eccentric medium spiny neuron,20,20,2
+CX303,280,pericyte,12,12,1
+CX303,280,central nervous system macrophage,11,11,0
+CX303,280,endothelial cell,11,11,1
+CX303,280,near-projecting glutamatergic cortical neuron,11,11,10
+CX303,281,hippocampal CA4 neuron,6,6,1
+CX303,281,T cell,5,5,1
+CX303,281,natural killer cell,4,4,0
+CX303,281,monocyte,3,3,0
+CX303,281,medium spiny neuron,1,1,0
+CX303,281,vascular associated smooth muscle cell,1,1,0
+CX304,282,All profiles,32157,32157,19156
+CX304,282,intratelencephalic-projecting glutamatergic cortical neuron,14597,14597,14305
+CX304,282,medial ganglionic eminence derived interneuron,5271,5271,328
+CX304,282,caudal ganglionic eminence derived interneuron,3716,3716,209
+CX304,282,cerebral cortex neuron,2509,2509,2364
+CX304,282,oligodendrocyte,1743,1743,227
+CX304,282,near-projecting glutamatergic cortical neuron,870,870,808
+CX304,282,astrocyte,783,783,137
+CX304,282,neuron,663,663,612
+CX304,282,Lamp5 Lhx6 neuron,541,541,41
+CX304,282,microglial cell,541,541,38
+CX304,282,oligodendrocyte precursor cell,506,506,26
+CX304,283,pvalb chandelier GABAergic interneuron,234,234,13
+CX304,283,sst chodl GABAergic interneuron,52,52,5
+CX304,283,amygdala excitatory neuron,34,34,33
+CX304,283,fibroblast,27,27,1
+CX304,283,committed oligodendrocyte precursor,18,18,6
+CX304,283,endothelial cell,17,17,0
+CX304,283,central nervous system macrophage,11,11,2
+CX304,283,T cell,7,7,0
+CX304,283,eccentric medium spiny neuron,6,6,0
+CX304,283,vascular associated smooth muscle cell,4,4,0
+CX304,283,pericyte,3,3,0
+CX304,283,natural killer cell,2,2,0
+CX304,284,medium spiny neuron,1,1,1
+CX304,284,monocyte,1,1,0
+CX306,285,All profiles,26172,26172,1277
+CX306,285,oligodendrocyte,9072,9072,831
+CX306,285,midbrain-derived inhibitory neuron,7917,7917,36
+CX306,285,thalamic excitatory neuron,4107,4107,58
+CX306,285,astrocyte,1851,1851,231
+CX306,285,oligodendrocyte precursor cell,1460,1460,43
+CX306,285,microglial cell,610,610,22
+CX306,285,fibroblast,264,264,17
+CX306,285,caudal ganglionic eminence derived interneuron,226,226,1
+CX306,285,neuron,182,182,4
+CX306,285,pericyte,170,170,15
+CX306,285,endothelial cell,110,110,2
+CX306,286,medial ganglionic eminence derived interneuron,42,42,0
+CX306,286,committed oligodendrocyte precursor,30,30,4
+CX306,286,central nervous system macrophage,29,29,2
+CX306,286,Lamp5 Lhx6 neuron,24,24,0
+CX306,286,T cell,18,18,0
+CX306,286,natural killer cell,15,15,1
+CX306,286,vascular associated smooth muscle cell,12,12,3
+CX306,286,monocyte,10,10,0
+CX306,286,intratelencephalic-projecting glutamatergic cortical neuron,6,6,4
+CX306,286,medium spiny neuron,4,4,0
+CX306,286,pvalb chandelier GABAergic interneuron,4,4,0
+CX306,286,eccentric medium spiny neuron,3,3,0
+CX306,287,B cell,2,2,0
+CX306,287,cerebral cortex neuron,2,2,2
+CX306,287,cerebellar granule cell,1,1,0
+CX306,287,near-projecting glutamatergic cortical neuron,1,1,1
+CX307,288,All profiles,12944,12944,1122
+CX307,288,oligodendrocyte,5510,5510,929
+CX307,288,thalamic excitatory neuron,2921,2921,66
+CX307,288,midbrain-derived inhibitory neuron,2743,2743,13
+CX307,288,astrocyte,437,437,57
+CX307,288,oligodendrocyte precursor cell,436,436,13
+CX307,288,neuron,320,320,3
+CX307,288,microglial cell,280,280,21
+CX307,288,pericyte,129,129,10
+CX307,288,fibroblast,87,87,6
+CX307,288,T cell,15,15,0
+CX307,288,natural killer cell,13,13,0
+CX307,289,committed oligodendrocyte precursor,12,12,2
+CX307,289,vascular associated smooth muscle cell,9,9,1
+CX307,289,monocyte,8,8,0
+CX307,289,Lamp5 Lhx6 neuron,5,5,0
+CX307,289,endothelial cell,5,5,0
+CX307,289,caudal ganglionic eminence derived interneuron,4,4,0
+CX307,289,central nervous system macrophage,4,4,1
+CX307,289,medial ganglionic eminence derived interneuron,3,3,0
+CX307,289,B cell,2,2,0
+CX307,289,pvalb chandelier GABAergic interneuron,1,1,0
+CX308,290,All profiles,16753,16753,1387
+CX308,290,neuron,15196,15196,1285
+CX308,290,oligodendrocyte,480,480,48
+CX308,290,astrocyte,382,382,34
+CX308,290,oligodendrocyte precursor cell,192,192,1
+CX308,290,microglial cell,167,167,6
+CX308,290,caudal ganglionic eminence derived interneuron,105,105,0
+CX308,290,midbrain-derived inhibitory neuron,82,82,1
+CX308,290,Lamp5 Lhx6 neuron,35,35,0
+CX308,290,pvalb chandelier GABAergic interneuron,22,22,0
+CX308,290,medial ganglionic eminence derived interneuron,15,15,0
+CX308,290,medium spiny neuron,11,11,0
+CX308,291,intratelencephalic-projecting glutamatergic cortical neuron,10,10,10
+CX308,291,central nervous system macrophage,8,8,0
+CX308,291,fibroblast,8,8,0
+CX308,291,T cell,7,7,0
+CX308,291,eccentric medium spiny neuron,7,7,0
+CX308,291,mammillary body neuron,6,6,0
+CX308,291,ependymal cell,5,5,1
+CX308,291,sst chodl GABAergic interneuron,5,5,1
+CX308,291,committed oligodendrocyte precursor,4,4,0
+CX308,291,amygdala excitatory neuron,2,2,0
+CX308,291,cerebellar granule cell,2,2,0
+CX308,291,hippocampal CA1-3 neuron,1,1,0
+CX308,292,vascular associated smooth muscle cell,1,1,0
+CX310,293,All profiles,40165,40165,19081
+CX310,293,intratelencephalic-projecting glutamatergic cortical neuron,15533,15533,15379
+CX310,293,oligodendrocyte,7572,7572,816
+CX310,293,caudal ganglionic eminence derived interneuron,4536,4536,230
+CX310,293,medial ganglionic eminence derived interneuron,3513,3513,217
+CX310,293,astrocyte,2663,2663,358
+CX310,293,cerebral cortex neuron,1568,1568,1488
+CX310,293,oligodendrocyte precursor cell,998,998,45
+CX310,293,microglial cell,870,870,48
+CX310,293,Lamp5 Lhx6 neuron,791,791,39
+CX310,293,eccentric medium spiny neuron,520,520,38
+CX310,293,medium spiny neuron,441,441,47
+CX310,294,near-projecting glutamatergic cortical neuron,334,334,291
+CX310,294,pvalb chandelier GABAergic interneuron,294,294,11
+CX310,294,neuron,207,207,51
+CX310,294,sst chodl GABAergic interneuron,111,111,7
+CX310,294,fibroblast,68,68,9
+CX310,294,T cell,47,47,1
+CX310,294,committed oligodendrocyte precursor,19,19,1
+CX310,294,endothelial cell,18,18,2
+CX310,294,central nervous system macrophage,17,17,0
+CX310,294,monocyte,14,14,0
+CX310,294,natural killer cell,14,14,2
+CX310,294,pericyte,11,11,1
+CX310,295,amygdala excitatory neuron,5,5,0
+CX310,295,B cell,1,1,0
+CX311,296,All profiles,39696,39696,25416
+CX311,296,intratelencephalic-projecting glutamatergic cortical neuron,21868,21868,21679
+CX311,296,medial ganglionic eminence derived interneuron,5713,5713,295
+CX311,296,caudal ganglionic eminence derived interneuron,5126,5126,249
+CX311,296,cerebral cortex neuron,1761,1761,1684
+CX311,296,oligodendrocyte,1172,1172,123
+CX311,296,astrocyte,984,984,129
+CX311,296,near-projecting glutamatergic cortical neuron,877,877,804
+CX311,296,oligodendrocyte precursor cell,622,622,25
+CX311,296,Lamp5 Lhx6 neuron,453,453,16
+CX311,296,neuron,407,407,367
+CX311,296,microglial cell,393,393,22
+CX311,297,pvalb chandelier GABAergic interneuron,165,165,7
+CX311,297,sst chodl GABAergic interneuron,38,38,2
+CX311,297,committed oligodendrocyte precursor,19,19,1
+CX311,297,eccentric medium spiny neuron,19,19,0
+CX311,297,fibroblast,18,18,0
+CX311,297,central nervous system macrophage,14,14,1
+CX311,297,amygdala excitatory neuron,13,13,8
+CX311,297,medium spiny neuron,10,10,0
+CX311,297,endothelial cell,9,9,2
+CX311,297,pericyte,6,6,2
+CX311,297,vascular associated smooth muscle cell,4,4,0
+CX311,297,T cell,3,3,0
+CX311,298,B cell,1,1,0
+CX311,298,natural killer cell,1,1,0
+CX315,299,All profiles,29522,29522,15694
+CX315,299,intratelencephalic-projecting glutamatergic cortical neuron,14258,14258,14016
+CX315,299,caudal ganglionic eminence derived interneuron,5284,5284,175
+CX315,299,medial ganglionic eminence derived interneuron,5185,5185,186
+CX315,299,oligodendrocyte,1177,1177,89
+CX315,299,astrocyte,839,839,128
+CX315,299,cerebral cortex neuron,702,702,639
+CX315,299,oligodendrocyte precursor cell,475,475,20
+CX315,299,Lamp5 Lhx6 neuron,434,434,20
+CX315,299,near-projecting glutamatergic cortical neuron,393,393,349
+CX315,299,microglial cell,365,365,10
+CX315,299,pvalb chandelier GABAergic interneuron,262,262,12
+CX315,300,neuron,66,66,44
+CX315,300,committed oligodendrocyte precursor,15,15,1
+CX315,300,endothelial cell,13,13,2
+CX315,300,sst chodl GABAergic interneuron,12,12,1
+CX315,300,fibroblast,11,11,1
+CX315,300,T cell,10,10,0
+CX315,300,pericyte,10,10,0
+CX315,300,central nervous system macrophage,5,5,1
+CX315,300,B cell,3,3,0
+CX315,300,monocyte,1,1,0
+CX315,300,natural killer cell,1,1,0
+CX315,300,vascular associated smooth muscle cell,1,1,0
+CX316,301,All profiles,28724,28724,12100
+CX316,301,hippocampal CA1-3 neuron,10098,10098,9117
+CX316,301,oligodendrocyte,4372,4372,318
+CX316,301,dentate gyrus granule cell,4070,4070,985
+CX316,301,caudal ganglionic eminence derived interneuron,2477,2477,81
+CX316,301,medial ganglionic eminence derived interneuron,2237,2237,71
+CX316,301,astrocyte,1178,1178,119
+CX316,301,cerebral cortex neuron,1090,1090,448
+CX316,301,intratelencephalic-projecting glutamatergic cortical neuron,774,774,756
+CX316,301,microglial cell,760,760,36
+CX316,301,Lamp5 Lhx6 neuron,594,594,13
+CX316,301,oligodendrocyte precursor cell,438,438,16
+CX316,302,pvalb chandelier GABAergic interneuron,124,124,4
+CX316,302,near-projecting glutamatergic cortical neuron,90,90,73
+CX316,302,ependymal cell,85,85,33
+CX316,302,fibroblast,80,80,1
+CX316,302,sst chodl GABAergic interneuron,63,63,3
+CX316,302,neuron,38,38,13
+CX316,302,endothelial cell,30,30,1
+CX316,302,hippocampal CA4 neuron,30,30,1
+CX316,302,central nervous system macrophage,23,23,2
+CX316,302,pericyte,23,23,4
+CX316,302,T cell,14,14,0
+CX316,302,committed oligodendrocyte precursor,14,14,3
+CX316,303,monocyte,4,4,0
+CX316,303,vascular associated smooth muscle cell,4,4,0
+CX316,303,amygdala excitatory neuron,3,3,0
+CX316,303,choroid plexus epithelial cell,3,3,2
+CX316,303,eccentric medium spiny neuron,3,3,0
+CX316,303,cerebellar granule cell,2,2,0
+CX316,303,medium spiny neuron,2,2,0
+CX316,303,natural killer cell,1,1,0
+CX317,304,All profiles,13623,13623,1182
+CX317,304,neuron,5847,5847,82
+CX317,304,oligodendrocyte,4959,4959,686
+CX317,304,cerebellar granule cell,1041,1041,24
+CX317,304,astrocyte,350,350,43
+CX317,304,choroid plexus epithelial cell,341,341,238
+CX317,304,ependymal cell,243,243,73
+CX317,304,cerebellar inhibitory GABAergic interneuron,203,203,0
+CX317,304,oligodendrocyte precursor cell,194,194,11
+CX317,304,fibroblast,107,107,2
+CX317,304,microglial cell,69,69,3
+CX317,304,endothelial cell,66,66,1
+CX317,305,committed oligodendrocyte precursor,52,52,12
+CX317,305,pericyte,39,39,0
+CX317,305,vascular associated smooth muscle cell,22,22,2
+CX317,305,unipolar brush cell,17,17,0
+CX317,305,T cell,16,16,0
+CX317,305,midbrain-derived inhibitory neuron,15,15,0
+CX317,305,caudal ganglionic eminence derived interneuron,10,10,0
+CX317,305,Bergmann glial cell,7,7,0
+CX317,305,Purkinje cell,6,6,0
+CX317,305,central nervous system macrophage,5,5,0
+CX317,305,intratelencephalic-projecting glutamatergic cortical neuron,5,5,5
+CX317,305,monocyte,3,3,0
+CX317,306,natural killer cell,3,3,0
+CX317,306,medial ganglionic eminence derived interneuron,2,2,0
+CX317,306,Lamp5 Lhx6 neuron,1,1,0
+CX319,307,All profiles,52045,52045,4676
+CX319,307,cerebellar granule cell,20185,20185,186
+CX319,307,oligodendrocyte,16946,16946,3550
+CX319,307,astrocyte,6267,6267,556
+CX319,307,microglial cell,2978,2978,129
+CX319,307,neuron,1780,1780,94
+CX319,307,oligodendrocyte precursor cell,1729,1729,93
+CX319,307,cerebellar inhibitory GABAergic interneuron,1144,1144,8
+CX319,307,central nervous system macrophage,326,326,15
+CX319,307,T cell,187,187,1
+CX319,307,fibroblast,182,182,7
+CX319,307,pericyte,67,67,12
+CX319,308,endothelial cell,60,60,3
+CX319,308,committed oligodendrocyte precursor,45,45,10
+CX319,308,midbrain-derived inhibitory neuron,34,34,0
+CX319,308,natural killer cell,34,34,0
+CX319,308,Bergmann glial cell,19,19,4
+CX319,308,ependymal cell,17,17,7
+CX319,308,monocyte,14,14,0
+CX319,308,vascular associated smooth muscle cell,14,14,0
+CX319,308,unipolar brush cell,8,8,0
+CX319,308,B cell,3,3,0
+CX319,308,medial ganglionic eminence derived interneuron,3,3,0
+CX319,308,choroid plexus epithelial cell,2,2,1
+CX319,309,medium spiny neuron,1,1,0
+CX320,310,All profiles,27210,27210,2487
+CX320,310,neuron,10150,10150,140
+CX320,310,oligodendrocyte,5229,5229,873
+CX320,310,cerebellar granule cell,5055,5055,59
+CX320,310,astrocyte,2614,2614,330
+CX320,310,choroid plexus epithelial cell,1057,1057,846
+CX320,310,microglial cell,951,951,29
+CX320,310,oligodendrocyte precursor cell,779,779,34
+CX320,310,ependymal cell,372,372,125
+CX320,310,cerebellar inhibitory GABAergic interneuron,294,294,1
+CX320,310,fibroblast,179,179,9
+CX320,310,endothelial cell,120,120,3
+CX320,311,Bergmann glial cell,101,101,6
+CX320,311,pericyte,57,57,12
+CX320,311,central nervous system macrophage,55,55,2
+CX320,311,T cell,51,51,0
+CX320,311,committed oligodendrocyte precursor,34,34,10
+CX320,311,monocyte,33,33,0
+CX320,311,vascular associated smooth muscle cell,32,32,3
+CX320,311,unipolar brush cell,10,10,0
+CX320,311,natural killer cell,9,9,0
+CX320,311,Purkinje cell,7,7,2
+CX320,311,caudal ganglionic eminence derived interneuron,7,7,0
+CX320,311,midbrain-derived inhibitory neuron,6,6,1
+CX320,312,intratelencephalic-projecting glutamatergic cortical neuron,4,4,2
+CX320,312,medial ganglionic eminence derived interneuron,4,4,0
+CX322,313,All profiles,20027,20027,913
+CX322,313,neuron,15627,15627,718
+CX322,313,medium spiny neuron,1202,1202,20
+CX322,313,oligodendrocyte,1175,1175,112
+CX322,313,eccentric medium spiny neuron,566,566,6
+CX322,313,astrocyte,491,491,34
+CX322,313,midbrain-derived inhibitory neuron,189,189,1
+CX322,313,caudal ganglionic eminence derived interneuron,174,174,3
+CX322,313,microglial cell,151,151,4
+CX322,313,oligodendrocyte precursor cell,134,134,1
+CX322,313,Lamp5 Lhx6 neuron,84,84,0
+CX322,313,amygdala excitatory neuron,50,50,3
+CX322,314,sst chodl GABAergic interneuron,49,49,2
+CX322,314,ependymal cell,30,30,0
+CX322,314,fibroblast,26,26,1
+CX322,314,pvalb chandelier GABAergic interneuron,23,23,0
+CX322,314,medial ganglionic eminence derived interneuron,17,17,0
+CX322,314,intratelencephalic-projecting glutamatergic cortical neuron,10,10,7
+CX322,314,cerebellar granule cell,8,8,0
+CX322,314,T cell,5,5,0
+CX322,314,endothelial cell,4,4,1
+CX322,314,committed oligodendrocyte precursor,3,3,0
+CX322,314,pericyte,3,3,0
+CX322,314,vascular associated smooth muscle cell,2,2,0
+CX322,315,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX322,315,mammillary body neuron,1,1,0
+CX322,315,monocyte,1,1,0
+CX322,315,thalamic excitatory neuron,1,1,0
+CX324,316,All profiles,10099,10099,301
+CX324,316,neuron,5244,5244,97
+CX324,316,mammillary body neuron,3180,3180,46
+CX324,316,oligodendrocyte,625,625,98
+CX324,316,midbrain-derived inhibitory neuron,523,523,1
+CX324,316,astrocyte,141,141,22
+CX324,316,oligodendrocyte precursor cell,113,113,5
+CX324,316,microglial cell,94,94,5
+CX324,316,ependymal cell,27,27,2
+CX324,316,fibroblast,25,25,1
+CX324,316,caudal ganglionic eminence derived interneuron,19,19,0
+CX324,316,intratelencephalic-projecting glutamatergic cortical neuron,19,19,17
+CX324,317,endothelial cell,16,16,0
+CX324,317,cerebellar granule cell,14,14,0
+CX324,317,Lamp5 Lhx6 neuron,11,11,0
+CX324,317,vascular associated smooth muscle cell,11,11,1
+CX324,317,committed oligodendrocyte precursor,10,10,1
+CX324,317,pericyte,9,9,3
+CX324,317,medial ganglionic eminence derived interneuron,4,4,0
+CX324,317,pvalb chandelier GABAergic interneuron,4,4,0
+CX324,317,central nervous system macrophage,3,3,0
+CX324,317,T cell,2,2,0
+CX324,317,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX324,317,cerebral cortex neuron,1,1,1
+CX324,318,monocyte,1,1,0
+CX324,318,near-projecting glutamatergic cortical neuron,1,1,1
+CX324,318,thalamic excitatory neuron,1,1,0
+CX336,319,All profiles,20295,20295,214
+CX336,319,malignant cell,8664,8664,158
+CX336,319,macrophage,2916,2916,13
+CX336,319,"CD4-positive, alpha-beta T cell",1818,1818,0
+CX336,319,"CD8-positive, alpha-beta T cell",1456,1456,0
+CX336,319,classical monocyte,770,770,1
+CX336,319,natural killer cell,703,703,1
+CX336,319,B cell,604,604,0
+CX336,319,epithelial cell of lung,534,534,13
+CX336,319,pulmonary alveolar type 2 cell,494,494,8
+CX336,319,plasma cell,482,482,0
+CX336,319,regulatory T cell,401,401,0
+CX336,320,CD1c-positive myeloid dendritic cell,307,307,1
+CX336,320,alveolar macrophage,240,240,0
+CX336,320,mast cell,217,217,1
+CX336,320,myeloid cell,173,173,2
+CX336,320,pericyte,160,160,6
+CX336,320,vein endothelial cell,115,115,1
+CX336,320,fibroblast of lung,86,86,6
+CX336,320,bronchus fibroblast of lung,41,41,1
+CX336,320,smooth muscle cell,33,33,1
+CX336,320,multiciliated epithelial cell,22,22,0
+CX336,320,conventional dendritic cell,19,19,0
+CX336,320,non-classical monocyte,10,10,0
+CX336,321,plasmacytoid dendritic cell,6,6,0
+CX336,321,stromal cell,6,6,1
+CX336,321,club cell,5,5,0
+CX336,321,dendritic cell,4,4,0
+CX336,321,capillary endothelial cell,2,2,0
+CX336,321,endothelial cell of lymphatic vessel,2,2,0
+CX336,321,neutrophil,2,2,0
+CX336,321,pulmonary artery endothelial cell,2,2,0
+CX336,321,mesothelial cell,1,1,0
+CX338,322,All profiles,1092789,1092789,107351
+CX338,322,malignant cell,390761,390761,79885
+CX338,322,macrophage,263542,263542,5340
+CX338,322,microglial cell,195943,195943,4372
+CX338,322,mature T cell,101589,101589,753
+CX338,322,monocyte,40826,40826,667
+CX338,322,oligodendrocyte,37066,37066,5472
+CX338,322,oligodendrocyte precursor cell,21589,21589,8191
+CX338,322,dendritic cell,9087,9087,62
+CX338,322,mural cell,5909,5909,416
+CX338,322,endothelial cell,5411,5411,226
+CX338,322,neutrophil,5115,5115,4
+CX338,323,radial glial cell,4011,4011,28
+CX338,323,neuron,3414,3414,1820
+CX338,323,natural killer cell,3151,3151,5
+CX338,323,B cell,2655,2655,7
+CX338,323,plasma cell,1540,1540,13
+CX338,323,mast cell,814,814,1
+CX338,323,astrocyte,366,366,89
+CX352,324,All profiles,7033,7033,22
+CX352,324,T cell,3685,3685,1
+CX352,324,epithelial cell,1472,1472,19
+CX352,324,macrophage,1037,1037,0
+CX352,324,plasma cell,371,371,0
+CX352,324,dendritic cell,203,203,0
+CX352,324,B cell,153,153,0
+CX352,324,fibroblast,62,62,2
+CX352,324,mast cell,31,31,0
+CX352,324,endothelial cell,17,17,0
+CX352,324,neutrophil,2,2,0
+CX379,325,All profiles,385,385,375
+CX379,325,glutamatergic neuron,385,385,375
+CX385,326,All profiles,2843246,2843246,829224
+CX385,326,glutamatergic neuron,1258818,1258818,732114
+CX385,326,GABAergic neuron,350759,350759,19364
+CX385,326,astrocyte,339032,339032,12004
+CX385,326,Purkinje cell,297519,297519,6858
+CX385,326,inhibitory interneuron,129890,129890,2675
+CX385,326,granule cell,91117,91117,18486
+CX385,326,neuron,80716,80716,3340
+CX385,326,neuron associated cell (sensu Vertebrata),63657,63657,11589
+CX385,326,stellate neuron,60284,60284,12225
+CX385,326,unipolar brush cell,52646,52646,905
+CX385,326,glial cell,36289,36289,2752
+CX385,327,oligodendrocyte,33748,33748,1922
+CX385,327,macroglial cell,23078,23078,4011
+CX385,327,endothelial cell of vascular tree,16770,16770,801
+CX385,327,microglial cell,8887,8887,172
+CX385,327,megakaryocyte,36,36,6
+CX387,328,All profiles,96129,96129,76243
+CX387,328,neuron,96129,96129,76243
+CX388,329,All profiles,23197,23197,853
+CX388,329,inhibitory interneuron,23197,23197,853
+CX423,330,All profiles,30493,30493,383
+CX423,330,neuron,11712,11712,207
+CX423,330,oligodendrocyte,7771,7771,94
+CX423,330,macrophage,5577,5577,57
+CX423,330,astrocyte,3343,3343,17
+CX423,330,mesenchymal stem cell,607,607,3
+CX423,330,smooth muscle cell,229,229,1
+CX423,330,epithelial cell,228,228,0
+CX423,330,endocrine cell,197,197,0
+CX423,330,monocyte,174,174,1
+CX423,330,endothelial cell,164,164,0
+CX423,330,neutrophil,154,154,0
+CX423,331,erythroid lineage cell,86,86,0
+CX423,331,T cell,61,61,1
+CX423,331,primordial germ cell,49,49,1
+CX423,331,professional antigen presenting cell,42,42,0
+CX423,331,plasma cell,27,27,0
+CX423,331,dendritic cell,25,25,1
+CX423,331,B cell,16,16,0
+CX423,331,stromal cell,16,16,0
+CX423,331,cord blood hematopoietic stem cell,4,4,0
+CX423,331,erythroid progenitor cell,4,4,0
+CX423,331,fibroblast,3,3,0
+CX423,331,embryonic stem cell,2,2,0
+CX423,332,enterocyte,1,1,0
+CX423,332,goblet cell,1,1,0
+CX424,333,All profiles,35285,35285,5821
+CX424,333,amygdala excitatory neuron,18278,18278,2495
+CX424,333,caudal ganglionic eminence derived interneuron,4827,4827,50
+CX424,333,intratelencephalic-projecting glutamatergic cortical neuron,2315,2315,2278
+CX424,333,oligodendrocyte,2175,2175,140
+CX424,333,astrocyte,1057,1057,107
+CX424,333,medial ganglionic eminence derived interneuron,1057,1057,28
+CX424,333,neuron,1051,1051,34
+CX424,333,eccentric medium spiny neuron,991,991,12
+CX424,333,Lamp5 Lhx6 neuron,797,797,14
+CX424,333,oligodendrocyte precursor cell,780,780,13
+CX424,333,pvalb chandelier GABAergic interneuron,568,568,8
+CX424,334,cerebral cortex neuron,550,550,521
+CX424,334,microglial cell,270,270,13
+CX424,334,sst chodl GABAergic interneuron,171,171,4
+CX424,334,ependymal cell,139,139,78
+CX424,334,committed oligodendrocyte precursor,58,58,5
+CX424,334,medium spiny neuron,46,46,1
+CX424,334,fibroblast,43,43,2
+CX424,334,endothelial cell,40,40,1
+CX424,334,hippocampal CA1-3 neuron,24,24,14
+CX424,334,pericyte,19,19,2
+CX424,334,central nervous system macrophage,8,8,0
+CX424,334,vascular associated smooth muscle cell,7,7,1
+CX424,335,cerebellar granule cell,4,4,0
+CX424,335,T cell,3,3,0
+CX424,335,natural killer cell,3,3,0
+CX424,335,midbrain-derived inhibitory neuron,2,2,0
+CX424,335,monocyte,2,2,0
+CX425,336,All profiles,31230,31230,11662
+CX425,336,intratelencephalic-projecting glutamatergic cortical neuron,8532,8532,8396
+CX425,336,medium spiny neuron,7147,7147,253
+CX425,336,medial ganglionic eminence derived interneuron,3318,3318,166
+CX425,336,caudal ganglionic eminence derived interneuron,2403,2403,120
+CX425,336,amygdala excitatory neuron,1972,1972,432
+CX425,336,eccentric medium spiny neuron,1909,1909,44
+CX425,336,neuron,1680,1680,433
+CX425,336,cerebral cortex neuron,1231,1231,1189
+CX425,336,astrocyte,674,674,90
+CX425,336,oligodendrocyte,665,665,60
+CX425,336,near-projecting glutamatergic cortical neuron,423,423,412
+CX425,337,Lamp5 Lhx6 neuron,419,419,20
+CX425,337,oligodendrocyte precursor cell,336,336,17
+CX425,337,microglial cell,255,255,15
+CX425,337,pvalb chandelier GABAergic interneuron,126,126,8
+CX425,337,sst chodl GABAergic interneuron,99,99,3
+CX425,337,committed oligodendrocyte precursor,21,21,3
+CX425,337,pericyte,5,5,0
+CX425,337,endothelial cell,4,4,0
+CX425,337,fibroblast,4,4,0
+CX425,337,T cell,2,2,0
+CX425,337,central nervous system macrophage,2,2,0
+CX425,337,hippocampal CA1-3 neuron,1,1,1
+CX425,338,midbrain-derived inhibitory neuron,1,1,0
+CX425,338,vascular associated smooth muscle cell,1,1,0
+CX426,339,All profiles,24155,24155,1753
+CX426,339,neuron,10837,10837,626
+CX426,339,oligodendrocyte,4942,4942,849
+CX426,339,cerebellar granule cell,3006,3006,23
+CX426,339,astrocyte,1505,1505,178
+CX426,339,midbrain-derived inhibitory neuron,1417,1417,9
+CX426,339,oligodendrocyte precursor cell,1161,1161,26
+CX426,339,microglial cell,720,720,23
+CX426,339,cerebellar inhibitory GABAergic interneuron,229,229,1
+CX426,339,fibroblast,97,97,3
+CX426,339,T cell,60,60,0
+CX426,339,central nervous system macrophage,41,41,3
+CX426,340,pericyte,35,35,5
+CX426,340,endothelial cell,32,32,0
+CX426,340,vascular associated smooth muscle cell,19,19,0
+CX426,340,committed oligodendrocyte precursor,12,12,0
+CX426,340,natural killer cell,8,8,0
+CX426,340,Bergmann glial cell,7,7,0
+CX426,340,caudal ganglionic eminence derived interneuron,6,6,0
+CX426,340,intratelencephalic-projecting glutamatergic cortical neuron,6,6,6
+CX426,340,ependymal cell,4,4,1
+CX426,340,B cell,3,3,0
+CX426,340,unipolar brush cell,3,3,0
+CX426,340,monocyte,2,2,0
+CX426,341,Purkinje cell,1,1,0
+CX426,341,amygdala excitatory neuron,1,1,0
+CX426,341,medial ganglionic eminence derived interneuron,1,1,0
+CX427,342,All profiles,46453,46453,2048
+CX427,342,midbrain-derived inhibitory neuron,16525,16525,88
+CX427,342,thalamic excitatory neuron,12487,12487,273
+CX427,342,oligodendrocyte,9607,9607,1051
+CX427,342,astrocyte,2527,2527,358
+CX427,342,microglial cell,1445,1445,71
+CX427,342,oligodendrocyte precursor cell,1392,1392,53
+CX427,342,caudal ganglionic eminence derived interneuron,684,684,1
+CX427,342,fibroblast,357,357,19
+CX427,342,dentate gyrus granule cell,307,307,34
+CX427,342,pericyte,231,231,17
+CX427,342,neuron,219,219,6
+CX427,343,endothelial cell,144,144,1
+CX427,343,Lamp5 Lhx6 neuron,97,97,1
+CX427,343,ependymal cell,86,86,29
+CX427,343,medial ganglionic eminence derived interneuron,61,61,3
+CX427,343,committed oligodendrocyte precursor,52,52,8
+CX427,343,vascular associated smooth muscle cell,47,47,4
+CX427,343,T cell,34,34,0
+CX427,343,central nervous system macrophage,29,29,1
+CX427,343,choroid plexus epithelial cell,27,27,13
+CX427,343,pvalb chandelier GABAergic interneuron,22,22,0
+CX427,343,natural killer cell,17,17,0
+CX427,343,intratelencephalic-projecting glutamatergic cortical neuron,13,13,13
+CX427,344,cerebellar granule cell,11,11,0
+CX427,344,hippocampal CA4 neuron,11,11,1
+CX427,344,medium spiny neuron,10,10,2
+CX427,344,monocyte,8,8,0
+CX427,344,Bergmann glial cell,1,1,0
+CX427,344,hippocampal CA1-3 neuron,1,1,1
+CX427,344,sst chodl GABAergic interneuron,1,1,0
+CX428,345,All profiles,31307,31307,1299
+CX428,345,neuron,11599,11599,463
+CX428,345,thalamic excitatory neuron,6035,6035,184
+CX428,345,midbrain-derived inhibitory neuron,4813,4813,27
+CX428,345,oligodendrocyte,3678,3678,404
+CX428,345,oligodendrocyte precursor cell,1145,1145,27
+CX428,345,medium spiny neuron,926,926,18
+CX428,345,eccentric medium spiny neuron,747,747,10
+CX428,345,astrocyte,573,573,69
+CX428,345,microglial cell,438,438,21
+CX428,345,caudal ganglionic eminence derived interneuron,415,415,0
+CX428,345,amygdala excitatory neuron,162,162,11
+CX428,346,Lamp5 Lhx6 neuron,152,152,0
+CX428,346,ependymal cell,90,90,26
+CX428,346,committed oligodendrocyte precursor,87,87,12
+CX428,346,fibroblast,84,84,2
+CX428,346,medial ganglionic eminence derived interneuron,63,63,1
+CX428,346,pericyte,57,57,6
+CX428,346,endothelial cell,51,51,1
+CX428,346,sst chodl GABAergic interneuron,48,48,0
+CX428,346,vascular associated smooth muscle cell,47,47,5
+CX428,346,T cell,34,34,0
+CX428,346,central nervous system macrophage,14,14,0
+CX428,346,pvalb chandelier GABAergic interneuron,14,14,0
+CX428,347,choroid plexus epithelial cell,8,8,8
+CX428,347,natural killer cell,8,8,0
+CX428,347,cerebellar granule cell,7,7,0
+CX428,347,monocyte,6,6,0
+CX428,347,intratelencephalic-projecting glutamatergic cortical neuron,4,4,4
+CX428,347,B cell,2,2,0
+CX429,348,All profiles,25875,25875,486
+CX429,348,neuron,15705,15705,168
+CX429,348,midbrain-derived inhibitory neuron,5382,5382,27
+CX429,348,thalamic excitatory neuron,2357,2357,26
+CX429,348,oligodendrocyte,1403,1403,183
+CX429,348,astrocyte,403,403,43
+CX429,348,microglial cell,187,187,11
+CX429,348,oligodendrocyte precursor cell,178,178,4
+CX429,348,fibroblast,77,77,9
+CX429,348,cerebellar granule cell,59,59,1
+CX429,348,caudal ganglionic eminence derived interneuron,48,48,0
+CX429,348,intratelencephalic-projecting glutamatergic cortical neuron,10,10,9
+CX429,349,T cell,8,8,0
+CX429,349,central nervous system macrophage,7,7,0
+CX429,349,endothelial cell,7,7,0
+CX429,349,vascular associated smooth muscle cell,7,7,0
+CX429,349,committed oligodendrocyte precursor,6,6,1
+CX429,349,pericyte,6,6,0
+CX429,349,Lamp5 Lhx6 neuron,4,4,0
+CX429,349,cerebellar inhibitory GABAergic interneuron,4,4,0
+CX429,349,ependymal cell,4,4,1
+CX429,349,medial ganglionic eminence derived interneuron,4,4,0
+CX429,349,medium spiny neuron,3,3,0
+CX429,349,cerebral cortex neuron,2,2,2
+CX429,350,amygdala excitatory neuron,1,1,1
+CX429,350,monocyte,1,1,0
+CX429,350,natural killer cell,1,1,0
+CX429,350,pvalb chandelier GABAergic interneuron,1,1,0
+CX430,351,All profiles,8077,8077,1103
+CX430,351,oligodendrocyte,1966,1966,266
+CX430,351,caudal ganglionic eminence derived interneuron,1115,1115,32
+CX430,351,hippocampal CA4 neuron,1091,1091,112
+CX430,351,dentate gyrus granule cell,928,928,268
+CX430,351,Lamp5 Lhx6 neuron,857,857,14
+CX430,351,astrocyte,583,583,82
+CX430,351,medial ganglionic eminence derived interneuron,447,447,13
+CX430,351,oligodendrocyte precursor cell,288,288,14
+CX430,351,microglial cell,274,274,17
+CX430,351,hippocampal CA1-3 neuron,251,251,240
+CX430,351,pvalb chandelier GABAergic interneuron,70,70,2
+CX430,352,endothelial cell,49,49,1
+CX430,352,ependymal cell,43,43,31
+CX430,352,neuron,26,26,2
+CX430,352,committed oligodendrocyte precursor,21,21,4
+CX430,352,fibroblast,21,21,3
+CX430,352,pericyte,11,11,0
+CX430,352,central nervous system macrophage,10,10,0
+CX430,352,sst chodl GABAergic interneuron,10,10,0
+CX430,352,vascular associated smooth muscle cell,10,10,2
+CX430,352,T cell,5,5,0
+CX430,352,amygdala excitatory neuron,1,1,0
+CX431,353,All profiles,48856,48856,1071
+CX431,353,thalamic excitatory neuron,24372,24372,144
+CX431,353,midbrain-derived inhibitory neuron,11453,11453,50
+CX431,353,oligodendrocyte,5281,5281,606
+CX431,353,neuron,3024,3024,31
+CX431,353,astrocyte,1219,1219,136
+CX431,353,caudal ganglionic eminence derived interneuron,1116,1116,4
+CX431,353,oligodendrocyte precursor cell,779,779,17
+CX431,353,fibroblast,452,452,14
+CX431,353,microglial cell,407,407,11
+CX431,353,pericyte,201,201,29
+CX431,353,endothelial cell,103,103,3
+CX431,354,committed oligodendrocyte precursor,78,78,8
+CX431,354,Lamp5 Lhx6 neuron,68,68,0
+CX431,354,cerebellar granule cell,63,63,0
+CX431,354,medial ganglionic eminence derived interneuron,63,63,1
+CX431,354,vascular associated smooth muscle cell,45,45,5
+CX431,354,pvalb chandelier GABAergic interneuron,41,41,0
+CX431,354,central nervous system macrophage,29,29,1
+CX431,354,T cell,19,19,0
+CX431,354,natural killer cell,10,10,0
+CX431,354,monocyte,8,8,0
+CX431,354,intratelencephalic-projecting glutamatergic cortical neuron,7,7,7
+CX431,354,dentate gyrus granule cell,5,5,1
+CX431,355,cerebellar inhibitory GABAergic interneuron,3,3,0
+CX431,355,medium spiny neuron,3,3,0
+CX431,355,hippocampal CA1-3 neuron,2,2,2
+CX431,355,B cell,1,1,0
+CX431,355,cerebral cortex neuron,1,1,1
+CX431,355,choroid plexus epithelial cell,1,1,0
+CX431,355,eccentric medium spiny neuron,1,1,0
+CX431,355,unipolar brush cell,1,1,0
+CX432,356,All profiles,33968,33968,3046
+CX432,356,microglial cell,10962,10962,320
+CX432,356,oligodendrocyte,10703,10703,1687
+CX432,356,astrocyte,8675,8675,958
+CX432,356,neuron,1309,1309,14
+CX432,356,oligodendrocyte precursor cell,1133,1133,29
+CX432,356,central nervous system macrophage,383,383,5
+CX432,356,pericyte,172,172,11
+CX432,356,T cell,152,152,0
+CX432,356,fibroblast,152,152,11
+CX432,356,medium spiny neuron,101,101,4
+CX432,356,midbrain-derived inhibitory neuron,47,47,0
+CX432,357,endothelial cell,37,37,0
+CX432,357,natural killer cell,37,37,0
+CX432,357,caudal ganglionic eminence derived interneuron,26,26,0
+CX432,357,vascular associated smooth muscle cell,19,19,0
+CX432,357,monocyte,14,14,0
+CX432,357,B cell,12,12,0
+CX432,357,eccentric medium spiny neuron,11,11,0
+CX432,357,committed oligodendrocyte precursor,6,6,1
+CX432,357,intratelencephalic-projecting glutamatergic cortical neuron,6,6,6
+CX432,357,thalamic excitatory neuron,5,5,0
+CX432,357,sst chodl GABAergic interneuron,3,3,0
+CX432,357,medial ganglionic eminence derived interneuron,2,2,0
+CX432,358,cerebellar granule cell,1,1,0
+CX433,359,All profiles,14226,14226,399
+CX433,359,midbrain-derived inhibitory neuron,6007,6007,25
+CX433,359,oligodendrocyte,2949,2949,282
+CX433,359,thalamic excitatory neuron,2441,2441,23
+CX433,359,neuron,1657,1657,33
+CX433,359,caudal ganglionic eminence derived interneuron,363,363,1
+CX433,359,astrocyte,299,299,17
+CX433,359,oligodendrocyte precursor cell,204,204,6
+CX433,359,microglial cell,180,180,5
+CX433,359,fibroblast,32,32,1
+CX433,359,Lamp5 Lhx6 neuron,24,24,0
+CX433,359,cerebellar granule cell,23,23,0
+CX433,360,pericyte,15,15,2
+CX433,360,T cell,5,5,0
+CX433,360,central nervous system macrophage,5,5,0
+CX433,360,endothelial cell,4,4,0
+CX433,360,medial ganglionic eminence derived interneuron,4,4,0
+CX433,360,amygdala excitatory neuron,2,2,1
+CX433,360,committed oligodendrocyte precursor,2,2,0
+CX433,360,intratelencephalic-projecting glutamatergic cortical neuron,2,2,2
+CX433,360,dentate gyrus granule cell,1,1,0
+CX433,360,ependymal cell,1,1,0
+CX433,360,hippocampal CA1-3 neuron,1,1,1
+CX433,360,mammillary body neuron,1,1,0
+CX433,361,natural killer cell,1,1,0
+CX433,361,pvalb chandelier GABAergic interneuron,1,1,0
+CX433,361,sst chodl GABAergic interneuron,1,1,0
+CX433,361,unipolar brush cell,1,1,0
+CX434,362,All profiles,39147,39147,10635
+CX434,362,hippocampal CA1-3 neuron,8351,8351,6229
+CX434,362,oligodendrocyte,7833,7833,831
+CX434,362,astrocyte,7354,7354,964
+CX434,362,oligodendrocyte precursor cell,5693,5693,218
+CX434,362,cerebral cortex neuron,1695,1695,534
+CX434,362,microglial cell,1689,1689,90
+CX434,362,medial ganglionic eminence derived interneuron,1542,1542,115
+CX434,362,ependymal cell,1160,1160,547
+CX434,362,caudal ganglionic eminence derived interneuron,1056,1056,61
+CX434,362,amygdala excitatory neuron,743,743,403
+CX434,362,Lamp5 Lhx6 neuron,396,396,20
+CX434,363,neuron,392,392,350
+CX434,363,endothelial cell,271,271,7
+CX434,363,intratelencephalic-projecting glutamatergic cortical neuron,196,196,191
+CX434,363,committed oligodendrocyte precursor,161,161,34
+CX434,363,pvalb chandelier GABAergic interneuron,147,147,8
+CX434,363,fibroblast,121,121,9
+CX434,363,eccentric medium spiny neuron,84,84,2
+CX434,363,pericyte,69,69,9
+CX434,363,T cell,53,53,0
+CX434,363,medium spiny neuron,40,40,1
+CX434,363,central nervous system macrophage,34,34,0
+CX434,363,sst chodl GABAergic interneuron,32,32,4
+CX434,364,natural killer cell,13,13,3
+CX434,364,monocyte,9,9,1
+CX434,364,vascular associated smooth muscle cell,9,9,1
+CX434,364,hippocampal CA4 neuron,3,3,3
+CX434,364,B cell,1,1,0
+CX435,365,All profiles,34078,34078,15196
+CX435,365,intratelencephalic-projecting glutamatergic cortical neuron,13461,13461,12649
+CX435,365,medial ganglionic eminence derived interneuron,7676,7676,103
+CX435,365,caudal ganglionic eminence derived interneuron,6632,6632,81
+CX435,365,cerebral cortex neuron,2125,2125,1509
+CX435,365,oligodendrocyte,1483,1483,79
+CX435,365,astrocyte,637,637,27
+CX435,365,neuron,532,532,492
+CX435,365,Lamp5 Lhx6 neuron,450,450,3
+CX435,365,pvalb chandelier GABAergic interneuron,379,379,5
+CX435,365,near-projecting glutamatergic cortical neuron,270,270,199
+CX435,365,oligodendrocyte precursor cell,234,234,3
+CX435,366,hippocampal CA1-3 neuron,58,58,38
+CX435,366,microglial cell,43,43,5
+CX435,366,sst chodl GABAergic interneuron,43,43,0
+CX435,366,hippocampal CA4 neuron,22,22,1
+CX435,366,fibroblast,11,11,1
+CX435,366,pericyte,7,7,0
+CX435,366,committed oligodendrocyte precursor,5,5,0
+CX435,366,endothelial cell,4,4,0
+CX435,366,central nervous system macrophage,3,3,0
+CX435,366,T cell,1,1,1
+CX435,366,cerebellar granule cell,1,1,0
+CX435,366,monocyte,1,1,0
+CX436,367,All profiles,47416,47416,2928
+CX436,367,neuron,22047,22047,545
+CX436,367,oligodendrocyte,15954,15954,1870
+CX436,367,astrocyte,2404,2404,265
+CX436,367,oligodendrocyte precursor cell,2110,2110,76
+CX436,367,cerebellar granule cell,1742,1742,17
+CX436,367,microglial cell,822,822,26
+CX436,367,midbrain-derived inhibitory neuron,686,686,3
+CX436,367,cerebellar inhibitory GABAergic interneuron,623,623,3
+CX436,367,fibroblast,256,256,19
+CX436,367,pericyte,172,172,27
+CX436,367,endothelial cell,136,136,4
+CX436,368,ependymal cell,120,120,42
+CX436,368,committed oligodendrocyte precursor,79,79,17
+CX436,368,T cell,73,73,1
+CX436,368,monocyte,45,45,0
+CX436,368,central nervous system macrophage,39,39,4
+CX436,368,Bergmann glial cell,34,34,0
+CX436,368,unipolar brush cell,22,22,0
+CX436,368,vascular associated smooth muscle cell,17,17,3
+CX436,368,natural killer cell,13,13,0
+CX436,368,caudal ganglionic eminence derived interneuron,7,7,0
+CX436,368,intratelencephalic-projecting glutamatergic cortical neuron,6,6,6
+CX436,368,B cell,5,5,0
+CX436,369,Purkinje cell,2,2,0
+CX436,369,choroid plexus epithelial cell,1,1,0
+CX436,369,pvalb chandelier GABAergic interneuron,1,1,0
+CX437,370,All profiles,28984,28984,6574
+CX437,370,amygdala excitatory neuron,11369,11369,2759
+CX437,370,caudal ganglionic eminence derived interneuron,3653,3653,94
+CX437,370,oligodendrocyte,2618,2618,209
+CX437,370,eccentric medium spiny neuron,2614,2614,43
+CX437,370,intratelencephalic-projecting glutamatergic cortical neuron,2276,2276,2257
+CX437,370,medial ganglionic eminence derived interneuron,1061,1061,50
+CX437,370,cerebral cortex neuron,955,955,934
+CX437,370,neuron,946,946,52
+CX437,370,astrocyte,863,863,70
+CX437,370,Lamp5 Lhx6 neuron,623,623,21
+CX437,370,pvalb chandelier GABAergic interneuron,542,542,9
+CX437,371,oligodendrocyte precursor cell,365,365,4
+CX437,371,medium spiny neuron,339,339,3
+CX437,371,committed oligodendrocyte precursor,265,265,23
+CX437,371,microglial cell,235,235,19
+CX437,371,sst chodl GABAergic interneuron,170,170,5
+CX437,371,fibroblast,34,34,2
+CX437,371,ependymal cell,17,17,9
+CX437,371,endothelial cell,11,11,0
+CX437,371,near-projecting glutamatergic cortical neuron,9,9,9
+CX437,371,pericyte,7,7,0
+CX437,371,central nervous system macrophage,5,5,0
+CX437,371,natural killer cell,4,4,0
+CX437,372,midbrain-derived inhibitory neuron,2,2,1
+CX437,372,hippocampal CA1-3 neuron,1,1,1
+CX438,373,All profiles,26095,26095,1242
+CX438,373,neuron,16606,16606,395
+CX438,373,oligodendrocyte,5105,5105,688
+CX438,373,astrocyte,1204,1204,83
+CX438,373,oligodendrocyte precursor cell,1107,1107,27
+CX438,373,midbrain-derived inhibitory neuron,949,949,3
+CX438,373,cerebellar granule cell,284,284,3
+CX438,373,microglial cell,261,261,11
+CX438,373,fibroblast,160,160,7
+CX438,373,cerebellar inhibitory GABAergic interneuron,147,147,1
+CX438,373,ependymal cell,76,76,13
+CX438,373,endothelial cell,57,57,1
+CX438,374,pericyte,54,54,7
+CX438,374,vascular associated smooth muscle cell,19,19,0
+CX438,374,committed oligodendrocyte precursor,18,18,2
+CX438,374,central nervous system macrophage,14,14,0
+CX438,374,T cell,12,12,0
+CX438,374,Bergmann glial cell,5,5,0
+CX438,374,caudal ganglionic eminence derived interneuron,4,4,0
+CX438,374,natural killer cell,4,4,0
+CX438,374,monocyte,2,2,0
+CX438,374,unipolar brush cell,2,2,0
+CX438,374,B cell,1,1,0
+CX438,374,Lamp5 Lhx6 neuron,1,1,0
+CX438,375,intratelencephalic-projecting glutamatergic cortical neuron,1,1,1
+CX438,375,mammillary body neuron,1,1,0
+CX438,375,pvalb chandelier GABAergic interneuron,1,1,0
+CX439,376,All profiles,49512,49512,4678
+CX439,376,oligodendrocyte,21940,21940,3528
+CX439,376,neuron,14248,14248,403
+CX439,376,oligodendrocyte precursor cell,4199,4199,156
+CX439,376,astrocyte,3434,3434,432
+CX439,376,microglial cell,3158,3158,99
+CX439,376,cerebellar granule cell,1223,1223,10
+CX439,376,midbrain-derived inhibitory neuron,382,382,2
+CX439,376,fibroblast,250,250,16
+CX439,376,cerebellar inhibitory GABAergic interneuron,174,174,2
+CX439,376,endothelial cell,118,118,1
+CX439,376,T cell,106,106,0
+CX439,377,pericyte,100,100,13
+CX439,377,central nervous system macrophage,67,67,5
+CX439,377,committed oligodendrocyte precursor,36,36,6
+CX439,377,natural killer cell,25,25,0
+CX439,377,monocyte,19,19,0
+CX439,377,vascular associated smooth muscle cell,10,10,0
+CX439,377,Bergmann glial cell,7,7,0
+CX439,377,B cell,5,5,0
+CX439,377,intratelencephalic-projecting glutamatergic cortical neuron,3,3,3
+CX439,377,unipolar brush cell,3,3,0
+CX439,377,ependymal cell,2,2,1
+CX439,377,Purkinje cell,1,1,0
+CX439,378,caudal ganglionic eminence derived interneuron,1,1,0
+CX439,378,choroid plexus epithelial cell,1,1,1
+CX440,379,All profiles,42699,42699,11362
+CX440,379,intratelencephalic-projecting glutamatergic cortical neuron,7090,7090,7029
+CX440,379,oligodendrocyte,5094,5094,728
+CX440,379,medium spiny neuron,4708,4708,108
+CX440,379,caudal ganglionic eminence derived interneuron,4146,4146,237
+CX440,379,amygdala excitatory neuron,3892,3892,907
+CX440,379,eccentric medium spiny neuron,3691,3691,76
+CX440,379,oligodendrocyte precursor cell,3032,3032,80
+CX440,379,astrocyte,2387,2387,486
+CX440,379,microglial cell,1901,1901,148
+CX440,379,neuron,1856,1856,100
+CX440,379,medial ganglionic eminence derived interneuron,1760,1760,168
+CX440,380,cerebral cortex neuron,1144,1144,1121
+CX440,380,Lamp5 Lhx6 neuron,878,878,47
+CX440,380,pvalb chandelier GABAergic interneuron,508,508,32
+CX440,380,sst chodl GABAergic interneuron,267,267,13
+CX440,380,fibroblast,51,51,3
+CX440,380,central nervous system macrophage,50,50,4
+CX440,380,near-projecting glutamatergic cortical neuron,43,43,42
+CX440,380,committed oligodendrocyte precursor,42,42,10
+CX440,380,ependymal cell,29,29,12
+CX440,380,endothelial cell,28,28,2
+CX440,380,T cell,23,23,1
+CX440,380,pericyte,22,22,3
+CX440,381,midbrain-derived inhibitory neuron,20,20,0
+CX440,381,vascular associated smooth muscle cell,11,11,1
+CX440,381,natural killer cell,10,10,0
+CX440,381,cerebellar granule cell,9,9,3
+CX440,381,monocyte,5,5,0
+CX440,381,B cell,1,1,0
+CX440,381,thalamic excitatory neuron,1,1,1
+CX441,382,All profiles,23349,23349,1526
+CX441,382,cerebellar granule cell,11946,11946,171
+CX441,382,oligodendrocyte,6413,6413,982
+CX441,382,neuron,1274,1274,65
+CX441,382,astrocyte,1141,1141,105
+CX441,382,microglial cell,799,799,16
+CX441,382,oligodendrocyte precursor cell,785,785,19
+CX441,382,cerebellar inhibitory GABAergic interneuron,317,317,1
+CX441,382,ependymal cell,223,223,131
+CX441,382,Bergmann glial cell,96,96,5
+CX441,382,unipolar brush cell,63,63,2
+CX441,382,endothelial cell,55,55,2
+CX441,383,midbrain-derived inhibitory neuron,51,51,0
+CX441,383,fibroblast,46,46,2
+CX441,383,pericyte,36,36,3
+CX441,383,central nervous system macrophage,25,25,2
+CX441,383,T cell,22,22,1
+CX441,383,choroid plexus epithelial cell,18,18,14
+CX441,383,Purkinje cell,9,9,0
+CX441,383,committed oligodendrocyte precursor,9,9,1
+CX441,383,monocyte,6,6,0
+CX441,383,vascular associated smooth muscle cell,5,5,1
+CX441,383,natural killer cell,4,4,0
+CX441,383,intratelencephalic-projecting glutamatergic cortical neuron,3,3,3
+CX441,384,caudal ganglionic eminence derived interneuron,2,2,0
+CX441,384,amygdala excitatory neuron,1,1,0
+CX442,385,All profiles,40815,40815,11201
+CX442,385,neuron,8410,8410,359
+CX442,385,choroid plexus epithelial cell,6116,6116,5264
+CX442,385,oligodendrocyte,6092,6092,566
+CX442,385,medium spiny neuron,3686,3686,215
+CX442,385,astrocyte,3216,3216,382
+CX442,385,intratelencephalic-projecting glutamatergic cortical neuron,2762,2762,2641
+CX442,385,oligodendrocyte precursor cell,1938,1938,94
+CX442,385,caudal ganglionic eminence derived interneuron,1879,1879,43
+CX442,385,medial ganglionic eminence derived interneuron,1432,1432,38
+CX442,385,microglial cell,907,907,44
+CX442,385,ependymal cell,772,772,438
+CX442,386,fibroblast,651,651,42
+CX442,386,eccentric medium spiny neuron,650,650,17
+CX442,386,cerebral cortex neuron,641,641,589
+CX442,386,near-projecting glutamatergic cortical neuron,340,340,310
+CX442,386,Lamp5 Lhx6 neuron,324,324,6
+CX442,386,central nervous system macrophage,306,306,26
+CX442,386,endothelial cell,142,142,11
+CX442,386,pvalb chandelier GABAergic interneuron,140,140,4
+CX442,386,amygdala excitatory neuron,94,94,75
+CX442,386,sst chodl GABAergic interneuron,72,72,5
+CX442,386,committed oligodendrocyte precursor,64,64,15
+CX442,386,T cell,50,50,1
+CX442,387,pericyte,49,49,6
+CX442,387,vascular associated smooth muscle cell,42,42,5
+CX442,387,monocyte,17,17,0
+CX442,387,cerebellar granule cell,4,4,0
+CX442,387,hippocampal CA4 neuron,4,4,2
+CX442,387,midbrain-derived inhibitory neuron,4,4,0
+CX442,387,natural killer cell,4,4,0
+CX442,387,hippocampal CA1-3 neuron,3,3,3
+CX442,387,B cell,1,1,0
+CX442,387,Bergmann glial cell,1,1,0
+CX442,387,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX442,387,thalamic excitatory neuron,1,1,0
+CX443,388,All profiles,33641,33641,2786
+CX443,388,neuron,17433,17433,393
+CX443,388,oligodendrocyte,10210,10210,1932
+CX443,388,oligodendrocyte precursor cell,2503,2503,179
+CX443,388,microglial cell,1340,1340,68
+CX443,388,astrocyte,851,851,166
+CX443,388,cerebellar granule cell,413,413,2
+CX443,388,midbrain-derived inhibitory neuron,285,285,0
+CX443,388,fibroblast,199,199,11
+CX443,388,endothelial cell,109,109,6
+CX443,388,pericyte,72,72,19
+CX443,388,cerebellar inhibitory GABAergic interneuron,69,69,0
+CX443,389,T cell,54,54,0
+CX443,389,central nervous system macrophage,36,36,2
+CX443,389,vascular associated smooth muscle cell,20,20,4
+CX443,389,committed oligodendrocyte precursor,15,15,2
+CX443,389,natural killer cell,10,10,1
+CX443,389,monocyte,7,7,0
+CX443,389,caudal ganglionic eminence derived interneuron,5,5,0
+CX443,389,Lamp5 Lhx6 neuron,3,3,0
+CX443,389,intratelencephalic-projecting glutamatergic cortical neuron,2,2,1
+CX443,389,medial ganglionic eminence derived interneuron,2,2,0
+CX443,389,B cell,1,1,0
+CX443,389,Purkinje cell,1,1,0
+CX443,390,unipolar brush cell,1,1,0
+CX444,391,All profiles,14979,14979,750
+CX444,391,medium spiny neuron,5346,5346,168
+CX444,391,neuron,5141,5141,324
+CX444,391,eccentric medium spiny neuron,2330,2330,23
+CX444,391,oligodendrocyte,797,797,83
+CX444,391,astrocyte,396,396,36
+CX444,391,oligodendrocyte precursor cell,314,314,5
+CX444,391,microglial cell,168,168,5
+CX444,391,caudal ganglionic eminence derived interneuron,161,161,0
+CX444,391,amygdala excitatory neuron,75,75,64
+CX444,391,sst chodl GABAergic interneuron,63,63,0
+CX444,391,Lamp5 Lhx6 neuron,49,49,0
+CX444,392,ependymal cell,25,25,7
+CX444,392,midbrain-derived inhibitory neuron,25,25,0
+CX444,392,medial ganglionic eminence derived interneuron,22,22,0
+CX444,392,near-projecting glutamatergic cortical neuron,17,17,17
+CX444,392,intratelencephalic-projecting glutamatergic cortical neuron,11,11,9
+CX444,392,fibroblast,8,8,0
+CX444,392,T cell,7,7,0
+CX444,392,cerebral cortex neuron,7,7,7
+CX444,392,pericyte,7,7,1
+CX444,392,committed oligodendrocyte precursor,4,4,1
+CX444,392,central nervous system macrophage,2,2,0
+CX444,392,natural killer cell,2,2,0
+CX444,393,endothelial cell,1,1,0
+CX444,393,pvalb chandelier GABAergic interneuron,1,1,0
+CX445,394,All profiles,28155,28155,2535
+CX445,394,neuron,8336,8336,302
+CX445,394,mammillary body neuron,7917,7917,142
+CX445,394,oligodendrocyte,5295,5295,1203
+CX445,394,astrocyte,1923,1923,628
+CX445,394,microglial cell,1827,1827,109
+CX445,394,oligodendrocyte precursor cell,1073,1073,54
+CX445,394,midbrain-derived inhibitory neuron,819,819,6
+CX445,394,fibroblast,232,232,8
+CX445,394,T cell,108,108,0
+CX445,394,endothelial cell,96,96,1
+CX445,394,vascular associated smooth muscle cell,95,95,11
+CX445,395,central nervous system macrophage,94,94,4
+CX445,395,cerebellar granule cell,81,81,1
+CX445,395,ependymal cell,51,51,18
+CX445,395,caudal ganglionic eminence derived interneuron,40,40,0
+CX445,395,pericyte,28,28,5
+CX445,395,intratelencephalic-projecting glutamatergic cortical neuron,26,26,26
+CX445,395,committed oligodendrocyte precursor,23,23,4
+CX445,395,natural killer cell,19,19,0
+CX445,395,monocyte,16,16,0
+CX445,395,Lamp5 Lhx6 neuron,12,12,1
+CX445,395,cerebellar inhibitory GABAergic interneuron,11,11,1
+CX445,395,medial ganglionic eminence derived interneuron,10,10,1
+CX445,396,amygdala excitatory neuron,8,8,5
+CX445,396,pvalb chandelier GABAergic interneuron,8,8,1
+CX445,396,B cell,1,1,0
+CX445,396,Bergmann glial cell,1,1,1
+CX445,396,cerebral cortex neuron,1,1,1
+CX445,396,choroid plexus epithelial cell,1,1,1
+CX445,396,hippocampal CA1-3 neuron,1,1,0
+CX445,396,medium spiny neuron,1,1,1
+CX445,396,sst chodl GABAergic interneuron,1,1,0
+CX446,397,All profiles,4714,4714,416
+CX446,397,oligodendrocyte,2133,2133,316
+CX446,397,midbrain-derived inhibitory neuron,1504,1504,6
+CX446,397,astrocyte,344,344,48
+CX446,397,oligodendrocyte precursor cell,281,281,16
+CX446,397,neuron,206,206,9
+CX446,397,microglial cell,151,151,5
+CX446,397,fibroblast,26,26,1
+CX446,397,pericyte,14,14,2
+CX446,397,endothelial cell,10,10,0
+CX446,397,T cell,7,7,0
+CX446,397,intratelencephalic-projecting glutamatergic cortical neuron,7,7,7
+CX446,398,caudal ganglionic eminence derived interneuron,6,6,0
+CX446,398,central nervous system macrophage,6,6,0
+CX446,398,committed oligodendrocyte precursor,6,6,2
+CX446,398,cerebral cortex neuron,4,4,4
+CX446,398,monocyte,2,2,0
+CX446,398,Bergmann glial cell,1,1,0
+CX446,398,cerebellar granule cell,1,1,0
+CX446,398,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX446,398,medial ganglionic eminence derived interneuron,1,1,0
+CX446,398,natural killer cell,1,1,0
+CX446,398,pvalb chandelier GABAergic interneuron,1,1,0
+CX446,398,vascular associated smooth muscle cell,1,1,0
+CX447,399,All profiles,31090,31090,10167
+CX447,399,amygdala excitatory neuron,10094,10094,2618
+CX447,399,intratelencephalic-projecting glutamatergic cortical neuron,6085,6085,5999
+CX447,399,caudal ganglionic eminence derived interneuron,3328,3328,94
+CX447,399,eccentric medium spiny neuron,2140,2140,39
+CX447,399,oligodendrocyte,2006,2006,186
+CX447,399,medial ganglionic eminence derived interneuron,1784,1784,105
+CX447,399,astrocyte,1099,1099,161
+CX447,399,oligodendrocyte precursor cell,1060,1060,44
+CX447,399,cerebral cortex neuron,680,680,609
+CX447,399,neuron,658,658,99
+CX447,399,medium spiny neuron,588,588,21
+CX447,400,microglial cell,497,497,32
+CX447,400,Lamp5 Lhx6 neuron,449,449,6
+CX447,400,pvalb chandelier GABAergic interneuron,248,248,9
+CX447,400,near-projecting glutamatergic cortical neuron,135,135,127
+CX447,400,sst chodl GABAergic interneuron,55,55,0
+CX447,400,fibroblast,45,45,3
+CX447,400,endothelial cell,44,44,2
+CX447,400,committed oligodendrocyte precursor,26,26,3
+CX447,400,hippocampal CA1-3 neuron,19,19,7
+CX447,400,pericyte,12,12,1
+CX447,400,central nervous system macrophage,10,10,0
+CX447,400,T cell,9,9,0
+CX447,401,midbrain-derived inhibitory neuron,6,6,0
+CX447,401,ependymal cell,5,5,2
+CX447,401,natural killer cell,3,3,0
+CX447,401,monocyte,2,2,0
+CX447,401,vascular associated smooth muscle cell,2,2,0
+CX447,401,thalamic excitatory neuron,1,1,0
+CX448,402,All profiles,38205,38205,3092
+CX448,402,medium spiny neuron,20978,20978,898
+CX448,402,eccentric medium spiny neuron,5395,5395,71
+CX448,402,neuron,3405,3405,151
+CX448,402,oligodendrocyte,2508,2508,247
+CX448,402,intratelencephalic-projecting glutamatergic cortical neuron,1064,1064,1030
+CX448,402,astrocyte,1060,1060,147
+CX448,402,caudal ganglionic eminence derived interneuron,765,765,10
+CX448,402,medial ganglionic eminence derived interneuron,667,667,9
+CX448,402,oligodendrocyte precursor cell,655,655,15
+CX448,402,microglial cell,452,452,23
+CX448,402,sst chodl GABAergic interneuron,296,296,3
+CX448,403,cerebral cortex neuron,263,263,256
+CX448,403,near-projecting glutamatergic cortical neuron,159,159,150
+CX448,403,Lamp5 Lhx6 neuron,143,143,1
+CX448,403,amygdala excitatory neuron,102,102,66
+CX448,403,pvalb chandelier GABAergic interneuron,76,76,0
+CX448,403,fibroblast,59,59,5
+CX448,403,committed oligodendrocyte precursor,50,50,6
+CX448,403,midbrain-derived inhibitory neuron,41,41,0
+CX448,403,endothelial cell,17,17,0
+CX448,403,central nervous system macrophage,13,13,0
+CX448,403,pericyte,11,11,2
+CX448,403,vascular associated smooth muscle cell,9,9,0
+CX448,404,T cell,7,7,0
+CX448,404,monocyte,3,3,0
+CX448,404,natural killer cell,3,3,1
+CX448,404,cerebellar granule cell,2,2,0
+CX448,404,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX448,404,ependymal cell,1,1,1
+CX449,405,All profiles,13173,13173,1256
+CX449,405,neuron,9091,9091,1036
+CX449,405,mammillary body neuron,1346,1346,29
+CX449,405,oligodendrocyte precursor cell,613,613,18
+CX449,405,oligodendrocyte,612,612,66
+CX449,405,astrocyte,378,378,30
+CX449,405,microglial cell,289,289,11
+CX449,405,caudal ganglionic eminence derived interneuron,256,256,4
+CX449,405,midbrain-derived inhibitory neuron,137,137,3
+CX449,405,committed oligodendrocyte precursor,89,89,11
+CX449,405,ependymal cell,75,75,22
+CX449,405,fibroblast,60,60,2
+CX449,406,Lamp5 Lhx6 neuron,57,57,2
+CX449,406,medial ganglionic eminence derived interneuron,42,42,0
+CX449,406,endothelial cell,33,33,1
+CX449,406,pvalb chandelier GABAergic interneuron,30,30,3
+CX449,406,T cell,22,22,1
+CX449,406,amygdala excitatory neuron,17,17,17
+CX449,406,pericyte,10,10,0
+CX449,406,central nervous system macrophage,7,7,0
+CX449,406,natural killer cell,6,6,0
+CX449,406,monocyte,2,2,0
+CX449,406,B cell,1,1,0
+CX450,407,All profiles,24354,24354,1663
+CX450,407,midbrain-derived inhibitory neuron,7130,7130,61
+CX450,407,thalamic excitatory neuron,6682,6682,266
+CX450,407,oligodendrocyte,5058,5058,928
+CX450,407,neuron,2074,2074,48
+CX450,407,astrocyte,1224,1224,197
+CX450,407,oligodendrocyte precursor cell,815,815,37
+CX450,407,microglial cell,623,623,43
+CX450,407,fibroblast,375,375,44
+CX450,407,committed oligodendrocyte precursor,66,66,5
+CX450,407,endothelial cell,59,59,1
+CX450,407,pericyte,45,45,5
+CX450,408,caudal ganglionic eminence derived interneuron,33,33,1
+CX450,408,Lamp5 Lhx6 neuron,29,29,0
+CX450,408,ependymal cell,27,27,13
+CX450,408,vascular associated smooth muscle cell,23,23,2
+CX450,408,central nervous system macrophage,17,17,1
+CX450,408,monocyte,17,17,1
+CX450,408,medial ganglionic eminence derived interneuron,12,12,0
+CX450,408,T cell,10,10,0
+CX450,408,intratelencephalic-projecting glutamatergic cortical neuron,8,8,8
+CX450,408,natural killer cell,7,7,0
+CX450,408,cerebellar granule cell,5,5,0
+CX450,408,pvalb chandelier GABAergic interneuron,4,4,0
+CX450,409,B cell,3,3,0
+CX450,409,mammillary body neuron,3,3,0
+CX450,409,cerebral cortex neuron,2,2,1
+CX450,409,sst chodl GABAergic interneuron,2,2,0
+CX450,409,choroid plexus epithelial cell,1,1,1
+CX451,410,All profiles,10778,10778,4152
+CX451,410,amygdala excitatory neuron,2945,2945,1002
+CX451,410,intratelencephalic-projecting glutamatergic cortical neuron,2134,2134,2124
+CX451,410,caudal ganglionic eminence derived interneuron,929,929,74
+CX451,410,astrocyte,924,924,155
+CX451,410,oligodendrocyte,789,789,125
+CX451,410,neuron,644,644,135
+CX451,410,medial ganglionic eminence derived interneuron,609,609,47
+CX451,410,oligodendrocyte precursor cell,514,514,32
+CX451,410,cerebral cortex neuron,335,335,335
+CX451,410,eccentric medium spiny neuron,312,312,23
+CX451,410,Lamp5 Lhx6 neuron,159,159,18
+CX451,411,microglial cell,155,155,14
+CX451,411,pvalb chandelier GABAergic interneuron,88,88,9
+CX451,411,medium spiny neuron,76,76,10
+CX451,411,near-projecting glutamatergic cortical neuron,34,34,34
+CX451,411,committed oligodendrocyte precursor,31,31,4
+CX451,411,fibroblast,27,27,1
+CX451,411,sst chodl GABAergic interneuron,23,23,4
+CX451,411,endothelial cell,19,19,1
+CX451,411,pericyte,11,11,2
+CX451,411,T cell,8,8,2
+CX451,411,vascular associated smooth muscle cell,5,5,1
+CX451,411,monocyte,3,3,0
+CX451,412,natural killer cell,3,3,0
+CX451,412,central nervous system macrophage,1,1,0
+CX452,413,All profiles,12557,12557,4964
+CX452,413,intratelencephalic-projecting glutamatergic cortical neuron,2892,2892,2854
+CX452,413,amygdala excitatory neuron,1755,1755,602
+CX452,413,astrocyte,1428,1428,198
+CX452,413,caudal ganglionic eminence derived interneuron,1423,1423,155
+CX452,413,medial ganglionic eminence derived interneuron,1291,1291,154
+CX452,413,oligodendrocyte precursor cell,671,671,68
+CX452,413,neuron,572,572,272
+CX452,413,medium spiny neuron,435,435,53
+CX452,413,eccentric medium spiny neuron,434,434,47
+CX452,413,oligodendrocyte,307,307,49
+CX452,413,committed oligodendrocyte precursor,302,302,42
+CX452,414,cerebral cortex neuron,268,268,248
+CX452,414,microglial cell,240,240,32
+CX452,414,Lamp5 Lhx6 neuron,218,218,26
+CX452,414,near-projecting glutamatergic cortical neuron,156,156,143
+CX452,414,pvalb chandelier GABAergic interneuron,68,68,9
+CX452,414,endothelial cell,28,28,5
+CX452,414,sst chodl GABAergic interneuron,22,22,1
+CX452,414,fibroblast,17,17,1
+CX452,414,pericyte,11,11,1
+CX452,414,vascular associated smooth muscle cell,8,8,1
+CX452,414,natural killer cell,5,5,2
+CX452,414,T cell,2,2,0
+CX452,415,monocyte,2,2,0
+CX452,415,ependymal cell,1,1,0
+CX452,415,hippocampal CA1-3 neuron,1,1,1
+CX453,416,All profiles,34933,34933,1573
+CX453,416,medium spiny neuron,14834,14834,485
+CX453,416,neuron,10264,10264,404
+CX453,416,eccentric medium spiny neuron,4070,4070,59
+CX453,416,oligodendrocyte,1668,1668,185
+CX453,416,astrocyte,713,713,67
+CX453,416,caudal ganglionic eminence derived interneuron,618,618,2
+CX453,416,oligodendrocyte precursor cell,615,615,7
+CX453,416,thalamic excitatory neuron,473,473,40
+CX453,416,microglial cell,335,335,10
+CX453,416,ependymal cell,237,237,94
+CX453,416,sst chodl GABAergic interneuron,214,214,1
+CX453,417,medial ganglionic eminence derived interneuron,170,170,1
+CX453,417,amygdala excitatory neuron,139,139,61
+CX453,417,midbrain-derived inhibitory neuron,121,121,0
+CX453,417,intratelencephalic-projecting glutamatergic cortical neuron,117,117,109
+CX453,417,Lamp5 Lhx6 neuron,113,113,3
+CX453,417,pvalb chandelier GABAergic interneuron,66,66,0
+CX453,417,near-projecting glutamatergic cortical neuron,32,32,23
+CX453,417,fibroblast,28,28,0
+CX453,417,committed oligodendrocyte precursor,24,24,4
+CX453,417,T cell,12,12,1
+CX453,417,central nervous system macrophage,12,12,0
+CX453,417,hippocampal CA4 neuron,12,12,3
+CX453,418,cerebral cortex neuron,11,11,10
+CX453,418,pericyte,11,11,2
+CX453,418,endothelial cell,9,9,0
+CX453,418,monocyte,5,5,0
+CX453,418,vascular associated smooth muscle cell,4,4,0
+CX453,418,hippocampal CA1-3 neuron,3,3,2
+CX453,418,cerebellar granule cell,1,1,0
+CX453,418,cerebellar inhibitory GABAergic interneuron,1,1,0
+CX453,418,natural killer cell,1,1,0
+CX454,419,All profiles,21534,21534,1506
+CX454,419,cerebellar granule cell,8339,8339,69
+CX454,419,oligodendrocyte,7288,7288,1092
+CX454,419,neuron,1861,1861,72
+CX454,419,astrocyte,1251,1251,158
+CX454,419,microglial cell,1010,1010,31
+CX454,419,oligodendrocyte precursor cell,925,925,50
+CX454,419,fibroblast,201,201,4
+CX454,419,cerebellar inhibitory GABAergic interneuron,193,193,1
+CX454,419,endothelial cell,134,134,2
+CX454,419,vascular associated smooth muscle cell,69,69,5
+CX454,419,T cell,58,58,0
+CX454,420,pericyte,51,51,11
+CX454,420,central nervous system macrophage,47,47,3
+CX454,420,midbrain-derived inhibitory neuron,31,31,0
+CX454,420,Bergmann glial cell,22,22,0
+CX454,420,committed oligodendrocyte precursor,16,16,2
+CX454,420,caudal ganglionic eminence derived interneuron,8,8,0
+CX454,420,natural killer cell,8,8,0
+CX454,420,intratelencephalic-projecting glutamatergic cortical neuron,6,6,6
+CX454,420,monocyte,5,5,0
+CX454,420,unipolar brush cell,5,5,0
+CX454,420,B cell,2,2,0
+CX454,420,Purkinje cell,2,2,0
+CX454,421,ependymal cell,1,1,0
+CX454,421,medial ganglionic eminence derived interneuron,1,1,0
+CX455,422,All profiles,41568,41568,15753
+CX455,422,intratelencephalic-projecting glutamatergic cortical neuron,5677,5677,5455
+CX455,422,oligodendrocyte,4645,4645,364
+CX455,422,medial ganglionic eminence derived interneuron,4153,4153,109
+CX455,422,astrocyte,4137,4137,508
+CX455,422,oligodendrocyte precursor cell,3787,3787,85
+CX455,422,cerebral cortex neuron,3686,3686,2339
+CX455,422,caudal ganglionic eminence derived interneuron,3585,3585,76
+CX455,422,neuron,2914,2914,2445
+CX455,422,hippocampal CA1-3 neuron,2895,2895,1865
+CX455,422,amygdala excitatory neuron,2683,2683,2215
+CX455,422,dentate gyrus granule cell,978,978,53
+CX455,423,microglial cell,750,750,30
+CX455,423,Lamp5 Lhx6 neuron,660,660,15
+CX455,423,pvalb chandelier GABAergic interneuron,327,327,4
+CX455,423,ependymal cell,142,142,73
+CX455,423,near-projecting glutamatergic cortical neuron,130,130,102
+CX455,423,endothelial cell,125,125,2
+CX455,423,sst chodl GABAergic interneuron,84,84,2
+CX455,423,fibroblast,74,74,2
+CX455,423,committed oligodendrocyte precursor,71,71,8
+CX455,423,pericyte,26,26,1
+CX455,423,central nervous system macrophage,12,12,0
+CX455,423,T cell,11,11,0
+CX455,424,monocyte,6,6,0
+CX455,424,natural killer cell,5,5,0
+CX455,424,vascular associated smooth muscle cell,4,4,0
+CX455,424,B cell,1,1,0
+CX456,425,All profiles,50830,50830,4409
+CX456,425,oligodendrocyte,24381,24381,2840
+CX456,425,medium spiny neuron,11913,11913,691
+CX456,425,microglial cell,5209,5209,275
+CX456,425,astrocyte,3219,3219,419
+CX456,425,oligodendrocyte precursor cell,1876,1876,49
+CX456,425,neuron,1516,1516,46
+CX456,425,eccentric medium spiny neuron,1290,1290,27
+CX456,425,committed oligodendrocyte precursor,245,245,10
+CX456,425,central nervous system macrophage,229,229,15
+CX456,425,fibroblast,217,217,12
+CX456,425,cerebellar granule cell,141,141,1
+CX456,426,caudal ganglionic eminence derived interneuron,107,107,0
+CX456,426,pericyte,92,92,6
+CX456,426,sst chodl GABAergic interneuron,89,89,3
+CX456,426,endothelial cell,78,78,0
+CX456,426,T cell,77,77,0
+CX456,426,natural killer cell,38,38,1
+CX456,426,medial ganglionic eminence derived interneuron,28,28,1
+CX456,426,midbrain-derived inhibitory neuron,23,23,0
+CX456,426,vascular associated smooth muscle cell,21,21,3
+CX456,426,monocyte,13,13,0
+CX456,426,intratelencephalic-projecting glutamatergic cortical neuron,10,10,9
+CX456,426,Lamp5 Lhx6 neuron,7,7,0
+CX456,427,B cell,5,5,0
+CX456,427,amygdala excitatory neuron,2,2,1
+CX456,427,cerebellar inhibitory GABAergic interneuron,2,2,0
+CX456,427,Bergmann glial cell,1,1,0
+CX456,427,cerebral cortex neuron,1,1,0
+CX457,428,All profiles,38331,38331,6871
+CX457,428,amygdala excitatory neuron,15171,15171,3271
+CX457,428,caudal ganglionic eminence derived interneuron,4434,4434,62
+CX457,428,eccentric medium spiny neuron,3958,3958,102
+CX457,428,neuron,2346,2346,141
+CX457,428,intratelencephalic-projecting glutamatergic cortical neuron,1650,1650,1604
+CX457,428,medium spiny neuron,1567,1567,54
+CX457,428,medial ganglionic eminence derived interneuron,1555,1555,47
+CX457,428,oligodendrocyte,1491,1491,115
+CX457,428,astrocyte,1173,1173,136
+CX457,428,cerebral cortex neuron,1041,1041,931
+CX457,428,hippocampal CA1-3 neuron,995,995,317
+CX457,429,Lamp5 Lhx6 neuron,814,814,14
+CX457,429,oligodendrocyte precursor cell,662,662,12
+CX457,429,pvalb chandelier GABAergic interneuron,614,614,8
+CX457,429,microglial cell,382,382,12
+CX457,429,sst chodl GABAergic interneuron,197,197,5
+CX457,429,ependymal cell,65,65,31
+CX457,429,fibroblast,63,63,1
+CX457,429,endothelial cell,60,60,1
+CX457,429,committed oligodendrocyte precursor,44,44,5
+CX457,429,central nervous system macrophage,11,11,0
+CX457,429,cerebellar granule cell,9,9,0
+CX457,429,pericyte,8,8,1
+CX457,430,midbrain-derived inhibitory neuron,7,7,0
+CX457,430,vascular associated smooth muscle cell,7,7,1
+CX457,430,natural killer cell,3,3,0
+CX457,430,T cell,2,2,0
+CX457,430,monocyte,2,2,0
+PFC-HBCC,431,All profiles,1486324,1486324,527621
+PFC-HBCC,431,Oligo,415463,415463,75470
+PFC-HBCC,431,EN_L2_3_IT,182583,182583,175549
+PFC-HBCC,431,Astro,174921,174921,35954
+PFC-HBCC,431,OPC,115570,115570,12013
+PFC-HBCC,431,IN_VIP,74520,74520,7717
+PFC-HBCC,431,IN_SST,71641,71641,7471
+PFC-HBCC,431,Micro,66567,66567,8227
+PFC-HBCC,431,IN_PVALB,56601,56601,6783
+PFC-HBCC,431,EN_L3_5_IT_3,52738,52738,51080
+PFC-HBCC,431,EN_L3_5_IT_2,49212,49212,48028
+PFC-HBCC,431,IN_ADARB2,31968,31968,3397
+PFC-HBCC,432,Endo,31446,31446,3126
+PFC-HBCC,432,EN_L6_IT_1,21097,21097,20415
+PFC-HBCC,432,IN_LAMP5_RELN,21057,21057,2217
+PFC-HBCC,432,EN_L3_5_IT_1,19235,19235,18833
+PFC-HBCC,432,PC,15767,15767,3462
+PFC-HBCC,432,EN_L6_CT,14798,14798,13546
+PFC-HBCC,432,EN_L6B,12840,12840,12440
+PFC-HBCC,432,IN_PVALB_CHC,11294,11294,1125
+PFC-HBCC,432,EN_L5_6_NP,11184,11184,10832
+PFC-HBCC,432,VLMC,10667,10667,1373
+PFC-HBCC,432,IN_LAMP5_LHX6,9425,9425,1010
+PFC-HBCC,432,EN_L6_IT_2,6165,6165,6026
+PFC-HBCC,433,PVM,3512,3512,436
+PFC-HBCC,433,SMC,3484,3484,566
+PFC-HBCC,433,Adaptive,2158,2158,142
+PFC-HBCC,433,EN_L5_ET,411,411,383
+PFC-MSSM,434,All profiles,4140453,4140453,1401614
+PFC-MSSM,434,Oligo,1632971,1632971,287869
+PFC-MSSM,434,Astro,501998,501998,118470
+PFC-MSSM,434,EN_L2_3_IT,445829,445829,435579
+PFC-MSSM,434,OPC,217539,217539,22234
+PFC-MSSM,434,Micro,202952,202952,28745
+PFC-MSSM,434,IN_VIP,180054,180054,16516
+PFC-MSSM,434,EN_L3_5_IT_2,137571,137571,134997
+PFC-MSSM,434,EN_L3_5_IT_3,128528,128528,124886
+PFC-MSSM,434,IN_SST,125483,125483,11154
+PFC-MSSM,434,IN_PVALB,121274,121274,12800
+PFC-MSSM,434,IN_ADARB2,62226,62226,5728
+PFC-MSSM,435,EN_L3_5_IT_1,49269,49269,48598
+PFC-MSSM,435,IN_LAMP5_RELN,49182,49182,4734
+PFC-MSSM,435,EN_L6_IT_1,40899,40899,40184
+PFC-MSSM,435,EN_L6_CT,35109,35109,31781
+PFC-MSSM,435,VLMC,29092,29092,3324
+PFC-MSSM,435,IN_PVALB_CHC,28357,28357,2439
+PFC-MSSM,435,IN_LAMP5_LHX6,26951,26951,2699
+PFC-MSSM,435,EN_L6B,22710,22710,22312
+PFC-MSSM,435,EN_L5_6_NP,21750,21750,21047
+PFC-MSSM,435,Endo,20258,20258,1833
+PFC-MSSM,435,PC,17332,17332,3868
+PFC-MSSM,435,EN_L6_IT_2,15862,15862,15732
+PFC-MSSM,436,PVM,14255,14255,1893
+PFC-MSSM,436,Adaptive,7565,7565,553
+PFC-MSSM,436,SMC,4459,4459,692
+PFC-MSSM,436,EN_L5_ET,978,978,947
+PFC-RADC,437,All profiles,693682,693682,260534
+PFC-RADC,437,Oligo,234151,234151,41824
+PFC-RADC,437,EN_L2_3_IT,88102,88102,85298
+PFC-RADC,437,Astro,86115,86115,20616
+PFC-RADC,437,Micro,30764,30764,4715
+PFC-RADC,437,OPC,30670,30670,3053
+PFC-RADC,437,IN_VIP,29838,29838,2809
+PFC-RADC,437,EN_L3_5_IT_3,27682,27682,26610
+PFC-RADC,437,EN_L3_5_IT_2,27176,27176,26538
+PFC-RADC,437,IN_PVALB,22692,22692,2381
+PFC-RADC,437,IN_SST,20336,20336,1800
+PFC-RADC,437,IN_ADARB2,12126,12126,1087
+PFC-RADC,438,EN_L6_IT_1,9891,9891,9538
+PFC-RADC,438,Endo,9201,9201,930
+PFC-RADC,438,IN_LAMP5_RELN,8739,8739,898
+PFC-RADC,438,EN_L3_5_IT_1,8546,8546,8372
+PFC-RADC,438,EN_L6_CT,6773,6773,6123
+PFC-RADC,438,PC,6269,6269,1454
+PFC-RADC,438,EN_L6B,6112,6112,5874
+PFC-RADC,438,IN_PVALB_CHC,5044,5044,444
+PFC-RADC,438,EN_L5_6_NP,4953,4953,4723
+PFC-RADC,438,VLMC,4898,4898,699
+PFC-RADC,438,IN_LAMP5_LHX6,4426,4426,431
+PFC-RADC,438,EN_L6_IT_2,3415,3415,3360
+PFC-RADC,439,PVM,2598,2598,384
+PFC-RADC,439,SMC,2123,2123,313
+PFC-RADC,439,Adaptive,839,839,71
+PFC-RADC,439,EN_L5_ET,203,203,189
+U-ASD,440,All profiles,591043,591043,167696
+U-ASD,440,EXN,252771,252771,108010
+U-ASD,440,ODC,95953,95953,16711
+U-ASD,440,AST,69844,69844,13786
+U-ASD,440,INN,66355,66355,11386
+U-ASD,440,OPC,48596,48596,7665
+U-ASD,440,MG,34945,34945,5766
+U-ASD,440,END,22579,22579,4372
+U-AdultMeta,441,All profiles,520013,520012,256392
+U-AdultMeta,441,Exc L2-3 LINC00507,107167,107167,95133
+U-AdultMeta,441,Oligo L4-6 OPALIN,87012,87012,10114
+U-AdultMeta,441,Exc L4-5 RORB,37297,37297,35242
+U-AdultMeta,441,Exc L6 THEMIS,32917,32917,28516
+U-AdultMeta,441,Astro L1-6 FGFR3,22627,22626,3690
+U-AdultMeta,441,Inh L3-5 SST,17050,17050,924
+U-AdultMeta,441,OPC L1-6 MYT1,16329,16329,1217
+U-AdultMeta,441,Exc L6 FEZF2,15608,15608,14039
+U-AdultMeta,441,Exc L3-4 RORB,14630,14630,13868
+U-AdultMeta,441,Inh L1-3 VIP,13265,13265,748
+U-AdultMeta,441,Micro L1-6 C1QC,12619,12619,1120
+U-AdultMeta,442,Exc L3-5 RORB,11917,11917,9897
+U-AdultMeta,442,Exc L5 RORB,10540,10540,9712
+U-AdultMeta,442,Inh L2-4 PVALB,10285,10285,725
+U-AdultMeta,442,Astro L1 FGFR3,6431,6431,870
+U-AdultMeta,442,Inh L5-6 PVALB,6268,6268,495
+U-AdultMeta,442,Inh L5 PVALB,6215,6215,363
+U-AdultMeta,442,Exc L5-6 THEMIS,5865,5865,5185
+U-AdultMeta,442,Inh L1-4 LAMP5,5860,5860,358
+U-AdultMeta,442,Exc L5-6 FEZF2,5645,5645,5068
+U-AdultMeta,442,Inh L1 SST,4469,4469,228
+U-AdultMeta,442,Exc L2-4 RORB,4416,4416,3709
+U-AdultMeta,442,Inh L4-6 SST,4132,4132,306
+U-AdultMeta,443,Inh L5-6 LAMP5,4117,4117,280
+U-AdultMeta,443,Exc L5-6 RORB,4051,4051,3824
+U-AdultMeta,443,Inh L5-6 SST,3866,3866,240
+U-AdultMeta,443,Inh L1 LAMP5,3695,3695,206
+U-AdultMeta,443,Inh L2-4 SST,3622,3622,202
+U-AdultMeta,443,Endo L2-5 CLDN5,3323,3323,431
+U-AdultMeta,443,Inh L2-6 VIP,3160,3160,174
+U-AdultMeta,443,Inh L1 ADARB2,2581,2581,172
+U-AdultMeta,443,Inh L1-5 VIP,2444,2444,123
+U-AdultMeta,443,Peri L1-6 MUSTN1,2409,2409,360
+U-AdultMeta,443,Inh L1-6 LAMP5,2309,2309,164
+U-AdultMeta,443,Exc L4 RORB,2248,2248,2110
+U-AdultMeta,444,Inh L2-5 VIP,2186,2186,128
+U-AdultMeta,444,Inh L1-6 PVALB,2031,2031,93
+U-AdultMeta,444,Exc L5 FEZF2,1658,1658,1358
+U-AdultMeta,444,Exc L3 RORB,1634,1634,1416
+U-AdultMeta,444,Inh L3 VIP,1579,1579,96
+U-AdultMeta,444,Inh L1 PAX6,1520,1520,102
+U-AdultMeta,444,Inh L1-3 PVALB,1431,1431,100
+U-AdultMeta,444,Exc L3-5 FEZF2,1327,1327,872
+U-AdultMeta,444,Inh L1-6 VIP,1128,1128,70
+U-AdultMeta,444,Exc L3 LINC00507,996,996,973
+U-AdultMeta,444,Inh L2-4 VIP,969,969,59
+U-AdultMeta,444,Inh L3-6 PVALB,930,930,62
+U-AdultMeta,445,Oligo L4-6 MOBP,707,707,188
+U-AdultMeta,445,Inh L3-6 VIP,681,681,34
+U-AdultMeta,445,Inh L1 VIP,655,655,45
+U-AdultMeta,445,Exc L3-5 THEMIS,619,619,510
+U-AdultMeta,445,Inh L4-5 PVALB,483,483,23
+U-AdultMeta,445,VLMC L1-3 CYP1B1,462,462,64
+U-AdultMeta,445,Inh L1-3 PAX6,396,396,31
+U-AdultMeta,445,Inh L1-2 VIP,378,378,25
+U-AdultMeta,445,Inh L6 SST,377,377,32
+U-AdultMeta,445,Inh L1-4 VIP,356,356,20
+U-AdultMeta,445,Inh L1-2 PAX6,355,355,24
+U-AdultMeta,445,Inh L6 LHX6,331,331,37
+U-AdultMeta,446,Inh L3-4 PVALB,224,224,30
+U-AdultMeta,446,Exc L4-6 RORB,102,102,93
+U-AdultMeta,446,Exc L3 THEMIS,80,80,77
+U-AdultMeta,446,Exc L3-5 LINC00507,17,17,17
+U-AdultMeta,446,Inh L1-2 PVALB,11,11,0
+U-AdultMeta,446,Inh L6 LAMP5,1,1,0
+U-AntiH,447,All profiles,726613,726613,109017
+U-AntiH,447,Ctx_IT,171513,171513,92103
+U-AntiH,447,NPC,69309,69309,704
+U-AntiH,447,MGE-Ctx_GABA,42635,42635,259
+U-AntiH,447,CGE_GABA,32947,32947,229
+U-AntiH,447,NPC_PEv,30094,30094,145
+U-AntiH,447,NPC_IPC-Ctx,29990,29990,523
+U-AntiH,447,Ctx_DL,23650,23650,7470
+U-AntiH,447,NPC_RG-TEd,21972,21972,272
+U-AntiH,447,Astro,21531,21531,544
+U-AntiH,447,Mesenchyme,20282,20282,1343
+U-AntiH,447,DMR_Glut,19685,19685,95
+U-AntiH,448,Astro-TE,15487,15487,272
+U-AntiH,448,NPC_RL-Cb,13403,13403,418
+U-AntiH,448,LGE_MSN,12022,12022,13
+U-AntiH,448,Progen_OPC,11949,11949,278
+U-AntiH,448,Progen_Astro-OPC,11721,11721,279
+U-AntiH,448,Progen_Astro-TE,11487,11487,240
+U-AntiH,448,RL_Granule,10499,10499,733
+U-AntiH,448,MEd_Glut,10448,10448,39
+U-AntiH,448,MG,9980,9980,49
+U-AntiH,448,Ctx_Allo,9109,9109,720
+U-AntiH,448,RL_Glut,8479,8479,63
+U-AntiH,448,RL_UBC,7373,7373,34
+U-AntiH,449,DMR_GABA,7252,7252,70
+U-AntiH,449,Progen_Astro-Ependy,6778,6778,103
+U-AntiH,449,LGEd-eMSN,6558,6558,46
+U-AntiH,449,Peri,6396,6396,58
+U-AntiH,449,RE_Gly-GABA,6171,6171,69
+U-AntiH,449,Astro-Bergmann,5955,5955,49
+U-AntiH,449,LGEd_GABA,5575,5575,28
+U-AntiH,449,ME_GABA,4962,4962,12
+U-AntiH,449,Cb-Prk_GABA,4526,4526,4
+U-AntiH,449,Endo,3598,3598,126
+U-AntiH,449,Hypo_GABA,3595,3595,44
+U-AntiH,449,VLMC,3520,3520,93
+U-AntiH,450,Progen_Tany,3416,3416,63
+U-AntiH,450,Astro_Rx,3128,3128,92
+U-AntiH,450,Thal_Glut,3076,3076,11
+U-AntiH,450,NPC_dDMR,2577,2577,23
+U-AntiH,450,NPC_RL-UBC,2239,2239,41
+U-AntiH,450,Oligo,2229,2229,52
+U-AntiH,450,NPC_Hem,2199,2199,33
+U-AntiH,450,ABC,2123,2123,38
+U-AntiH,450,RE_GABA-Sero,2121,2121,25
+U-AntiH,450,NPC_RE_Gly-GABA,1998,1998,42
+U-AntiH,450,Choroid_Mes,1752,1752,17
+U-AntiH,450,SMC,1740,1740,3
+U-AntiH,451,Ctx_L5ET,1625,1625,749
+U-AntiH,451,Ependy,1486,1486,28
+U-AntiH,451,MGE-Str_GABA,1223,1223,1
+U-AntiH,451,Progen_FP,1124,1124,30
+U-AntiH,451,Immune,1099,1099,2
+U-AntiH,451,Hypo-Arcu_Glut,1093,1093,16
+U-AntiH,451,NPC_RPC,1073,1073,18
+U-AntiH,451,Hypo-PH_Glut,995,995,2
+U-AntiH,451,Angioblast,981,981,14
+U-AntiH,451,ME-RE_Motor_Chol,790,790,8
+U-AntiH,451,Progen_Astro-Bergmann,737,737,9
+U-AntiH,451,MGE-TEv_GABA-Chol,518,518,0
+U-AntiH,452,Schwann,511,511,59
+U-AntiH,452,ZI_GABA,493,493,5
+U-AntiH,452,Sept_GABA,483,483,18
+U-AntiH,452,MGE-LP_GABA,468,468,15
+U-AntiH,452,L-Q,402,402,2
+U-AntiH,452,Ctx_CR,393,393,28
+U-AntiH,452,NPC_Isth,374,374,5
+U-AntiH,452,Choroid_Epi,322,322,20
+U-AntiH,452,TEv_Glut,265,265,1
+U-AntiH,452,Hypo-SPV_Glut,254,254,7
+U-AntiH,452,ME-Tg_Sns,246,246,8
+U-AntiH,452,RE-PnRN_Glut,172,172,2
+U-AntiH,453,ME_Dopa,147,147,2
+U-AntiH,453,Hypo-Mamm_Glut,114,114,0
+U-AntiH,453,Hypendy,67,67,0
+U-AntiH,453,RE-My_GABA,56,56,1
+U-AntiH,453,Hypo-M_Glut,53,53,0
+U-BTS,454,All profiles,393060,393060,152908
+U-BTS,454,Ext,131406,131406,122343
+U-BTS,454,Inh,73635,73635,6638
+U-BTS,454,Oligo,53529,53529,6869
+U-BTS,454,Neuroblast,43123,43123,6044
+U-BTS,454,Astro,33463,33463,5381
+U-BTS,454,RG,29686,29686,2881
+U-BTS,454,OPC,15868,15868,1538
+U-BTS,454,Micro,10163,10163,978
+U-BTS,454,Endo,2095,2095,229
+U-BTS,454,Others,92,92,7
+U-Caudate,455,All profiles,1307323,1307323,213731
+U-Caudate,455,Oligo,368066,368066,45592
+U-Caudate,455,D2,240693,240693,32468
+U-Caudate,455,D1,222725,222725,20672
+U-Caudate,455,Astro,148495,148495,22288
+U-Caudate,455,Glut,70996,70996,68389
+U-Caudate,455,OPCs,68540,68540,3099
+U-Caudate,455,Micro,55706,55706,4721
+U-Caudate,455,D1D2,31774,31774,2443
+U-Caudate,455,FS,20939,20939,879
+U-Caudate,455,CR,17097,17097,491
+U-Caudate,455,LTS,15658,15658,1740
+U-Caudate,456,Epend,15325,15325,7410
+U-Caudate,456,CCK,13116,13116,1391
+U-Caudate,456,Endo,9513,9513,943
+U-Caudate,456,vSMCs,4267,4267,392
+U-Caudate,456,Ach,2455,2455,748
+U-Caudate,456,Macro,1958,1958,65
+U-ChronicMS,457,All profiles,66430,66430,5339
+U-ChronicMS,457,oligodendrocytes,45696,45696,2969
+U-ChronicMS,457,astrocytes,8210,8210,856
+U-ChronicMS,457,immune,5432,5432,419
+U-ChronicMS,457,neurons,2803,2803,683
+U-ChronicMS,457,opc,2175,2175,168
+U-ChronicMS,457,vascular_cells,1708,1708,216
+U-ChronicMS,457,lymphocytes,406,406,28
+U-DevMG,458,All profiles,12288,12288,95
+U-DevMG,458,1,3385,3385,20
+U-DevMG,458,2,2328,2328,22
+U-DevMG,458,3,2310,2310,18
+U-DevMG,458,4,1020,1020,3
+U-DevMG,458,5,705,705,6
+U-DevMG,458,6,609,609,5
+U-DevMG,458,7,596,596,8
+U-DevMG,458,8,528,528,6
+U-DevMG,458,9,458,458,2
+U-DevMG,458,10,257,257,5
+U-DevMG,458,11,92,92,0
+U-DevMeta,459,All profiles,599211,599211,196143
+U-DevMeta,459,Excitatory Neuron,237352,237352,147617
+U-DevMeta,459,Inhibitory Neuron,124268,124268,9878
+U-DevMeta,459,Newborn Neuron,75633,75633,22083
+U-DevMeta,459,RG,51114,51114,3980
+U-DevMeta,459,Div,33467,33467,2990
+U-DevMeta,459,IPC,29233,29233,2573
+U-DevMeta,459,OPC,15767,15767,1572
+U-DevMeta,459,Microglia,11309,11309,2382
+U-DevMeta,459,RG.div,7976,7976,934
+U-DevMeta,459,Astrocyte,3997,3997,388
+U-DevMeta,459,Endothelial,2921,2921,803
+U-DevMeta,460,Oligodendrocyte,2900,2900,293
+U-DevMeta,460,OPC.div,1399,1399,140
+U-DevMeta,460,Pericyte,1273,1273,281
+U-DevMeta,460,unspecified,305,305,113
+U-DevMeta,460,Red blood cells,297,297,116
+U-DroNc,461,All profiles,13067,13067,612
+U-DroNc,461,exPFC1,2912,2912,421
+U-DroNc,461,ODC1,2660,2660,19
+U-DroNc,461,exDG,1401,1401,21
+U-DroNc,461,ASC1,982,982,9
+U-DroNc,461,GABA1,846,846,10
+U-DroNc,461,GABA2,783,783,5
+U-DroNc,461,exCA3,665,665,44
+U-DroNc,461,OPC,618,618,4
+U-DroNc,461,ASC2,555,555,7
+U-DroNc,461,Unclassified,458,458,15
+U-DroNc,461,exCA1,361,361,11
+U-DroNc,462,MG,306,306,4
+U-DroNc,462,exPFC2,221,221,35
+U-DroNc,462,NSC,178,178,7
+U-DroNc,462,END,121,121,0
+U-Early,463,All profiles,45156,45156,4035
+U-Early,463,26,1504,1504,37
+U-Early,463,53,1479,1479,20
+U-Early,463,6,1399,1399,24
+U-Early,463,31,1347,1347,35
+U-Early,463,40,1299,1299,20
+U-Early,463,18,1251,1251,34
+U-Early,463,30,1242,1242,11
+U-Early,463,54,1236,1236,150
+U-Early,463,39,1234,1234,19
+U-Early,463,21,1228,1228,8
+U-Early,463,3,1200,1200,16
+U-Early,464,44,1187,1187,23
+U-Early,464,24,1114,1114,15
+U-Early,464,43,1101,1101,36
+U-Early,464,57,1097,1097,16
+U-Early,464,13,1095,1095,30
+U-Early,464,48,1073,1073,7
+U-Early,464,42,1060,1060,363
+U-Early,464,16,1034,1034,50
+U-Early,464,29,954,954,2
+U-Early,464,17,945,945,674
+U-Early,464,7,913,913,93
+U-Early,464,2,877,877,552
+U-Early,465,60,875,875,20
+U-Early,465,20,866,866,4
+U-Early,465,56,814,814,257
+U-Early,465,38,783,783,316
+U-Early,465,11,772,772,34
+U-Early,465,45,728,728,29
+U-Early,465,33,709,709,18
+U-Early,465,22,694,694,19
+U-Early,465,49,674,674,6
+U-Early,465,36,672,672,2
+U-Early,465,9,667,667,36
+U-Early,465,5,559,559,4
+U-Early,466,19,557,557,12
+U-Early,466,52,553,553,51
+U-Early,466,55,534,534,94
+U-Early,466,41,510,510,73
+U-Early,466,23,505,505,8
+U-Early,466,15,504,504,397
+U-Early,466,1,500,500,40
+U-Early,466,47,497,497,19
+U-Early,466,34,492,492,23
+U-Early,466,32,454,454,209
+U-Early,466,46,446,446,32
+U-Early,466,59,444,444,10
+U-Early,467,27,385,385,7
+U-Early,467,37,378,378,5
+U-Early,467,14,374,374,30
+U-Early,467,61,322,322,13
+U-Early,467,12,300,300,0
+U-Early,467,35,285,285,1
+U-Early,467,4,261,261,12
+U-Early,467,8,247,247,3
+U-Early,467,50,245,245,3
+U-Early,467,28,234,234,1
+U-Early,467,58,141,141,3
+U-Early,467,51,135,135,1
+U-Early,468,25,101,101,1
+U-Early,468,10,70,70,7
+U-Endo,469,All profiles,5018,5018,64
+U-Endo,469,Venule,1286,1286,24
+U-Endo,469,Art1,1175,1175,12
+U-Endo,469,Art2,874,874,11
+U-Endo,469,Art3,867,867,8
+U-Endo,469,Venous,647,647,8
+U-Endo,469,Cap,169,169,1
+U-Forebrain,470,All profiles,25161,25161,862
+U-Forebrain,470,EarlyInhibitory,6206,6206,40
+U-Forebrain,470,RadialGlia,5927,5927,141
+U-Forebrain,470,NeuralProgenitor,5506,5506,115
+U-Forebrain,470,EarlyExcitatory,3645,3645,482
+U-Forebrain,470,Glioblast,3566,3566,78
+U-Forebrain,470,OPC,98,98,4
+U-Forebrain,470,VLMC,97,97,1
+U-Forebrain,470,29,58,58,1
+U-Forebrain,470,30,43,43,0
+U-Forebrain,470,31,15,15,0
+U-HipAD,471,All profiles,82279,82279,11724
+U-HipAD,471,Glu.N,45690,45690,10576
+U-HipAD,471,OLIG,15976,15976,475
+U-HipAD,471,GABA.N,6476,6476,77
+U-HipAD,471,AST,5984,5984,214
+U-HipAD,471,OPC,4683,4683,71
+U-HipAD,471,MG,1612,1612,56
+U-HipAD,471,Endothelial,950,950,18
+U-HipAD,471,Ependymal,681,681,182
+U-HipAD,471,Choroid.plexus,227,227,55
+U-MDD,472,All profiles,160711,160711,60072
+U-MDD,472,ExN,77458,77458,52497
+U-MDD,472,InN,28336,28336,1753
+U-MDD,472,Oli,22537,22537,2431
+U-MDD,472,Ast,13210,13210,1408
+U-MDD,472,OPC,7678,7678,471
+U-MDD,472,End,3948,3948,464
+U-MDD,472,Mix,3800,3800,701
+U-MDD,472,Mic,3744,3744,347
+U-MSCer,473,All profiles,12716,12716,192
+U-MSCer,473,GRAN-EN,11234,11234,140
+U-MSCer,473,OL,315,315,20
+U-MSCer,473,BG,308,308,12
+U-MSCer,473,MG,191,191,5
+U-MSCer,473,FRMPD4-IN,186,186,1
+U-MSCer,473,AS,125,125,9
+U-MSCer,473,KCNC2-IN,122,122,1
+U-MSCer,473,OPC,101,101,3
+U-MSCer,473,PC,39,39,0
+U-MSCer,473,END,36,36,1
+U-MSCer,473,PER,32,32,0
+U-MSCer,474,B cells,14,14,0
+U-MSCer,474,T cells,13,13,0
+U-MSCor,475,All profiles,27577,27577,5370
+U-MSCor,475,OL-A,7119,7119,389
+U-MSCor,475,GM-AS,2625,2625,153
+U-MSCor,475,WM-OL,1993,1993,131
+U-MSCor,475,OPC,1898,1898,67
+U-MSCor,475,OL-Stress,1782,1782,98
+U-MSCor,475,L2-EN,1552,1552,1074
+U-MSCor,475,MG,1335,1335,67
+U-MSCor,475,L3-EN,1093,1093,815
+U-MSCor,475,VIP-IN,927,927,9
+U-MSCor,475,L2-L3-EN,921,921,688
+U-MSCor,475,L4-LRRK1-EN,594,594,324
+U-MSCor,476,SST-IN,574,574,10
+U-MSCor,476,PVALB-IN,572,572,4
+U-MSCor,476,motoEN,572,572,91
+U-MSCor,476,WM-AS,549,549,43
+U-MSCor,476,L5-L6-ADAMTSL1-EN,527,527,284
+U-MSCor,476,L5-L6-FRMD6-EN,465,465,370
+U-MSCor,476,L4-GABRG1-EN,444,444,305
+U-MSCor,476,RELN-IN,369,369,3
+U-MSCor,476,KIT-IN,339,339,2
+U-MSCor,476,END,230,230,6
+U-MSCor,476,L4-MME-EN,212,212,163
+U-MSCor,476,PER,151,151,10
+U-MSCor,477,L5-L6-NTNG2-EN,146,146,132
+U-MSCor,477,PVALB-CA8-IN,142,142,2
+U-MSCor,477,B cells,124,124,6
+U-MSCor,477,L4-NPFFR2-EN,113,113,66
+U-MSCor,477,T cells,111,111,2
+U-MSCor,477,L5-L6-HTR2C-EN,98,98,56
+U-NHD,478,All profiles,66324,66324,33397
+U-NHD,478,Ex_neuron,28556,28556,25643
+U-NHD,478,Oligo,13698,13698,3181
+U-NHD,478,In_neuron,8892,8892,746
+U-NHD,478,Astro,7458,7458,1813
+U-NHD,478,Micro,3680,3680,1004
+U-NHD,478,OPC,2147,2147,261
+U-NHD,478,Endo,756,756,272
+U-NHD,478,Fibro,407,407,153
+U-NHD,478,Peri,293,293,99
+U-NHD,478,SMC,251,251,137
+U-NHD,478,IMM,186,186,88
+U-OligMS,479,All profiles,17799,12896,2691
+U-OligMS,479,Oligo2,1839,1359,48
+U-OligMS,479,Oligo4,1579,1472,33
+U-OligMS,479,Neuron1,1507,987,889
+U-OligMS,479,Oligo6,1484,1418,86
+U-OligMS,479,Neuron2,1438,559,784
+U-OligMS,479,Oligo5,1167,1034,56
+U-OligMS,479,Oligo1,1129,1122,55
+U-OligMS,479,Astrocytes,1046,636,46
+U-OligMS,479,Neuron4,948,498,132
+U-OligMS,479,Oligo3,775,613,23
+U-OligMS,479,Neuron5,595,119,76
+U-OligMS,480,Pericytes,585,351,17
+U-OligMS,480,Neuron3,543,499,326
+U-OligMS,480,Endothelial_cells1,452,328,4
+U-OligMS,480,Microglia_Macrophages,428,232,12
+U-OligMS,480,Immune_cells,423,333,3
+U-OligMS,480,Endothelial_cells2,384,43,4
+U-OligMS,480,Macrophages,368,338,0
+U-OligMS,480,OPCs,352,342,8
+U-OligMS,480,COPs,242,213,34
+U-OligMS,480,ImOlGs,207,161,20
+U-OligMS,480,Astrocytes2,196,177,33
+U-OligMS,480,Vasc_smooth_muscle,112,62,2
+U-Peri,481,All profiles,49553,49553,1311
+U-Peri,481,SMC7,13129,13129,225
+U-Peri,481,SMC5,12614,12614,275
+U-Peri,481,SMC2,7511,7511,286
+U-Peri,481,FBMC1,3559,3559,81
+U-Peri,481,SMC1,2688,2688,166
+U-Peri,481,FB2,2278,2278,88
+U-Peri,481,SMC6,2092,2092,33
+U-Peri,481,SMC3,1596,1596,36
+U-Peri,481,SMC4,1520,1520,30
+U-Peri,481,FB1,1443,1443,33
+U-Peri,481,FBMC2,794,794,15
+U-Peri,482,PC,329,329,43
+U-PsychAD,483,All profiles,1723575,1723575,326004
+U-PsychAD,483,Oligo,1073007,1073007,105379
+U-PsychAD,483,Astro,108404,108404,19816
+U-PsychAD,483,Micro,93822,93822,7369
+U-PsychAD,483,EN_L2_3_IT,77338,77338,74785
+U-PsychAD,483,OPC,75946,75946,2917
+U-PsychAD,483,IN_VIP,46056,46056,327
+U-PsychAD,483,EN_L3_5_IT_2,40297,40297,39341
+U-PsychAD,483,IN_SST,32242,32242,281
+U-PsychAD,483,EN_L3_5_IT_3,29126,29126,27998
+U-PsychAD,483,IN_PVALB,28984,28984,390
+U-PsychAD,483,EN_L3_5_IT_1,18744,18744,18268
+U-PsychAD,484,IN_LAMP5_RELN,13363,13363,136
+U-PsychAD,484,IN_ADARB2,11825,11825,98
+U-PsychAD,484,EN_L6_IT_1,8832,8832,8641
+U-PsychAD,484,Endo,7689,7689,165
+U-PsychAD,484,IN_LAMP5_LHX6,7003,7003,78
+U-PsychAD,484,VLMC,6854,6854,425
+U-PsychAD,484,EN_L6_CT,6558,6558,5635
+U-PsychAD,484,IN_PVALB_CHC,6499,6499,50
+U-PsychAD,484,PC,5799,5799,915
+U-PsychAD,484,PVM,5297,5297,377
+U-PsychAD,484,Adaptive,5203,5203,58
+U-PsychAD,484,EN_L5_6_NP,4697,4697,4325
+U-PsychAD,485,EN_L6B,4235,4235,4123
+U-PsychAD,485,EN_L6_IT_2,3641,3641,3611
+U-PsychAD,485,SMC,1251,1251,100
+U-PsychAD,485,Epend,711,711,248
+U-PsychAD,485,EN_L5_ET,152,152,148
+U-Putamen,486,All profiles,346556,346556,20946
+U-Putamen,486,Oligodendrocytes,182467,182467,13707
+U-Putamen,486,Medium spiny neurons,72821,72821,933
+U-Putamen,486,Astrocytes,32373,32373,2305
+U-Putamen,486,OPC,21554,21554,275
+U-Putamen,486,Microglia,13782,13782,455
+U-Putamen,486,UN,10855,10855,494
+U-Putamen,486,Interneurons,6843,6843,175
+U-Putamen,486,Excitatory neurons,3460,3460,2471
+U-Putamen,486,Vasculature,1726,1726,79
+U-Putamen,486,COP,675,675,52
+U-ROSMAP,487,All profiles,2327742,2327742,961916
+U-ROSMAP,487,Exc,1032749,1032749,843439
+U-ROSMAP,487,Oli,637391,637391,70672
+U-ROSMAP,487,Inh,329379,329379,15040
+U-ROSMAP,487,Ast,148201,148201,20347
+U-ROSMAP,487,Opc,90939,90939,4767
+U-ROSMAP,487,Mic,76310,76310,6470
+U-ROSMAP,487,Vas,12773,12773,1181
+U-Thal1,488,All profiles,27362,27362,488
+U-Thal1,488,RG2,7909,7909,92
+U-Thal1,488,nEN,4942,4942,79
+U-Thal1,488,EN,4284,4284,29
+U-Thal1,488,RG1,3293,3293,142
+U-Thal1,488,IPC1,2083,2083,62
+U-Thal1,488,MES,1901,1901,10
+U-Thal1,488,IN1,989,989,2
+U-Thal1,488,IPC2,711,711,40
+U-Thal1,488,IN2,627,627,20
+U-Thal1,488,IN3,623,623,12
+U-Thal2,489,All profiles,137007,137007,6037
+U-Thal2,489,AC1,28916,28916,1616
+U-Thal2,489,IN1,13829,13829,124
+U-Thal2,489,EN1,12649,12649,52
+U-Thal2,489,IPC,11785,11785,1862
+U-Thal2,489,OPC,11109,11109,320
+U-Thal2,489,EN2,9862,9862,233
+U-Thal2,489,IN3,8977,8977,351
+U-Thal2,489,IN2,7323,7323,187
+U-Thal2,489,MG,4872,4872,75
+U-Thal2,489,EP,4661,4661,323
+U-Thal2,489,AC2,4002,4002,169
+U-Thal2,490,DIV,3791,3791,201
+U-Thal2,490,GL,3530,3530,181
+U-Thal2,490,IN4,2424,2424,69
+U-Thal2,490,EC,2386,2386,104
+U-Thal2,490,IN5,2163,2163,61
+U-Thal2,490,PC,1622,1622,44
+U-Thal2,490,IN6,1172,1172,5
+U-Thal2,490,OL,1166,1166,38
+U-Thal2,490,FB,768,768,22
+U-VascAD,491,All profiles,143793,143793,5057
+U-VascAD,491,Oligo,34774,34774,1364
+U-VascAD,491,Pericyte,27196,27196,1296
+U-VascAD,491,Astrocyte,22695,22695,1047
+U-VascAD,491,Capillary,20299,20299,182
+U-VascAD,491,Veinous,9846,9846,133
+U-VascAD,491,SMC,7312,7312,231
+U-VascAD,491,Arterial,6680,6680,60
+U-VascAD,491,OPC,3379,3379,68
+U-VascAD,491,Microglia/Mφ,3373,3373,78
+U-VascAD,491,P. Fibro,2985,2985,71
+U-VascAD,491,Neuron,2941,2941,126
+U-VascAD,492,Ependymal,1534,1534,394
+U-VascAD,492,M. Fibro,428,428,2
+U-VascAD,492,T cell,351,351,5
+U-Vascular,493,All profiles,139134,139134,1327
+U-Vascular,493,pericyte,107228,107228,1180
+U-Vascular,493,endothelial,31906,31906,147
+U-WGCNA,494,All profiles,4261,3865,1501
+U-WGCNA,494,nEN-early2,455,426,349
+U-WGCNA,494,nEN-late,321,284,198
+U-WGCNA,494,IN-CTX-MGE1,192,189,23
+U-WGCNA,494,EN-V1-2,182,174,180
+U-WGCNA,494,EN-V1-1,166,156,45
+U-WGCNA,494,IN-CTX-CGE2,153,151,25
+U-WGCNA,494,IN-CTX-CGE1,148,147,7
+U-WGCNA,494,RG-div1,133,124,22
+U-WGCNA,494,unspecified,132,84,105
+U-WGCNA,494,RG-div2,124,123,19
+U-WGCNA,494,tRG,100,95,17
+U-WGCNA,495,vRG,97,91,13
+U-WGCNA,495,EN-PFC2,96,95,93
+U-WGCNA,495,nIN2,96,87,1
+U-WGCNA,495,IN-CTX-MGE2,95,91,6
+U-WGCNA,495,EN-PFC1,93,92,71
+U-WGCNA,495,IN-STR,83,81,1
+U-WGCNA,495,U1,80,47,34
+U-WGCNA,495,Glyc,77,64,12
+U-WGCNA,495,Microglia,77,47,4
+U-WGCNA,495,EN-V1-3,76,72,76
+U-WGCNA,495,IPC-nEN2,76,60,27
+U-WGCNA,495,nIN1,72,71,4
+U-WGCNA,496,MGE-RG2,70,63,3
+U-WGCNA,496,IPC-nEN1,68,64,9
+U-WGCNA,496,oRG,65,63,16
+U-WGCNA,496,nIN5,64,63,1
+U-WGCNA,496,MGE-IPC2,62,59,2
+U-WGCNA,496,MGE-div,57,53,1
+U-WGCNA,496,U4,56,51,4
+U-WGCNA,496,nIN3,54,53,2
+U-WGCNA,496,EN-PFC3,53,53,53
+U-WGCNA,496,RG-early,53,43,7
+U-WGCNA,496,nEN-early1,52,51,19
+U-WGCNA,496,IPC-div2,51,46,7
+U-WGCNA,497,Astrocyte,46,31,8
+U-WGCNA,497,MGE-IPC1,44,41,0
+U-WGCNA,497,MGE-RG1,44,40,5
+U-WGCNA,497,MGE-IPC3,40,35,0
+U-WGCNA,497,IPC-nEN3,39,29,3
+U-WGCNA,497,OPC,37,31,9
+U-WGCNA,497,IPC-div1,36,32,3
+U-WGCNA,497,Endothelial,30,24,1
+U-WGCNA,497,U3,28,24,3
+U-WGCNA,497,nIN4,28,27,0
+U-WGCNA,497,U2,27,23,8
+U-WGCNA,497,Mural,19,12,3
+U-WGCNA,498,Choroid,14,3,2
