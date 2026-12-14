@@ -1,0 +1,69 @@
+c1	a	b	c2	d	e	promoter	body	view	assembly	source
+chr1	57430000	57440000	chr1	58270000	58280000	False	False	Mouse cerebellum wt	mm10	GSE138822_loopsWtKoMerged.10kb.bedpe.gz
+chr1	57425000	57430000	chr1	57945000	57950000	False	False	Mouse cerebellum wt	mm10	GSE138822_loopsWtKoMerged.10kb.bedpe.gz
+chr1	57425000	57430000	chr1	57945000	57950000	False	False	Mouse cerebellum ko	mm10	GSE138822_loopsWtKoMerged.10kb.bedpe.gz
+chr2	146040000	146050000	chr2	146450000	146460000	False	False	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	134940000	134950000	chr2	146450000	146460000	False	False	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	146890000	146900000	chr2	148090000	148100000	True	True	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	135370000	135380000	chr2	146530000	146540000	False	False	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	146610000	146620000	chr2	148090000	148100000	False	False	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	146610000	146620000	chr2	146880000	146890000	False	False	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	146890000	146900000	chr2	147750000	147760000	True	True	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	134740000	134750000	chr2	146450000	146460000	False	False	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	147310000	147320000	chr2	147490000	147500000	False	False	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	109340000	109350000	chr2	146710000	146720000	False	False	Rhesus fetal CP	rheMac8	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+chr2	146030000	146040000	chr2	146450000	146460000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	134940000	134950000	chr2	146450000	146460000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	146610000	146620000	chr2	148090000	148100000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	145990000	146000000	chr2	146450000	146460000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	135370000	135380000	chr2	146530000	146540000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	146870000	146880000	chr2	148090000	148100000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	134740000	134750000	chr2	146450000	146460000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	146610000	146620000	chr2	146880000	146890000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	134290000	134300000	chr2	146450000	146460000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	146610000	146620000	chr2	147750000	147760000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	109340000	109350000	chr2	146710000	146720000	False	False	Rhesus fetal GZ	rheMac8	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+chr2	198315000	198320000	chr2	199470000	199475000	True	True	Human Wernicke NeuN+	hg38	GSE229816_loops.NeuNplus.hi-c_merged.res-5kb.noM_Y.bedpe.gz
+chr2	199470000	199475000	chr2	199740000	199745000	True	True	Human Wernicke NeuN+	hg38	GSE229816_loops.NeuNplus.hi-c_merged.res-5kb.noM_Y.bedpe.gz
+chr2	198300000	198325000	chr2	199475000	199500000	False	False	Human PFC	hg38	GSM6592101_human_PFC_loop_bin25kb.bedpe.gz
+chr2	198300000	198325000	chr2	199725000	199750000	False	False	Human PFC	hg38	GSM6592101_human_PFC_loop_bin25kb.bedpe.gz
+chr2	198300000	198325000	chr2	199850000	199875000	False	False	Human PFC	hg38	GSM6592101_human_PFC_loop_bin25kb.bedpe.gz
+chr1	55886977	55908293	chr1	56962369	56983830	True	True	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	57424212	57437689	chr1	57765333	57789167	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	55912113	55923336	chr1	56962459	56987568	True	True	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	56192773	56279207	chr1	56860238	57002206	True	True	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	57387801	57452134	chr1	58256714	58319170	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	57392753	57460962	chr1	58069356	58163799	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	55855517	55940505	chr1	57163174	57316618	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	57376886	57430159	chr1	58201949	58249920	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	56526398	56548719	chr1	57033431	57058917	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	55863265	55902507	chr1	57364009	57430164	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	55864587	55921526	chr1	57322597	57358239	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	55934063	55965476	chr1	57385469	57417479	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	55717750	55752148	chr1	57330152	57350393	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	56969179	57026155	chr1	57323555	57394225	True	True	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	57388021	57424643	chr1	58391135	58417261	False	False	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	56901418	56931664	chr1	57383712	57417490	False	True	Mouse cortex sham	mm10	GSM8919254_HiC_Sham_loops.txt.gz
+chr1	55884500	55905205	chr1	56961067	56979924	True	True	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	57418472	57440749	chr1	57933308	57966475	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	56969576	56991051	chr1	57199494	57215033	True	True	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	56846012	56855841	chr1	56958607	56967626	False	True	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	57425414	57437377	chr1	57770520	57780039	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	55956783	55972609	chr1	56941895	56948524	False	True	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	55886369	55895997	chr1	57197276	57213945	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	57387887	57471511	chr1	58088658	58177749	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	56212864	56272930	chr1	56861718	56999689	True	True	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	57397050	57448650	chr1	58331340	58379674	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	57388955	57455515	chr1	58226088	58315977	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	55867503	55913639	chr1	57370745	57418705	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	56883746	56933339	chr1	57368700	57420651	False	True	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	55225221	55258395	chr1	57318887	57335164	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	55933603	56000743	chr1	56394001	56440023	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	56973030	57008288	chr1	57361443	57413415	True	True	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	56824207	56876004	chr1	57237634	57251880	False	True	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	56828644	56865462	chr1	57265089	57293689	False	True	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	55955953	55976703	chr1	57024356	57062949	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	57478989	57489636	chr1	58023370	58054748	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	56475253	56494143	chr1	57017534	57051739	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	56604208	56628681	chr1	57125736	57145270	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
+chr1	55920706	56002047	chr1	57164505	57249706	False	False	Mouse cortex 6 h MCAO	mm10	GSM8919255_HiC_MCAO_loops.txt.gz
