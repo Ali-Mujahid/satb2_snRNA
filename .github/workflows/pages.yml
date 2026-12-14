@@ -1,8 +1,6 @@
 name: Publish SATB2 atlas
 on:
   push:
-    branches: ['main']
-    paths: ['site/mammalian-brain/index.html']
     tags: ['atlas-v*']
   workflow_dispatch:
 permissions:
