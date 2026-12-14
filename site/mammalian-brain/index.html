@@ -9,18 +9,18 @@
 <p id="progress" role="status">Loading the comparative atlas…</p>
 <button onclick="location.reload()" hidden>Retry</button>
 <noscript>Enable JavaScript for the interactive views.</noscript>
-<p><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/de5732c12c87582529819c4552c06d088c7c33a5/mammalian_brain_data/v1/SATB2_figures.pdf">Full figure book</a><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/de5732c12c87582529819c4552c06d088c7c33a5/mammalian_brain_data/v1/downloads/Results.zip">Analysis tables</a><a href="https://github.com/Ali-Mujahid/satb2_snRNA/tree/main/mammalian_brain_data/v1">Project files</a></p><p><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/baea3fab1ca6d81fac19dbd624c00058cd6c4367/mammalian_brain_data/evidence_v1/SATB2_beyond_pyramidal_cells.pdf">Evidence report</a><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/baea3fab1ca6d81fac19dbd624c00058cd6c4367/mammalian_brain_data/evidence_v1/SATB2_contact_and_TE_atlas.pdf">Contact and TE atlas</a><a href="https://github.com/Ali-Mujahid/satb2_snRNA/tree/main/mammalian_brain_data/evidence_v1">New data</a></p></main>
+<p><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/de5732c12c87582529819c4552c06d088c7c33a5/mammalian_brain_data/v1/SATB2_figures.pdf">Previous figure book</a><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/de5732c12c87582529819c4552c06d088c7c33a5/mammalian_brain_data/v1/downloads/Results.zip">Analysis tables</a><a href="https://github.com/Ali-Mujahid/satb2_snRNA/tree/main/mammalian_brain_data/v1">Project files</a></p><p><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/baea3fab1ca6d81fac19dbd624c00058cd6c4367/mammalian_brain_data/evidence_v1/SATB2_beyond_pyramidal_cells.pdf">Evidence report</a><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/baea3fab1ca6d81fac19dbd624c00058cd6c4367/mammalian_brain_data/evidence_v1/SATB2_contact_and_TE_atlas.pdf">Contact and TE atlas</a><a href="https://github.com/Ali-Mujahid/satb2_snRNA/tree/main/mammalian_brain_data/evidence_v1">New data</a></p><p><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/a54930ce0774b485170253ad53b2350a18a13ba5/mammalian_brain_data/manuscript_v2/SATB2_mammals_revised.pdf">Revised manuscript</a><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/a54930ce0774b485170253ad53b2350a18a13ba5/mammalian_brain_data/manuscript_v2/SATB2_findings_and_model.pdf">Findings and working model</a><a href="https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/a54930ce0774b485170253ad53b2350a18a13ba5/mammalian_brain_data/manuscript_v2/SATB2_revised_figures.pdf">Redesigned figures</a></p></main>
 <script>
 (async()=>{
  try{
- const paths=["https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/a3f5aa8f223efb383a86578061d7f8e53d801068/mammalian_brain_data/evidence_v1/client-6b2e9ea949d0c88d.bin", "https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/main/mammalian_brain_data/evidence_v1/client-6b2e9ea949d0c88d.bin"];
+ const paths=["https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/33ff30ddb1523980f153fca1356895e4e66f64ec/mammalian_brain_data/manuscript_v2/client-afc4bdcd8f7a12d9.bin", "https://raw.githubusercontent.com/Ali-Mujahid/satb2_snRNA/main/mammalian_brain_data/manuscript_v2/client-afc4bdcd8f7a12d9.bin"];
  let problem;
  for(const path of paths){
   try{
    const r=await fetch(path,{signal:AbortSignal.timeout(30000)});
    if(!r.ok)throw Error('HTTP '+r.status);
    const v=await r.arrayBuffer(),hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',v)),x=>x.toString(16).padStart(2,'0')).join('');
-   if(hash!=='6b2e9ea949d0c88dd220e95329c8260dc1e03a4b47a45cdce821e36613cd6534')throw Error('The atlas application did not pass its file check.');
+   if(hash!=='afc4bdcd8f7a12d9538ed4d1adbb5ffc199705075bec655e736618b6b7bbae05')throw Error('The atlas application did not pass its file check.');
    const app=await new Response(new Blob([v]).stream().pipeThrough(new DecompressionStream('deflate'))).json();
    const style=document.createElement('style');style.textContent=app.style;document.head.append(style);
    const code=document.createElement('script');code.textContent=app.code;document.body.innerHTML=app.layout;document.body.append(code);return
