@@ -1,0 +1,19 @@
+taxon	RNA	Score	ATAC	3C	Loops
+human	1	1	1	1	1
+chimpanzee	1	1	1	0	0
+macaque	1	1	1	1	1
+marmoset	1	0	1	1	0
+mouse	1	1	1	1	1
+cow	1	0	1	0	0
+horse	1	0	1	0	0
+rat	1	0	1	0	0
+rabbit	1	0	1	0	0
+sheep	1	0	0	0	0
+pig-tailed-macaque	1	0	0	0	0
+mouse lemur	1	0	0	0	0
+ferret	1	0	0	0	0
+bat	1	0	0	0	0
+pig	1	0	0	0	0
+opossum	1	0	0	0	0
+sugarglider	1	0	0	0	0
+bonobo	0	1	0	0	0

@@ -1,0 +1,2 @@
+chrom	start	end	offset	bytes	id	promoter	gene_body	class	promoter_bp	body_bp	TE_bp	binding_bp	triple_bp	TE_class	LINE	SINE	LTR	DNA	RC	GSE201433_E17.5_cortex	GSE222608_cortical_neurons	GSE68910.SATB2.cortex	GSE77005.SATB2.hippocampus_primary-neuron	positive_profiles	profiles
+chr1	56969039	56987088	1009937	4860	chr1_56969039_56987088	True	True	promoter	7600	11209	104	7212	0	SINE	0	104	0	0	0	1218	6450	0	0	995	4960

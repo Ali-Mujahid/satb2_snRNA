@@ -1,0 +1,13 @@
+assembly	chrom	start	end	URL	sha256	records
+bosTau9	chr2	87740934	88144294	https://api.genome.ucsc.edu/getData/track?genome=bosTau9;track=rmsk;chrom=chr2;start=87740934;end=88144294	35dab8a303bb406d9d15fe959ac4e8c847f005bd2b3514aa2bd33476e4d858a4	648
+calJac3	chr6	114454277	114864466	https://api.genome.ucsc.edu/getData/track?genome=calJac3;track=rmsk;chrom=chr6;start=114454277;end=114864466	65cce5303c7b0993c8a640cf6e20628e16f08baa8768a9cac5747d64ea0d400b	471
+calJac4	chr6	116159568	119857874	https://api.genome.ucsc.edu/getData/track?genome=calJac4;track=rmsk;chrom=chr6;start=116159568;end=119857874	5a3a1fbd929352895315c6335983804ce469392a006174b9d32c1474ed083de6	5384
+equCab3	chr18	74275584	74658017	https://api.genome.ucsc.edu/getData/track?genome=equCab3;track=rmsk;chrom=chr18;start=74275584;end=74658017	e5ccfd346880c325e183fbe4e5bc457bdc076dddc786ca79eb3db31da7b6486a	424
+hg38	chr2	197569499	201171266	https://api.genome.ucsc.edu/getData/track?genome=hg38;track=rmsk;chrom=chr2;start=197569499;end=201171266	2abe05a9e40a6766790a2dcec68ca1124e8d309e0f6abc8f03ba3c97516c4d7b	5291
+mm10	chr1	55093980	58680248	https://api.genome.ucsc.edu/getData/track?genome=mm10;track=rmsk;chrom=chr1;start=55093980;end=58680248	034f574ec85bc6b1e478331b75ac60d33f3d66bab0b82e7efa1dd32b191ce8cd	4582
+oryCun2	chr7	139777636	140176371	https://api.genome.ucsc.edu/getData/track?genome=oryCun2;track=rmsk;chrom=chr7;start=139777636;end=140176371	3ba77fb49fe4ff261a6531c0e432dfea267fcb351adb14dd4d5d3cb0a3eadf1a	494
+panTro5	chr2B	89754790	90156335	https://api.genome.ucsc.edu/getData/track?genome=panTro5;track=rmsk;chrom=chr2B;start=89754790;end=90156335	e50711fb8577248630bd383bebe9d650e45828f2014a72c72bc5d7be4e12a694	506
+rheMac10	chr12	84666376	88256666	https://api.genome.ucsc.edu/getData/track?genome=rheMac10;track=rmsk;chrom=chr12;start=84666376;end=88256666	f9322b63b9c583913c14a7b47c8219ae860391878228d62491fbd52a41b94066	5191
+rheMac8	chr2	145198502	148790540	https://api.genome.ucsc.edu/getData/track?genome=rheMac8;track=rmsk;chrom=chr2;start=145198502;end=148790540	66439eb509507e8a6617ef4069a2905320bbf4d62a16d59beb573e3adacabfa9	4919
+rn7	chr9	58248026	58634256	https://api.genome.ucsc.edu/getData/track?genome=rn7;track=rmsk;chrom=chr9;start=58248026;end=58634256	52aeb21ab7fd52811c70865a98bd447feab1187caf7eda7706fc670f6bd9b931	369
+hg19	chr2	198434222	202035989	https://api.genome.ucsc.edu/getData/track?genome=hg19;track=rmsk;chrom=chr2;start=198434222;end=202035989	ad0fc13634b2ab608ad69de8e12e0eba89d2d996cc7d121ef76827b46c0ccce1	5147

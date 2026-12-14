@@ -1,0 +1,50 @@
+view	provider	accession	link	profiles	notes
+develop	UCSC Cell Browser	dev-whole-brain-hqm	https://cells.ucsc.edu/?ds=dev-whole-brain-hqm	1854767	nonnegative
+SVZ	UCSC Cell Browser	nemestrina-fetal-svz	https://cells.ucsc.edu/?ds=nemestrina-fetal-svz	35836	nonnegative
+striatum	UCSC Cell Browser	mammal-striatum-evo/final	https://cells.ucsc.edu/?ds=mammal-striatum-evo+final	626863	nonnegative
+lineage	UCSC Cell Browser	dev-mammal-inhibneurons/all	https://cells.ucsc.edu/?ds=dev-mammal-inhibneurons+all	75000	nonnegative
+lineage_ferret	UCSC Cell Browser	dev-mammal-inhibneurons/ferret	https://cells.ucsc.edu/?ds=dev-mammal-inhibneurons+ferret	80278	nonnegative
+lineage_mouse	UCSC Cell Browser	dev-mammal-inhibneurons/mouse	https://cells.ucsc.edu/?ds=dev-mammal-inhibneurons+mouse	71005	nonnegative
+lineage_opposum	UCSC Cell Browser	dev-mammal-inhibneurons/opposum	https://cells.ucsc.edu/?ds=dev-mammal-inhibneurons+opposum	74024	nonnegative
+lineage_pig	UCSC Cell Browser	dev-mammal-inhibneurons/pig	https://cells.ucsc.edu/?ds=dev-mammal-inhibneurons+pig	49012	nonnegative
+lineage_rabbit	UCSC Cell Browser	dev-mammal-inhibneurons/rabbit	https://cells.ucsc.edu/?ds=dev-mammal-inhibneurons+rabbit	36580	nonnegative
+lineage_rat	UCSC Cell Browser	dev-mammal-inhibneurons/rat	https://cells.ucsc.edu/?ds=dev-mammal-inhibneurons+rat	35923	nonnegative
+lineage_sugarglider	UCSC Cell Browser	dev-mammal-inhibneurons/sugarglider	https://cells.ucsc.edu/?ds=dev-mammal-inhibneurons+sugarglider	52228	nonnegative
+signed_macaque	UCSC Cell Browser	dev-inhibitory-neurons/macaque	https://cells.ucsc.edu/?ds=dev-inhibitory-neurons+macaque	109111	signed
+signed_mouse-dev	UCSC Cell Browser	dev-inhibitory-neurons/mouse-dev	https://cells.ucsc.edu/?ds=dev-inhibitory-neurons+mouse-dev	76804	signed
+signed_mouse-adult	UCSC Cell Browser	dev-inhibitory-neurons/mouse-adult	https://cells.ucsc.edu/?ds=dev-inhibitory-neurons+mouse-adult	141069	signed
+aging_astrocytes	UCSC Cell Browser	macaque-brain-aging/astrocytes	https://cells.ucsc.edu/?ds=macaque-brain-aging+astrocytes	472984	nonnegative
+aging_basket-cells	UCSC Cell Browser	macaque-brain-aging/basket-cells	https://cells.ucsc.edu/?ds=macaque-brain-aging+basket-cells	74152	nonnegative
+aging_cerebellar	UCSC Cell Browser	macaque-brain-aging/cerebellar	https://cells.ucsc.edu/?ds=macaque-brain-aging+cerebellar	736684	nonnegative
+aging_ependymal	UCSC Cell Browser	macaque-brain-aging/ependymal	https://cells.ucsc.edu/?ds=macaque-brain-aging+ependymal	26203	nonnegative
+aging_gabaergic	UCSC Cell Browser	macaque-brain-aging/gabaergic	https://cells.ucsc.edu/?ds=macaque-brain-aging+gabaergic	544142	nonnegative
+aging_glutamergic	UCSC Cell Browser	macaque-brain-aging/glutamergic	https://cells.ucsc.edu/?ds=macaque-brain-aging+glutamergic	1486012	nonnegative
+aging_medium-spiny	UCSC Cell Browser	macaque-brain-aging/medium-spiny	https://cells.ucsc.edu/?ds=macaque-brain-aging+medium-spiny	161343	nonnegative
+aging_microglia	UCSC Cell Browser	macaque-brain-aging/microglia	https://cells.ucsc.edu/?ds=macaque-brain-aging+microglia	183923	nonnegative
+aging_midbrain	UCSC Cell Browser	macaque-brain-aging/midbrain	https://cells.ucsc.edu/?ds=macaque-brain-aging+midbrain	90755	nonnegative
+aging_opc-olig-subset	UCSC Cell Browser	macaque-brain-aging/opc-olig-subset	https://cells.ucsc.edu/?ds=macaque-brain-aging+opc-olig-subset	1247585	nonnegative
+aging_vascular	UCSC Cell Browser	macaque-brain-aging/vascular	https://cells.ucsc.edu/?ds=macaque-brain-aging+vascular	278827	nonnegative
+EAE	UCSC Cell Browser	marmoset-eae-ms/all	https://cells.ucsc.edu/?ds=marmoset-eae-ms+all	595472	nonnegative
+ACC	UCSC Cell Browser	primate-brain-regions/acc	https://cells.ucsc.edu/?ds=primate-brain-regions+acc	18619	signed
+LGN	UCSC Cell Browser	allen-celltypes/comparative-thalmus/macaque-lgn	https://cells.ucsc.edu/?ds=allen-celltypes+comparative-thalmus+macaque-lgn	1092	nonnegative
+PFC_macaque	CELLxGENE	fc6ef080-9e5f-4aea-b9c4-a45a208bd288	https://cellxgene.cziscience.com/e/fc6ef080-9e5f-4aea-b9c4-a45a208bd288.cxg/	131032	Explorer X
+PFC_marmoset	CELLxGENE	85128368-027a-4681-8abc-b1f6bd31a33b	https://cellxgene.cziscience.com/e/85128368-027a-4681-8abc-b1f6bd31a33b.cxg/	149467	Explorer X
+PFC_human	CELLxGENE	3c361813-5d5e-4868-bfe5-e7591e7b5381	https://cellxgene.cziscience.com/e/3c361813-5d5e-4868-bfe5-e7591e7b5381.cxg/	172120	Explorer X
+PFC_chimpanzee	CELLxGENE	070b36c0-773a-45d7-ac44-92f690aee9ca	https://cellxgene.cziscience.com/e/070b36c0-773a-45d7-ac44-92f690aee9ca.cxg/	158099	Explorer X
+lemur_axis	CELLxGENE	62ec8c21-1bbc-480a-b3b6-efb69ffefb84	https://cellxgene.cziscience.com/e/62ec8c21-1bbc-480a-b3b6-efb69ffefb84.cxg/	2526	filtered counts
+lemur_brain	CELLxGENE	4b8b5fbd-a24e-4d34-864d-16dfd4650d20	https://cellxgene.cziscience.com/e/4b8b5fbd-a24e-4d34-864d-16dfd4650d20.cxg/	5944	filtered counts
+amygdala_rat	CELLxGENE	0c8e4dd1-c592-4e60-8800-a658494537e5	https://cellxgene.cziscience.com/e/0c8e4dd1-c592-4e60-8800-a658494537e5.cxg/	163003	Explorer X
+M1	GEO	GSE229169	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229169	157424	RNA matrices and library metadata
+Multiome	GEO	GSE303115	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303115	43925	Cortical counts and peak matrix for four resolved taxa
+Sheep	GEO	GSE333863	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333863	3030	One animal, two preparations
+Prefrontal ATAC	GEO	GSE130871	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE130871	NA	Four species, 16 samples
+Bulk ATAC	GEO	GSE303187	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303187	NA	Horse and cattle NeuN-positive peaks
+Fetal cortical contacts	GEO	GSE163177	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE163177	NA	Rhesus cortical plate and germinal zone
+PFC loops	GEO	GSE213693	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213693	NA	Human only, custom rhesus assembly excluded
+Human loops	GEO	GSE229816	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229816	NA	Wernicke tissue, NeuN+ and NeuN−
+Cerebellar loops	GEO	GSE138822	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138822	NA	Mouse control and Chd4 conditional knockout
+Stroke loops	GEO	GSE294767	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE294767	NA	Mouse sham and MCAO 6 h
+M1 aggregate tracks	CATlas	humanneo	https://www.catlas.org/data/catlas/humanneo/	NA	RNA, ATAC and methyl-3C
+M1 aggregate tracks	CATlas	macaqueneo	https://www.catlas.org/data/catlas/macaqueneo/	NA	RNA, ATAC and methyl-3C
+M1 aggregate tracks	CATlas	marmosetneo	https://www.catlas.org/data/catlas/marmosetneo/	NA	RNA, ATAC and methyl-3C
+M1 aggregate tracks	CATlas	mouseneo	https://www.catlas.org/data/catlas/mouseneo/	NA	RNA, ATAC and methyl-3C

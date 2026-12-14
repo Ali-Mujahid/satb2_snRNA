@@ -1,0 +1,5 @@
+code	species	title	link	value_scale	rows	mapped	doi
+CX000	Mouse	5XFAD Mouse Hypothalamus snRNAseq Atlas	https://cellxgene.cziscience.com/e/1a28ff18-785d-47a1-8dea-1176e9ae7728.cxg/	viewer X • noninteger	1169391	1169391	10.64898/2026.11.24.768969
+CX327	Mouse	HypoMap – a unified single cell gene expression atlas of the murine hypothalamus	https://cellxgene.cziscience.com/e/dbb4e1ed-d820-4e83-981f-88ef7eb55a35.cxg/	viewer X • noninteger	363504	363504	10.1038/s42255-022-00657-y
+CX426	Human	Dissection: Pons (Pn) - Pontine reticular formation (PnRF) - parabrachial nuclei - PB	https://cellxgene.cziscience.com/e/f3565fda-499a-4d20-bd92-563c09954c42.cxg/	UMI	24155	24155	10.1126/science.add7046
+U-PsychAD	Human	Coordinated cellular responses track cognitive outcomes in Alzheimer’s disease	https://cells.ucsc.edu/psychad-snmultiome/rna/	UCSC • source scale	1723575	1723575	NA

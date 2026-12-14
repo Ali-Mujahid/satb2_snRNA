@@ -1,0 +1,7 @@
+cell	restriction	n	rho	rho_two	median_two
+cerebellar	all	49	-0.70993418	-0.29377637	0.01056022
+cerebellar	without SLC17A7 or SLC17A6	49	-0.6915659	-0.26561639	0.0096595025
+ependymal	all	43	0.51196859	0.36056687	6.0836502
+ependymal	without SLC17A7 or SLC17A6	40	0.40416549	0.33768462	5.3449791
+opc-olig-subset	all	54	0.42739246	0.078465048	0.3859772
+opc-olig-subset	without SLC17A7 or SLC17A6	54	0.5573408	0.20513167	0.29261297

@@ -1,0 +1,812 @@
+view	species	cell	n	SATB2_pct	context_assembly	reference_TE_pct	same_barcode_ATAC	matched_methyl3C	repeat_specific_RNA	M1_class_map	TAD_in_same_cell
+develop	human	Ctx_IT	171513	53.700303	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC	69309	1.0157411	hg38	18.93223372	False	False	False	False	False
+develop	human	MGE-Ctx_GABA	42635	0.60748212	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_PEv	30094	0.48182362	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_IPC-Ctx	29990	1.7439146	hg38	18.93223372	False	False	False	False	False
+develop	human	Astro	21531	2.5265896	hg38	18.93223372	False	False	False	False	False
+develop	human	CGE_GABA	32947	0.6950557	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_RG-TEd	21972	1.2379392	hg38	18.93223372	False	False	False	False	False
+develop	human	DMR_Glut	19685	0.48260097	hg38	18.93223372	False	False	False	False	False
+develop	human	Progen_OPC	11949	2.3265545	hg38	18.93223372	False	False	False	False	False
+develop	human	Ctx_DL	23650	31.585624	hg38	18.93223372	False	False	False	False	False
+develop	human	LGE_MSN	12022	0.10813509	hg38	18.93223372	False	False	False	False	False
+develop	human	Progen_Astro-OPC	11721	2.380343	hg38	18.93223372	False	False	False	False	False
+develop	human	Mesenchyme	20282	6.6216349	hg38	18.93223372	False	False	False	False	False
+develop	human	Ctx_Allo	9109	7.9042705	hg38	18.93223372	False	False	False	False	False
+develop	human	MEd_Glut	10448	0.37327718	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_RL-Cb	13403	3.1187048	hg38	18.93223372	False	False	False	False	False
+develop	human	Astro-TE	15487	1.7563117	hg38	18.93223372	False	False	False	False	False
+develop	human	Progen_Astro-TE	11487	2.0893184	hg38	18.93223372	False	False	False	False	False
+develop	human	DMR_GABA	7252	0.96525097	hg38	18.93223372	False	False	False	False	False
+develop	human	Progen_Astro-Ependy	6778	1.5196223	hg38	18.93223372	False	False	False	False	False
+develop	human	Ependy	1486	1.884253	hg38	18.93223372	False	False	False	False	False
+develop	human	MG	9980	0.49098196	hg38	18.93223372	False	False	False	False	False
+develop	human	RL_Granule	10499	6.9816173	hg38	18.93223372	False	False	False	False	False
+develop	human	Endo	3598	3.5019455	hg38	18.93223372	False	False	False	False	False
+develop	human	RL_Glut	8479	0.74301215	hg38	18.93223372	False	False	False	False	False
+develop	human	Astro-Bergmann	5955	0.82283795	hg38	18.93223372	False	False	False	False	False
+develop	human	VLMC	3520	2.6420455	hg38	18.93223372	False	False	False	False	False
+develop	human	LGEd-eMSN	6558	0.70143336	hg38	18.93223372	False	False	False	False	False
+develop	human	RL_UBC	7373	0.461142	hg38	18.93223372	False	False	False	False	False
+develop	human	Peri	6396	0.90681676	hg38	18.93223372	False	False	False	False	False
+develop	human	LGEd_GABA	5575	0.50224215	hg38	18.93223372	False	False	False	False	False
+develop	human	Hypo_GABA	3595	1.2239221	hg38	18.93223372	False	False	False	False	False
+develop	human	ME_GABA	4962	0.24183797	hg38	18.93223372	False	False	False	False	False
+develop	human	RE_Gly-GABA	6171	1.1181332	hg38	18.93223372	False	False	False	False	False
+develop	human	Choroid_Mes	1752	0.97031963	hg38	18.93223372	False	False	False	False	False
+develop	human	Cb-Prk_GABA	4526	0.088378259	hg38	18.93223372	False	False	False	False	False
+develop	human	Oligo	2229	2.3328847	hg38	18.93223372	False	False	False	False	False
+develop	human	Choroid_Epi	322	6.2111801	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_Hem	2199	1.5006821	hg38	18.93223372	False	False	False	False	False
+develop	human	Progen_Tany	3416	1.8442623	hg38	18.93223372	False	False	False	False	False
+develop	human	MGE-Str_GABA	1223	0.081766149	hg38	18.93223372	False	False	False	False	False
+develop	human	ABC	2123	1.7899199	hg38	18.93223372	False	False	False	False	False
+develop	human	RE_GABA-Sero	2121	1.1786893	hg38	18.93223372	False	False	False	False	False
+develop	human	Thal_Glut	3076	0.35760728	hg38	18.93223372	False	False	False	False	False
+develop	human	Astro_Rx	3128	2.9411765	hg38	18.93223372	False	False	False	False	False
+develop	human	Angioblast	981	1.4271152	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_RE_Gly-GABA	1998	2.1021021	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_RL-UBC	2239	1.8311746	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_dDMR	2577	0.89251067	hg38	18.93223372	False	False	False	False	False
+develop	human	Hypo-Arcu_Glut	1093	1.4638609	hg38	18.93223372	False	False	False	False	False
+develop	human	Immune	1099	0.18198362	hg38	18.93223372	False	False	False	False	False
+develop	human	Ctx_L5ET	1625	46.092308	hg38	18.93223372	False	False	False	False	False
+develop	human	MGE-TEv_GABA-Chol	518	0	hg38	18.93223372	False	False	False	False	False
+develop	human	ZI_GABA	493	1.0141988	hg38	18.93223372	False	False	False	False	False
+develop	human	TEv_Glut	265	0.37735849	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_Isth	374	1.3368984	hg38	18.93223372	False	False	False	False	False
+develop	human	SMC	1740	0.17241379	hg38	18.93223372	False	False	False	False	False
+develop	human	Progen_FP	1124	2.6690391	hg38	18.93223372	False	False	False	False	False
+develop	human	Hypo-SPV_Glut	254	2.7559055	hg38	18.93223372	False	False	False	False	False
+develop	human	ME_Dopa	147	1.3605442	hg38	18.93223372	False	False	False	False	False
+develop	human	Ctx_CR	393	7.1246819	hg38	18.93223372	False	False	False	False	False
+develop	human	Schwann	511	11.545988	hg38	18.93223372	False	False	False	False	False
+develop	human	NPC_RPC	1073	1.6775396	hg38	18.93223372	False	False	False	False	False
+develop	human	Sept_GABA	483	3.7267081	hg38	18.93223372	False	False	False	False	False
+develop	human	Hypo-Mamm_Glut	114	0	hg38	18.93223372	False	False	False	False	False
+develop	human	L-Q	402	0.49751244	hg38	18.93223372	False	False	False	False	False
+develop	human	RE-My_GABA	56	1.7857143	hg38	18.93223372	False	False	False	False	False
+develop	human	Progen_Astro-Bergmann	737	1.2211669	hg38	18.93223372	False	False	False	False	False
+develop	human	Hypo-PH_Glut	995	0.20100503	hg38	18.93223372	False	False	False	False	False
+develop	human	Hypo-M_Glut	53	0	hg38	18.93223372	False	False	False	False	False
+develop	human	ME-RE_Motor_Chol	790	1.0126582	hg38	18.93223372	False	False	False	False	False
+develop	human	MGE-LP_GABA	468	3.2051282	hg38	18.93223372	False	False	False	False	False
+develop	human	RE-PnRN_Glut	172	1.1627907	hg38	18.93223372	False	False	False	False	False
+develop	human	ME-Tg_Sns	246	3.2520325	hg38	18.93223372	False	False	False	False	False
+develop	human	Hypendy	67	0	hg38	18.93223372	False	False	False	False	False
+develop	macaque	Ctx_IT	140552	61.016563	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC	19584	2.369281	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	MGE-Ctx_GABA	34747	1.2806861	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_PEv	39474	0.47879617	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_IPC-Ctx	26883	3.9244132	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Astro	44618	1.7504146	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	CGE_GABA	25918	1.9060113	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_RG-TEd	24530	1.8059519	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	DMR_Glut	5079	1.614491	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Progen_OPC	33864	2.1970234	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Ctx_DL	14876	23.803442	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	LGE_MSN	15092	0.31142327	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Progen_Astro-OPC	22790	2.1149627	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Mesenchyme	408	1.7156863	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Ctx_Allo	8221	6.3374285	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	MEd_Glut	2202	1.3169846	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_RL-Cb	10929	6.2402782	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Astro-TE	10836	1.2366187	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Progen_Astro-TE	11138	2.4869815	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	DMR_GABA	5467	1.0243278	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Progen_Astro-Ependy	14559	1.8682602	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Ependy	19918	4.7293905	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	MG	9113	14.287282	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	RL_Granule	9010	13.462819	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Endo	10538	4.1753653	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	RL_Glut	5823	0.73845097	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Astro-Bergmann	9886	2.2455998	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	VLMC	4953	8.1566727	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	LGEd-eMSN	6244	0.24023062	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	RL_UBC	3897	3.1049525	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Peri	6178	1.1168663	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	LGEd_GABA	4679	0.25646506	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Hypo_GABA	2347	1.6190882	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	ME_GABA	764	0.65445026	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	RE_Gly-GABA	3103	0.77344505	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Choroid_Mes	3359	1.4885383	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Cb-Prk_GABA	3099	0.38722168	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Oligo	6253	1.9830481	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Choroid_Epi	6336	1.7992424	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_Hem	2957	4.4301657	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Progen_Tany	571	3.3274956	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	MGE-Str_GABA	4436	0.27051398	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	ABC	3078	4.1260559	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	RE_GABA-Sero	1234	1.9448947	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Thal_Glut	492	1.4227642	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Astro_Rx	1130	1.9469027	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Angioblast	1213	1.071723	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_RE_Gly-GABA	1001	1.8981019	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_RL-UBC	867	4.1522491	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_dDMR	585	3.0769231	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Hypo-Arcu_Glut	633	3.7914692	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Immune	579	0.17271157	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Ctx_L5ET	304	60.197368	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	MGE-TEv_GABA-Chol	632	0.79113924	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	ZI_GABA	388	0.77319588	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	TEv_Glut	1103	0.36264733	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_Isth	22	0	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	SMC	829	2.5331725	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Progen_FP	326	4.2944785	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Hypo-SPV_Glut	131	0.76335878	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	ME_Dopa	219	0.91324201	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Ctx_CR	253	9.0909091	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Schwann	1782	14.253648	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	NPC_RPC	134	2.238806	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Sept_GABA	209	5.7416268	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Hypo-Mamm_Glut	72	0	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	L-Q	548	1.2773723	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	RE-My_GABA	302	1.3245033	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Progen_Astro-Bergmann	186	3.7634409	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Hypo-PH_Glut	6	0	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Hypo-M_Glut	431	0.69605568	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	ME-RE_Motor_Chol	21	0	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	MGE-LP_GABA	334	1.1976048	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	RE-PnRN_Glut	93	1.0752688	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	ME-Tg_Sns	22	0	rheMac10	20.08565873	False	False	False	False	False
+develop	macaque	Hypendy	247	0.8097166	rheMac10	20.08565873	False	False	False	False	False
+develop	mouse	Ctx_IT	77711	43.877958	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC	51319	1.4770358	mm10	13.03176069	False	False	False	False	False
+develop	mouse	MGE-Ctx_GABA	21507	0.40451946	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_PEv	19363	0.98125291	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_IPC-Ctx	21494	2.9217456	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Astro	6217	0.28952871	mm10	13.03176069	False	False	False	False	False
+develop	mouse	CGE_GABA	8060	0.58312655	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_RG-TEd	16089	1.0939151	mm10	13.03176069	False	False	False	False	False
+develop	mouse	DMR_Glut	29699	0.49833328	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Progen_OPC	4044	1.2363996	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Ctx_DL	10426	13.84999	mm10	13.03176069	False	False	False	False	False
+develop	mouse	LGE_MSN	13773	0.45741668	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Progen_Astro-OPC	3786	0.73956683	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Mesenchyme	11899	2.2522901	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Ctx_Allo	13146	8.2686749	mm10	13.03176069	False	False	False	False	False
+develop	mouse	MEd_Glut	17748	0.19157088	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_RL-Cb	3524	1.5607264	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Astro-TE	1428	0.56022409	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Progen_Astro-TE	3517	0.25589991	mm10	13.03176069	False	False	False	False	False
+develop	mouse	DMR_GABA	13383	0.30635881	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Progen_Astro-Ependy	3700	0.2972973	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Ependy	1113	0.26954178	mm10	13.03176069	False	False	False	False	False
+develop	mouse	MG	2669	0.26227051	mm10	13.03176069	False	False	False	False	False
+develop	mouse	RL_Granule	2238	3.4405719	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Endo	5705	0.47326906	mm10	13.03176069	False	False	False	False	False
+develop	mouse	RL_Glut	4109	1.3141884	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Astro-Bergmann	1825	0.21917808	mm10	13.03176069	False	False	False	False	False
+develop	mouse	VLMC	8344	0.65915628	mm10	13.03176069	False	False	False	False	False
+develop	mouse	LGEd-eMSN	3187	0.50203954	mm10	13.03176069	False	False	False	False	False
+develop	mouse	RL_UBC	3950	0.65822785	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Peri	2177	0.32154341	mm10	13.03176069	False	False	False	False	False
+develop	mouse	LGEd_GABA	3309	0.60441221	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Hypo_GABA	7182	0.79365079	mm10	13.03176069	False	False	False	False	False
+develop	mouse	ME_GABA	7276	0.082462892	mm10	13.03176069	False	False	False	False	False
+develop	mouse	RE_Gly-GABA	2541	1.5741834	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Choroid_Mes	6018	0.6148222	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Cb-Prk_GABA	1603	0.56144729	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Oligo	553	0.18083183	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Choroid_Epi	2055	0.486618	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_Hem	2228	0.98743268	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Progen_Tany	3093	0.93760103	mm10	13.03176069	False	False	False	False	False
+develop	mouse	MGE-Str_GABA	1164	0.085910653	mm10	13.03176069	False	False	False	False	False
+develop	mouse	ABC	1037	0.96432015	mm10	13.03176069	False	False	False	False	False
+develop	mouse	RE_GABA-Sero	2575	0.62135922	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Thal_Glut	1514	0.26420079	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Astro_Rx	711	0	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Angioblast	2682	0.37285608	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_RE_Gly-GABA	1846	0.97508126	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_RL-UBC	1643	1.4607425	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_dDMR	1272	1.1006289	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Hypo-Arcu_Glut	2461	4.9979683	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Immune	2162	0.13876041	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Ctx_L5ET	1893	33.914422	mm10	13.03176069	False	False	False	False	False
+develop	mouse	MGE-TEv_GABA-Chol	2524	0.19809826	mm10	13.03176069	False	False	False	False	False
+develop	mouse	ZI_GABA	2680	0.29850746	mm10	13.03176069	False	False	False	False	False
+develop	mouse	TEv_Glut	2132	0.18761726	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_Isth	3025	1.6859504	mm10	13.03176069	False	False	False	False	False
+develop	mouse	SMC	549	0	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Progen_FP	1496	1.4705882	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Hypo-SPV_Glut	2305	0.30368764	mm10	13.03176069	False	False	False	False	False
+develop	mouse	ME_Dopa	2060	0	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Ctx_CR	1748	1.8878719	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Schwann	23	0	mm10	13.03176069	False	False	False	False	False
+develop	mouse	NPC_RPC	1035	1.1594203	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Sept_GABA	1329	2.5583145	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Hypo-Mamm_Glut	1823	0.054854635	mm10	13.03176069	False	False	False	False	False
+develop	mouse	L-Q	982	0.40733198	mm10	13.03176069	False	False	False	False	False
+develop	mouse	RE-My_GABA	1323	0.37792895	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Progen_Astro-Bergmann	707	0.28288543	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Hypo-PH_Glut	554	0.18050542	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Hypo-M_Glut	823	0	mm10	13.03176069	False	False	False	False	False
+develop	mouse	ME-RE_Motor_Chol	414	1.4492754	mm10	13.03176069	False	False	False	False	False
+develop	mouse	MGE-LP_GABA	291	0	mm10	13.03176069	False	False	False	False	False
+develop	mouse	RE-PnRN_Glut	826	0.12106538	mm10	13.03176069	False	False	False	False	False
+develop	mouse	ME-Tg_Sns	515	0.19417476	mm10	13.03176069	False	False	False	False	False
+develop	mouse	Hypendy	385	0.51948052	mm10	13.03176069	False	False	False	False	False
+SVZ	pig-tailed-macaque	MG1	6635	2.9540317	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	OPC	5069	1.7557704	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	CGE	2433	0.90423346	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	AST2	2188	3.7934186	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	COP1	1960	2.5	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	oRG-G	1873	7.5280299	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	EC	1850	1.027027	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	OL1	1802	4.6614872	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	Ep	1555	7.7170418	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	AST1	1472	3.4646739	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	pre-OPC	1398	1.2160229	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	UP/I	1317	0.91116173	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	AST0	754	0.26525199	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	ExN	667	50.224888	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	PC	663	3.3182504	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	MG0	657	0.60882801	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	MPC	631	2.8526149	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	OL2	612	0.81699346	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	MGE	530	0.75471698	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	ImmN	449	3.1180401	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	AST+	323	1.2383901	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	IPC	278	15.107914	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	MGE-IN	168	1.1904762	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	FIB	165	1.2121212	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	BAM	141	0.70921986	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	COP2	133	0.7518797	NA	NA	False	False	False	False	False
+SVZ	pig-tailed-macaque	ChP	113	3.539823	NA	NA	False	False	False	False	False
+striatum	bat	MOL	27135	0.018426387	NA	NA	False	False	False	False	False
+striatum	bat	D1 SPN	28723	0.47000661	NA	NA	False	False	False	False	False
+striatum	bat	D2 SPN	25939	0.34311269	NA	NA	False	False	False	False	False
+striatum	bat	Astrocyte	9245	0.24878313	NA	NA	False	False	False	False	False
+striatum	bat	Microglia	4945	0.080889788	NA	NA	False	False	False	False	False
+striatum	bat	OPC	2511	0.11947431	NA	NA	False	False	False	False	False
+striatum	bat	Interneuron	4785	0.39707419	NA	NA	False	False	False	False	False
+striatum	bat	eSPN	820	0	NA	NA	False	False	False	False	False
+striatum	chimpanzee	MOL	76039	6.8188693	panTro5	19.73008509	False	False	False	False	False
+striatum	chimpanzee	D1 SPN	7798	2.4878174	panTro5	19.73008509	False	False	False	False	False
+striatum	chimpanzee	D2 SPN	9522	2.9195547	panTro5	19.73008509	False	False	False	False	False
+striatum	chimpanzee	Astrocyte	8944	5.0201252	panTro5	19.73008509	False	False	False	False	False
+striatum	chimpanzee	Microglia	7696	3.2484407	panTro5	19.73008509	False	False	False	False	False
+striatum	chimpanzee	OPC	3755	2.5832224	panTro5	19.73008509	False	False	False	False	False
+striatum	chimpanzee	Interneuron	2592	1.6589506	panTro5	19.73008509	False	False	False	False	False
+striatum	chimpanzee	eSPN	993	1.8126888	panTro5	19.73008509	False	False	False	False	False
+striatum	ferret	MOL	4384	0	NA	NA	False	False	False	False	False
+striatum	ferret	D1 SPN	5903	0.220227	NA	NA	False	False	False	False	False
+striatum	ferret	D2 SPN	4737	0.12666244	NA	NA	False	False	False	False	False
+striatum	ferret	Astrocyte	1605	0.12461059	NA	NA	False	False	False	False	False
+striatum	ferret	Microglia	1898	0.10537408	NA	NA	False	False	False	False	False
+striatum	ferret	OPC	778	0.38560411	NA	NA	False	False	False	False	False
+striatum	ferret	Interneuron	802	0.12468828	NA	NA	False	False	False	False	False
+striatum	ferret	eSPN	524	0.38167939	NA	NA	False	False	False	False	False
+striatum	human	MOL	77672	7.7865898	hg38	18.93223372	False	False	False	False	False
+striatum	human	D1 SPN	10488	2.4122807	hg38	18.93223372	False	False	False	False	False
+striatum	human	D2 SPN	10834	1.559904	hg38	18.93223372	False	False	False	False	False
+striatum	human	Astrocyte	7040	7.9119318	hg38	18.93223372	False	False	False	False	False
+striatum	human	Microglia	8559	4.7785956	hg38	18.93223372	False	False	False	False	False
+striatum	human	OPC	4757	1.0721043	hg38	18.93223372	False	False	False	False	False
+striatum	human	Interneuron	2304	3.2118056	hg38	18.93223372	False	False	False	False	False
+striatum	human	eSPN	1269	2.679275	hg38	18.93223372	False	False	False	False	False
+striatum	macaque	MOL	49479	1.4248469	rheMac10	20.08565873	False	False	False	False	False
+striatum	macaque	D1 SPN	17520	1.2557078	rheMac10	20.08565873	False	False	False	False	False
+striatum	macaque	D2 SPN	19778	1.2994236	rheMac10	20.08565873	False	False	False	False	False
+striatum	macaque	Astrocyte	13372	1.5854023	rheMac10	20.08565873	False	False	False	False	False
+striatum	macaque	Microglia	4410	0.52154195	rheMac10	20.08565873	False	False	False	False	False
+striatum	macaque	OPC	4420	0.31674208	rheMac10	20.08565873	False	False	False	False	False
+striatum	macaque	Interneuron	4383	0.91261693	rheMac10	20.08565873	False	False	False	False	False
+striatum	macaque	eSPN	2254	1.4640639	rheMac10	20.08565873	False	False	False	False	False
+striatum	marmoset	MOL	21826	3.6057913	calJac4	32.01879949	False	False	False	False	False
+striatum	marmoset	D1 SPN	20140	2.6216485	calJac4	32.01879949	False	False	False	False	False
+striatum	marmoset	D2 SPN	19278	3.0397344	calJac4	32.01879949	False	False	False	False	False
+striatum	marmoset	Astrocyte	13503	3.199289	calJac4	32.01879949	False	False	False	False	False
+striatum	marmoset	Microglia	3099	0.96805421	calJac4	32.01879949	False	False	False	False	False
+striatum	marmoset	OPC	3420	0.61403509	calJac4	32.01879949	False	False	False	False	False
+striatum	marmoset	Interneuron	2845	0.91388401	calJac4	32.01879949	False	False	False	False	False
+striatum	marmoset	eSPN	1738	2.301496	calJac4	32.01879949	False	False	False	False	False
+striatum	mouse	MOL	4691	0	mm10	13.03176069	False	False	False	False	False
+striatum	mouse	D1 SPN	22907	0.013096433	mm10	13.03176069	False	False	False	False	False
+striatum	mouse	D2 SPN	19884	0.010058338	mm10	13.03176069	False	False	False	False	False
+striatum	mouse	Astrocyte	5759	0	mm10	13.03176069	False	False	False	False	False
+striatum	mouse	Microglia	2784	0	mm10	13.03176069	False	False	False	False	False
+striatum	mouse	OPC	889	0	mm10	13.03176069	False	False	False	False	False
+striatum	mouse	Interneuron	2077	0	mm10	13.03176069	False	False	False	False	False
+striatum	mouse	eSPN	1411	0.14174344	mm10	13.03176069	False	False	False	False	False
+lineage	ferret	Progenitor	1029	16.034985	NA	NA	False	False	False	False	False
+lineage	ferret	LGE_FOXP1/PENK	1183	14.792899	NA	NA	False	False	False	False	False
+lineage	ferret	LGE_MEIS2/PAX6	880	8.5227273	NA	NA	False	False	False	False	False
+lineage	ferret	MGE_CRABP1/MAF	1142	28.371278	NA	NA	False	False	False	False	False
+lineage	ferret	MGE_LHX6/MAF	851	9.0481786	NA	NA	False	False	False	False	False
+lineage	ferret	CGE_NR2F2/PROX1	924	9.7402597	NA	NA	False	False	False	False	False
+lineage	ferret	LGE_FOXP2/TSHZ1	1007	14.597815	NA	NA	False	False	False	False	False
+lineage	ferret	LGE_FOXP1/ISL1	968	8.161157	NA	NA	False	False	False	False	False
+lineage	ferret	LGE_FOXP1/ISL1/NPY1R	709	3.5260931	NA	NA	False	False	False	False	False
+lineage	ferret	MGE_LHX6/NPY	675	24.444444	NA	NA	False	False	False	False	False
+lineage	ferret	MGE_CRABP1/TAC3	119	24.369748	NA	NA	False	False	False	False	False
+lineage	ferret	RMTW_ZIC1/RELN	43	37.209302	NA	NA	False	False	False	False	False
+lineage	macaque	Progenitor	3602	1.1937812	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	LGE_FOXP1/PENK	1062	0.84745763	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	LGE_MEIS2/PAX6	2454	0.36674817	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	MGE_CRABP1/MAF	1679	4.1691483	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	MGE_LHX6/MAF	1226	0.89722675	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	CGE_NR2F2/PROX1	1259	3.3359809	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	LGE_FOXP2/TSHZ1	727	0.55020633	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	LGE_FOXP1/ISL1	832	1.8028846	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	LGE_FOXP1/ISL1/NPY1R	489	1.8404908	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	MGE_LHX6/NPY	580	5.862069	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	MGE_CRABP1/TAC3	292	1.0273973	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	RMTW_ZIC1/RELN	747	8.8353414	rheMac10	20.08565873	False	False	False	False	False
+lineage	macaque	VMF_CRABP1/LHX8	22	0	rheMac10	20.08565873	False	False	False	False	False
+lineage	mouse	Progenitor	967	8.6866598	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	LGE_FOXP1/PENK	1081	0.18501388	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	LGE_MEIS2/PAX6	452	6.6371681	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	MGE_CRABP1/MAF	1199	0.50041701	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	MGE_LHX6/MAF	1149	0.69625762	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	CGE_NR2F2/PROX1	422	1.8957346	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	LGE_FOXP2/TSHZ1	615	1.6260163	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	LGE_FOXP1/ISL1	332	1.8072289	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	LGE_FOXP1/ISL1/NPY1R	644	0.77639752	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	MGE_LHX6/NPY	753	0.39840637	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	MGE_CRABP1/TAC3	846	0.70921986	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	RMTW_ZIC1/RELN	30	3.3333333	mm10	13.03176069	False	False	False	False	False
+lineage	mouse	VMF_CRABP1/LHX8	2	0	mm10	13.03176069	False	False	False	False	False
+lineage	opossum	Progenitor	1117	7.0725157	NA	NA	False	False	False	False	False
+lineage	opossum	LGE_FOXP1/PENK	1167	1.1139674	NA	NA	False	False	False	False	False
+lineage	opossum	LGE_MEIS2/PAX6	1355	3.9852399	NA	NA	False	False	False	False	False
+lineage	opossum	MGE_CRABP1/MAF	709	7.8984485	NA	NA	False	False	False	False	False
+lineage	opossum	MGE_LHX6/MAF	600	5.1666667	NA	NA	False	False	False	False	False
+lineage	opossum	CGE_NR2F2/PROX1	496	9.4758065	NA	NA	False	False	False	False	False
+lineage	opossum	LGE_FOXP2/TSHZ1	812	2.4630542	NA	NA	False	False	False	False	False
+lineage	opossum	LGE_FOXP1/ISL1	468	3.8461538	NA	NA	False	False	False	False	False
+lineage	opossum	LGE_FOXP1/ISL1/NPY1R	517	1.934236	NA	NA	False	False	False	False	False
+lineage	opossum	MGE_LHX6/NPY	352	9.9431818	NA	NA	False	False	False	False	False
+lineage	opossum	MGE_CRABP1/TAC3	103	7.7669903	NA	NA	False	False	False	False	False
+lineage	opossum	RMTW_ZIC1/RELN	61	31.147541	NA	NA	False	False	False	False	False
+lineage	pig	Progenitor	917	2.3991276	NA	NA	False	False	False	False	False
+lineage	pig	LGE_FOXP1/PENK	858	3.2634033	NA	NA	False	False	False	False	False
+lineage	pig	LGE_MEIS2/PAX6	1125	0.53333333	NA	NA	False	False	False	False	False
+lineage	pig	MGE_CRABP1/MAF	1292	5.495356	NA	NA	False	False	False	False	False
+lineage	pig	MGE_LHX6/MAF	887	0.33821871	NA	NA	False	False	False	False	False
+lineage	pig	CGE_NR2F2/PROX1	845	2.7218935	NA	NA	False	False	False	False	False
+lineage	pig	LGE_FOXP2/TSHZ1	947	1.3727561	NA	NA	False	False	False	False	False
+lineage	pig	LGE_FOXP1/ISL1	140	17.857143	NA	NA	False	False	False	False	False
+lineage	pig	LGE_FOXP1/ISL1/NPY1R	141	7.8014184	NA	NA	False	False	False	False	False
+lineage	pig	MGE_LHX6/NPY	424	4.009434	NA	NA	False	False	False	False	False
+lineage	pig	MGE_CRABP1/TAC3	318	2.5157233	NA	NA	False	False	False	False	False
+lineage	pig	RMTW_ZIC1/RELN	18	5.5555556	NA	NA	False	False	False	False	False
+lineage	rabbit	Progenitor	962	5.1975052	NA	NA	False	False	False	False	False
+lineage	rabbit	LGE_FOXP1/PENK	1589	7.8036501	NA	NA	False	False	False	False	False
+lineage	rabbit	LGE_MEIS2/PAX6	1214	2.1416804	NA	NA	False	False	False	False	False
+lineage	rabbit	MGE_CRABP1/MAF	566	8.8339223	NA	NA	False	False	False	False	False
+lineage	rabbit	MGE_LHX6/MAF	744	1.6129032	NA	NA	False	False	False	False	False
+lineage	rabbit	CGE_NR2F2/PROX1	842	8.9073634	NA	NA	False	False	False	False	False
+lineage	rabbit	LGE_FOXP2/TSHZ1	602	3.986711	NA	NA	False	False	False	False	False
+lineage	rabbit	LGE_FOXP1/ISL1	709	1.2693935	NA	NA	False	False	False	False	False
+lineage	rabbit	LGE_FOXP1/ISL1/NPY1R	706	3.8243626	NA	NA	False	False	False	False	False
+lineage	rabbit	MGE_LHX6/NPY	403	5.2109181	NA	NA	False	False	False	False	False
+lineage	rabbit	MGE_CRABP1/TAC3	47	14.893617	NA	NA	False	False	False	False	False
+lineage	rabbit	RMTW_ZIC1/RELN	11	18.181818	NA	NA	False	False	False	False	False
+lineage	rabbit	VMF_CRABP1/LHX8	1	0	NA	NA	False	False	False	False	False
+lineage	rat	Progenitor	1255	4.063745	NA	NA	False	False	False	False	False
+lineage	rat	LGE_FOXP1/PENK	1773	1.6920474	NA	NA	False	False	False	False	False
+lineage	rat	LGE_MEIS2/PAX6	820	0.97560976	NA	NA	False	False	False	False	False
+lineage	rat	MGE_CRABP1/MAF	693	2.7417027	NA	NA	False	False	False	False	False
+lineage	rat	MGE_LHX6/MAF	1143	0.34995626	NA	NA	False	False	False	False	False
+lineage	rat	CGE_NR2F2/PROX1	818	2.4449878	NA	NA	False	False	False	False	False
+lineage	rat	LGE_FOXP2/TSHZ1	750	1.0666667	NA	NA	False	False	False	False	False
+lineage	rat	LGE_FOXP1/ISL1	824	0.24271845	NA	NA	False	False	False	False	False
+lineage	rat	LGE_FOXP1/ISL1/NPY1R	957	0.52246604	NA	NA	False	False	False	False	False
+lineage	rat	MGE_LHX6/NPY	625	1.12	NA	NA	False	False	False	False	False
+lineage	rat	MGE_CRABP1/TAC3	108	0.92592593	NA	NA	False	False	False	False	False
+lineage	rat	RMTW_ZIC1/RELN	23	17.391304	NA	NA	False	False	False	False	False
+lineage	rat	VMF_CRABP1/LHX8	263	0.76045627	NA	NA	False	False	False	False	False
+lineage	sugarglider	Progenitor	1021	10.871694	NA	NA	False	False	False	False	False
+lineage	sugarglider	LGE_FOXP1/PENK	972	0.20576132	NA	NA	False	False	False	False	False
+lineage	sugarglider	LGE_MEIS2/PAX6	1030	0.67961165	NA	NA	False	False	False	False	False
+lineage	sugarglider	MGE_CRABP1/MAF	712	0.56179775	NA	NA	False	False	False	False	False
+lineage	sugarglider	MGE_LHX6/MAF	816	0.24509804	NA	NA	False	False	False	False	False
+lineage	sugarglider	CGE_NR2F2/PROX1	961	0.83246618	NA	NA	False	False	False	False	False
+lineage	sugarglider	LGE_FOXP2/TSHZ1	977	1.0235415	NA	NA	False	False	False	False	False
+lineage	sugarglider	LGE_FOXP1/ISL1	973	0.30832477	NA	NA	False	False	False	False	False
+lineage	sugarglider	LGE_FOXP1/ISL1/NPY1R	57	0	NA	NA	False	False	False	False	False
+lineage	sugarglider	MGE_LHX6/NPY	187	0	NA	NA	False	False	False	False	False
+lineage	sugarglider	MGE_CRABP1/TAC3	109	2.7522936	NA	NA	False	False	False	False	False
+lineage	sugarglider	RMTW_ZIC1/RELN	10	30	NA	NA	False	False	False	False	False
+lineage	sugarglider	VMF_CRABP1/LHX8	65	1.5384615	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	Progenitor	32571	15.581345	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	MGE_LHX6/MAF	18020	10.260821	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	CGE_NR2F2/PROX1	9407	14.234081	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	LGE_MEIS2/PAX6	7791	13.643948	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	LGE_FOXP2/TSHZ1	3686	12.940857	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	LGE_FOXP1/ISL1/NPY1R	2781	4.3869112	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	LGE_FOXP1/PENK	2461	19.5449	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	MGE_LHX6/NPY	2031	28.064993	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	MGE_CRABP1/TAC3	782	23.14578	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	LGE_FOXP1/ISL1	660	7.5757576	NA	NA	False	False	False	False	False
+lineage_ferret	ferret	VMF_ZIC1/ZIC2	88	6.8181818	NA	NA	False	False	False	False	False
+lineage_mouse	mouse	MGE_LHX6/MAF	51850	0.65959499	mm10	13.03176069	False	False	False	False	False
+lineage_mouse	mouse	Progenitor	5360	8.5634328	mm10	13.03176069	False	False	False	False	False
+lineage_mouse	mouse	MGE_LHX6/NPY	3683	0.57018735	mm10	13.03176069	False	False	False	False	False
+lineage_mouse	mouse	LGE_FOXP1/PENK	3244	0.21578298	mm10	13.03176069	False	False	False	False	False
+lineage_mouse	mouse	MGE_CRABP1/MAF	2438	0.24610336	mm10	13.03176069	False	False	False	False	False
+lineage_mouse	mouse	LGE_FOXP1/ISL1	1488	1.0080645	mm10	13.03176069	False	False	False	False	False
+lineage_mouse	mouse	MGE_CRABP1/TH	1450	0.48275862	mm10	13.03176069	False	False	False	False	False
+lineage_mouse	mouse	LGE_MEIS2/PAX6	980	4.0816327	mm10	13.03176069	False	False	False	False	False
+lineage_mouse	mouse	CGE_NR2F2/PROX1	512	2.5390625	mm10	13.03176069	False	False	False	False	False
+lineage_opposum	opossum	Progenitor	18616	7.880318	NA	NA	False	False	False	False	False
+lineage_opposum	opossum	CGE_NR2F2/PROX1	15232	8.1276261	NA	NA	False	False	False	False	False
+lineage_opposum	opossum	LGE_MEIS2/PAX6	12649	5.0913116	NA	NA	False	False	False	False	False
+lineage_opposum	opossum	LGE_FOXP1/ISL1	9755	2.3065095	NA	NA	False	False	False	False	False
+lineage_opposum	opossum	MGE_LHX6/MAF	8039	7.3641	NA	NA	False	False	False	False	False
+lineage_opposum	opossum	LGE_FOXP2/TSHZ1	6070	2.1416804	NA	NA	False	False	False	False	False
+lineage_opposum	opossum	LGE_FOXP1/PENK	2906	0.99793531	NA	NA	False	False	False	False	False
+lineage_opposum	opossum	MGE_CRABP1/MAF	757	5.4161162	NA	NA	False	False	False	False	False
+lineage_pig	pig	LGE_MEIS2/PAX6	19079	0.64468788	NA	NA	False	False	False	False	False
+lineage_pig	pig	MGE_LHX6/MAF	9888	6.927589	NA	NA	False	False	False	False	False
+lineage_pig	pig	Progenitor	8423	2.4456844	NA	NA	False	False	False	False	False
+lineage_pig	pig	CGE_NR2F2/PROX1	3901	3.6400923	NA	NA	False	False	False	False	False
+lineage_pig	pig	LGE_FOXP2/TSHZ1	2650	1.509434	NA	NA	False	False	False	False	False
+lineage_pig	pig	MGE_CRABP1/MAF	2483	0.80547725	NA	NA	False	False	False	False	False
+lineage_pig	pig	MGE_CRABP1/TAC3	1676	5.2505967	NA	NA	False	False	False	False	False
+lineage_pig	pig	LGE_FOXP1/PENK	912	3.7280702	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	MGE_LHX6/MAF	11199	5.0183052	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	Progenitor	7483	4.5436322	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	CGE_NR2F2/PROX1	5088	11.124214	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	LGE_FOXP2/TSHZ1	3734	4.5527584	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	LGE_MEIS2/PAX6	3442	2.8471819	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	LGE_FOXP1/ISL1	2352	2.1258503	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	LGE_FOXP1/PENK	1886	9.3319194	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	LGE_FOXP1/ISL1/NPY1R	611	4.2553191	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	MGE_CRABP1/MAF	558	3.4050179	NA	NA	False	False	False	False	False
+lineage_rabbit	rabbit	MGE_LHX6/NPY	227	3.9647577	NA	NA	False	False	False	False	False
+lineage_rat	rat	Progenitor	12716	3.1928279	NA	NA	False	False	False	False	False
+lineage_rat	rat	LGE_FOXP1/ISL1	6518	1.0279227	NA	NA	False	False	False	False	False
+lineage_rat	rat	MGE_LHX6/MAF	6014	0.78150981	NA	NA	False	False	False	False	False
+lineage_rat	rat	LGE_MEIS2/PAX6	2258	1.1071745	NA	NA	False	False	False	False	False
+lineage_rat	rat	CGE_NR2F2/PROX1	2121	2.5931165	NA	NA	False	False	False	False	False
+lineage_rat	rat	LGE_FOXP2/TSHZ1	1774	1.0146561	NA	NA	False	False	False	False	False
+lineage_rat	rat	LGE_FOXP1/ISL1/NPY1R	1413	0.49539986	NA	NA	False	False	False	False	False
+lineage_rat	rat	LGE_FOXP1/PENK	1057	2.0813623	NA	NA	False	False	False	False	False
+lineage_rat	rat	MGE_CRABP1/MAF	889	0.89988751	NA	NA	False	False	False	False	False
+lineage_rat	rat	VMF_CRABP1/LHX8	599	2.8380634	NA	NA	False	False	False	False	False
+lineage_rat	rat	MGE_LHX6/NPY	564	0.35460993	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	LGE_FOXP1/PENK	11767	0.27194697	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	LGE_FOXP1/ISL1	9177	0.28331699	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	MGE_LHX6/MAF	8267	0.55642918	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	LGE_MEIS2/PAX6	7990	1.5269086	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	Progenitor	6333	10.87952	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	LGE_FOXP2/TSHZ1	5931	0.43837464	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	CGE_NR2F2/PROX1	1873	0.96102509	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	MGE_CRABP1/MAF	720	0.41666667	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	MGE_CRABP1/TAC3	98	5.1020408	NA	NA	False	False	False	False	False
+lineage_sugarglider	sugarglider	VMF_CRABP1/LHX8	72	1.3888889	NA	NA	False	False	False	False	False
+signed_macaque	macaque	MGE_LHX6/MAF	26967	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	CGE_NR2F2/PROX1	20929	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	S-phase_MCM4/H43C	9451	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	Transition	7972	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	LGE_FOXP1/PENK	6926	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	LGE_FOXP1/ISL1	6253	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	G2-M_UBE2C/ASPM	5792	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	G1-phase_SLC1A3/ATP1A1	5137	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	LGE_MEIS2/PAX6	4793	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	MGE_LHX6/NPY	4077	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	VMF_ZIC1/ZIC2	3600	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	LGE_FOXP2/TSHZ1	3199	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	MGE_CRABP1/MAF	1554	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	MGE_CRABP1/TAC3	1490	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_macaque	macaque	RMTW_ZIC1/RELN	971	NA	rheMac10	20.08565873	False	False	False	False	False
+signed_mouse-dev	mouse	MGE_LHX6/MAF	19564	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	LGE_FOXP1/ISL1	8388	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	CGE_NR2F2/PROX1	6827	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	S-phase_MCM4/H43C	6743	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	LGE_FOXP1/PENK	6482	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	G2-M_UBE2C/ASPM	4085	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	Transition	3134	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	LGE-OB_MEIS2/PAX6	3023	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	LGE_MEIS2/PAX6	2501	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	VMF_CRABP1/LHX8	1966	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	MGE_LHX6/NPY	1945	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	VMF_NR2F2/LHX6	1869	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	VMF_TMEM163/OTP	1629	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	LGE_FOXP2/TSHZ1	1579	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	LGE_FOXP1/ISL1/NPY1R	1414	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	VMF_PEG10/DLK1	1323	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	VMF_LHX1/POU6F2	1204	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	LGE_MEIS2/PAX6/SCGN	959	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	MGE_CRABP1/MAF	741	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	RMTW_ZIC1/RELN	733	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-dev	mouse	VMF_ZIC1/ZIC2	695	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	MGE_LHX6/MAF	16391	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	S-phase_MCM4/H43C	9763	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Amy/Hypo_HAP1/PEG10	8889	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	LGE_FOXP1/ISL1	7889	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_LHX6/SST	6822	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	CGE_NR2F2/PROX1	6687	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_CCK/VIP	6476	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	LGE_FOXP1/PENK	5512	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	G2-M_UBE2C/ASPM	4986	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_LHX6/PVALB	4589	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	OB-GC_STXBP6/PENK	4292	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_PROX1/LAMP5	4184	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Str-dSPN_FOXP1/ISL1	3916	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	VMF_LHX1/POU6F2	3448	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Transition	3268	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	VMF_NR2F2/LHX6	3165	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Str-iSPN_FOXP1/PENK	3042	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_PROX1/SNCG	2812	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	LGE-OB_MEIS2/PAX6	2742	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_LAMP5/NDNF	2581	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	VMF_PEG10/DLK1	2255	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	VMF_CRABP1/LHX8	2062	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	MGE_LHX6/NPY	1968	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	LGE_MEIS2/PAX6	1967	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	GP_GBX1/GABRA1	1883	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	VMF_TMEM163/OTP	1568	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_CCK/DPY19L1	1403	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Glia	1337	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	VMF_ZIC1/ZIC2	1260	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	OB-PGC_ZIC	1164	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	LGE_FOXP1/ISL1/NPY1R	1137	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	LGE_FOXP2/TSHZ1	1083	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	vSTR_HAP1/ZIC1	1063	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Excitatory	925	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_LHX6/LAMP5	924	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_SST/NDNF	894	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	LGE_MEIS2/PAX6/SCGN	860	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	BN-eSPN_FOXP2/TSHZ1	839	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx/BN_SST/CHODL	803	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	MGE_CRABP1/MAF	707	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	RMTW_ZIC1/RELN	652	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_PVALB/VIPR2	609	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	OB-PGC_TH/SCGN	602	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	OB-GC NR2F2/PENK	551	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Str-IN_CRABP1/MAF	365	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Str_LHX8/CHAT	241	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	Ctx_NR2F2/PAX6	239	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	OB-PGC_FOXP2/CALB1	173	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	vStr_DRD1/NPY1R	50	NA	mm10	13.03176069	False	False	False	False	False
+signed_mouse-adult	mouse	OB-GC_RPRM	31	NA	mm10	13.03176069	False	False	False	False	False
+aging_astrocytes	macaque	astrocytes	472984	2.1901375	rheMac10	20.08565873	False	False	False	False	False
+aging_basket-cells	macaque	basket-cells	74152	0.13890387	rheMac10	20.08565873	False	False	False	False	False
+aging_cerebellar	macaque	cerebellar	736684	0.22343366	rheMac10	20.08565873	False	False	False	False	False
+aging_ependymal	macaque	ependymal	26203	16.570622	rheMac10	20.08565873	False	False	False	False	False
+aging_gabaergic	macaque	gabaergic	544142	1.6278839	rheMac10	20.08565873	False	False	False	False	False
+aging_glutamergic	macaque	glutamergic	1486012	55.164629	rheMac10	20.08565873	False	False	False	False	False
+aging_medium-spiny	macaque	medium-spiny	161343	0.80511705	rheMac10	20.08565873	False	False	False	False	False
+aging_microglia	macaque	microglia	183923	1.580009	rheMac10	20.08565873	False	False	False	False	False
+aging_midbrain	macaque	midbrain	90755	4.1683654	rheMac10	20.08565873	False	False	False	False	False
+aging_opc-olig-subset	macaque	opc-olig-subset	1247585	2.3499	rheMac10	20.08565873	False	False	False	False	False
+aging_vascular	macaque	vascular	278827	2.0453543	rheMac10	20.08565873	False	False	False	False	False
+EAE	marmoset	OLI	276991	8.0233654	calJac4	32.01879949	False	False	False	False	False
+EAE	marmoset	MIC	92656	2.047358	calJac4	32.01879949	False	False	False	False	False
+EAE	marmoset	NEU	87591	44.08558	calJac4	32.01879949	False	False	False	False	False
+EAE	marmoset	IMM	51658	1.1479345	calJac4	32.01879949	False	False	False	False	False
+EAE	marmoset	AST	40368	7.0699564	calJac4	32.01879949	False	False	False	False	False
+EAE	marmoset	OPC	39449	3.3765114	calJac4	32.01879949	False	False	False	False	False
+EAE	marmoset	VAS	6759	4.8823791	calJac4	32.01879949	False	False	False	False	False
+ACC	bonobo	Ex	908	NA	NA	NA	False	False	False	False	False
+ACC	bonobo	In	1538	NA	NA	NA	False	False	False	False	False
+ACC	bonobo	Ast	315	NA	NA	NA	False	False	False	False	False
+ACC	bonobo	Olig	438	NA	NA	NA	False	False	False	False	False
+ACC	bonobo	OPC	291	NA	NA	NA	False	False	False	False	False
+ACC	bonobo	MG	173	NA	NA	NA	False	False	False	False	False
+ACC	chimpanzee	Ex	1118	NA	panTro5	19.73008509	False	False	False	False	False
+ACC	chimpanzee	In	821	NA	panTro5	19.73008509	False	False	False	False	False
+ACC	chimpanzee	Ast	328	NA	panTro5	19.73008509	False	False	False	False	False
+ACC	chimpanzee	Olig	98	NA	panTro5	19.73008509	False	False	False	False	False
+ACC	chimpanzee	OPC	72	NA	panTro5	19.73008509	False	False	False	False	False
+ACC	chimpanzee	MG	51	NA	panTro5	19.73008509	False	False	False	False	False
+ACC	human	Ex	1678	NA	hg38	18.93223372	False	False	False	False	False
+ACC	human	In	2758	NA	hg38	18.93223372	False	False	False	False	False
+ACC	human	Ast	1347	NA	hg38	18.93223372	False	False	False	False	False
+ACC	human	Olig	340	NA	hg38	18.93223372	False	False	False	False	False
+ACC	human	OPC	329	NA	hg38	18.93223372	False	False	False	False	False
+ACC	human	MG	328	NA	hg38	18.93223372	False	False	False	False	False
+ACC	macaque	Ex	3538	NA	rheMac10	20.08565873	False	False	False	False	False
+ACC	macaque	In	1401	NA	rheMac10	20.08565873	False	False	False	False	False
+ACC	macaque	Ast	359	NA	rheMac10	20.08565873	False	False	False	False	False
+ACC	macaque	Olig	303	NA	rheMac10	20.08565873	False	False	False	False	False
+ACC	macaque	OPC	59	NA	rheMac10	20.08565873	False	False	False	False	False
+ACC	macaque	MG	28	NA	rheMac10	20.08565873	False	False	False	False	False
+LGN	macaque	LGN Exc IL15RA	758	0.52770449	rheMac10	20.08565873	False	False	False	False	False
+LGN	macaque	LGN Exc PRKCG SYNDIG1L	183	0	rheMac10	20.08565873	False	False	False	False	False
+LGN	macaque	LGN Inh DSEL	57	0	rheMac10	20.08565873	False	False	False	False	False
+LGN	macaque	LGN Inh DFNB31	44	0	rheMac10	20.08565873	False	False	False	False	False
+LGN	macaque	LGN Exc PRKCG KCNH3	28	0	rheMac10	20.08565873	False	False	False	False	False
+LGN	macaque	No Class	13	0	rheMac10	20.08565873	False	False	False	False	False
+LGN	macaque	LGN Inh TNFAIP8L3	9	0	rheMac10	20.08565873	False	False	False	False	False
+sheep_Post	sheep	unannotated	905	0.33149171	NA	NA	False	False	False	False	False
+sheep_Pre	sheep	unannotated	2125	31.858824	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	ependymal cell	246	1.6260163	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	astrocyte	422	3.7914692	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	oligodendrocyte	441	5.8956916	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	myelinating Schwann cell	4	0	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	macrophage	1025	0.58536585	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	B cell	7	0	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	vascular associated smooth muscle cell	460	11.086957	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	stromal cell	50	2	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	neuron	134	6.7164179	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	lymphocyte	45	0	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	GABAergic neuron	592	0.67567568	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	pericyte	197	0.50761421	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	glutamatergic neuron	414	16.183575	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	choroid plexus epithelial cell	75	0	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	leptomeningeal cell	66	7.5757576	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	erythroid lineage cell	19	0	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	neutrophil	142	1.4084507	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	capillary endothelial cell	981	1.1213048	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	non-myelinating Schwann cell	31	0	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	oligodendrocyte precursor cell	216	0.46296296	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	vein endothelial cell	46	2.173913	NA	NA	False	False	False	False	False
+lemur_brain	mouse lemur	unknown	331	1.8126888	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	erythroid progenitor cell	57	1.754386	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	fibroblast	4	50	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	ependymal cell	4	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	astrocyte	35	5.7142857	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	oligodendrocyte	122	4.0983607	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	neuroendocrine cell	5	20	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	macrophage	120	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	B cell	11	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	vascular associated smooth muscle cell	1	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	gonadtroph	4	50	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	thyrotroph	9	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	lymphocyte	113	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	megakaryocyte progenitor cell	9	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	granulocyte monocyte progenitor cell	27	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	monocyte	82	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	GABAergic neuron	1	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	pericyte	7	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	leptomeningeal cell	5	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	erythroid lineage cell	738	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	basophil	1	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	neutrophil	897	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	plasmacytoid dendritic cell	7	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	plasma cell	60	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	conventional dendritic cell	4	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	capillary endothelial cell	28	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	endothelial cell of sinusoid	2	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	corticotroph	10	10	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	mammotroph	9	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	somatotroph	19	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	oligodendrocyte precursor cell	15	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	hematopoietic precursor cell	25	0	NA	NA	False	False	False	False	False
+lemur_axis	mouse lemur	unknown	95	1.0526316	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Astrocytes	19651	4.3458348	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Cck+/Vip+	3959	8.0575903	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Chat+	1628	8.5380835	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Endothelial	699	3.1473534	NA	NA	False	False	False	False	False
+amygdala_rat	rat	ExNeuron	23943	47.383369	NA	NA	False	False	False	False	False
+amygdala_rat	rat	InhNeuron	52579	5.3956903	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Microglia	8834	1.5281866	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Nos1+	4114	6.8546427	NA	NA	False	False	False	False	False
+amygdala_rat	rat	OPC	9780	2.6278119	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Oligodendrocytes	29140	1.2457104	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Pvalb+	423	5.6737589	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Reln+	1008	5.4563492	NA	NA	False	False	False	False	False
+amygdala_rat	rat	Sst+	7245	7.2187716	NA	NA	False	False	False	False	False
+PFC_chimpanzee	chimpanzee	ExN	46228	96.162499	panTro5	19.73008509	False	False	False	False	False
+PFC_chimpanzee	chimpanzee	Glia	71855	13.720687	panTro5	19.73008509	False	False	False	False	False
+PFC_chimpanzee	chimpanzee	InN	26732	12.782433	panTro5	19.73008509	False	False	False	False	False
+PFC_chimpanzee	chimpanzee	NNC	13284	12.58657	panTro5	19.73008509	False	False	False	False	False
+PFC_marmoset	marmoset	ExN	68360	92.930076	calJac4	32.01879949	False	False	False	False	False
+PFC_marmoset	marmoset	Glia	42902	7.7758613	calJac4	32.01879949	False	False	False	False	False
+PFC_marmoset	marmoset	InN	28548	9.1039653	calJac4	32.01879949	False	False	False	False	False
+PFC_marmoset	marmoset	NNC	9657	8.4498291	calJac4	32.01879949	False	False	False	False	False
+PFC_macaque	macaque	ExN	49677	93.262476	rheMac10	20.08565873	False	False	False	False	False
+PFC_macaque	macaque	Glia	46768	4.9456894	rheMac10	20.08565873	False	False	False	False	False
+PFC_macaque	macaque	InN	21839	6.9004991	rheMac10	20.08565873	False	False	False	False	False
+PFC_macaque	macaque	NNC	12748	6.3068717	rheMac10	20.08565873	False	False	False	False	False
+PFC_human	human	ExN	45559	96.725126	hg38	18.93223372	False	False	False	False	False
+PFC_human	human	Glia	86135	10.065595	hg38	18.93223372	False	False	False	False	False
+PFC_human	human	InN	24726	8.2221144	hg38	18.93223372	False	False	False	False	False
+PFC_human	human	NNC	15700	9.5095541	hg38	18.93223372	False	False	False	False	False
+paired cortex	cow	Astrocytes	1370	12.335766	NA	NA	True	False	False	False	False
+paired cortex	cow	Endothelial	95	23.157895	NA	NA	True	False	False	False	False
+paired cortex	cow	Excitatory	1872	95.459402	NA	NA	True	False	False	False	False
+paired cortex	cow	Inhibitory	590	20.169492	NA	NA	True	False	False	False	False
+paired cortex	cow	Microglia	463	8.8552916	NA	NA	True	False	False	False	False
+paired cortex	cow	OPCs	847	7.7922078	NA	NA	True	False	False	False	False
+paired cortex	cow	Oligodendrocytes	2042	8.9618022	NA	NA	True	False	False	False	False
+paired cortex	cow	Pericytes	29	13.793103	NA	NA	True	False	False	False	False
+paired cortex	horse	Astrocytes	1389	3.9596832	NA	NA	True	False	False	False	False
+paired cortex	horse	Endothelial	288	15.972222	NA	NA	True	False	False	False	False
+paired cortex	horse	Excitatory	1653	96.793708	NA	NA	True	False	False	False	False
+paired cortex	horse	Inhibitory	714	42.717087	NA	NA	True	False	False	False	False
+paired cortex	horse	Microglia	1502	2.8628495	NA	NA	True	False	False	False	False
+paired cortex	horse	OPCs	949	2.1074816	NA	NA	True	False	False	False	False
+paired cortex	horse	Oligodendrocytes	636	3.6163522	NA	NA	True	False	False	False	False
+paired cortex	horse	Pericytes	320	5.9375	NA	NA	True	False	False	False	False
+paired cortex	rabbit	Astrocytes	1428	15.12605	NA	NA	True	False	False	False	False
+paired cortex	rabbit	Endothelial	136	11.029412	NA	NA	True	False	False	False	False
+paired cortex	rabbit	Excitatory	6206	92.990654	NA	NA	True	False	False	False	False
+paired cortex	rabbit	Inhibitory	1339	10.156833	NA	NA	True	False	False	False	False
+paired cortex	rabbit	Microglia	4126	9.4764905	NA	NA	True	False	False	False	False
+paired cortex	rabbit	OPCs	1531	6.1397779	NA	NA	True	False	False	False	False
+paired cortex	rabbit	Oligodendrocytes	2479	6.4138766	NA	NA	True	False	False	False	False
+paired cortex	rabbit	Pericytes	302	15.231788	NA	NA	True	False	False	False	False
+paired cortex	rat	Astrocytes	782	1.6624041	NA	NA	True	False	False	False	False
+paired cortex	rat	Endothelial	26	15.384615	NA	NA	True	False	False	False	False
+paired cortex	rat	Excitatory	5061	83.145623	NA	NA	True	False	False	False	False
+paired cortex	rat	Inhibitory	1868	3.7473233	NA	NA	True	False	False	False	False
+paired cortex	rat	Microglia	928	2.0474138	NA	NA	True	False	False	False	False
+paired cortex	rat	OPCs	657	0.304414	NA	NA	True	False	False	False	False
+paired cortex	rat	Oligodendrocytes	2248	2.7580071	NA	NA	True	False	False	False	False
+paired cortex	rat	Pericytes	49	0	NA	NA	True	False	False	False	False
+M1	human	ASC	1827	10.892173	hg38	18.93223372	False	False	False	True	False
+M1	human	ChC	297	3.030303	hg38	18.93223372	False	False	False	True	False
+M1	human	Endo	339	1.179941	hg38	18.93223372	False	False	False	False	False
+M1	human	L2_3_IT	6061	83.583567	hg38	18.93223372	False	False	False	True	False
+M1	human	L4_5_IT	3092	80.012937	hg38	18.93223372	False	False	False	True	False
+M1	human	L5_6_NP	246	88.617886	hg38	18.93223372	False	False	False	True	False
+M1	human	L5_ET	178	97.191011	hg38	18.93223372	False	False	False	True	False
+M1	human	L6_CT	1413	80.325548	hg38	18.93223372	False	False	False	True	False
+M1	human	L6_IT	1221	96.969697	hg38	18.93223372	False	False	False	True	False
+M1	human	L6_IT_CAR3	515	98.640777	hg38	18.93223372	False	False	False	False	False
+M1	human	L6b	556	98.021583	hg38	18.93223372	False	False	False	True	False
+M1	human	LAMP5	1171	6.1485909	hg38	18.93223372	False	False	False	True	False
+M1	human	MGC	1091	4.7662695	hg38	18.93223372	False	False	False	True	False
+M1	human	OGC	14688	13.351035	hg38	18.93223372	False	False	False	True	False
+M1	human	OPC	941	2.0191286	hg38	18.93223372	False	False	False	True	False
+M1	human	PVALB	1791	4.2434394	hg38	18.93223372	False	False	False	True	False
+M1	human	SNCG	584	9.5890411	hg38	18.93223372	False	False	False	True	False
+M1	human	SST	2421	3.0978934	hg38	18.93223372	False	False	False	True	False
+M1	human	VIP	2190	2.6940639	hg38	18.93223372	False	False	False	True	False
+M1	human	VLMC	315	11.746032	hg38	18.93223372	False	False	False	False	False
+M1	macaque	ASC	695	7.7697842	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	ChC	125	1.6	rheMac10	20.08565873	False	False	False	False	False
+M1	macaque	Endo	341	2.6392962	rheMac10	20.08565873	False	False	False	False	False
+M1	macaque	L2_3_IT	5883	91.755907	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	L4_5_IT	3219	85.430258	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	L5_6_NP	290	82.068966	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	L5_ET	280	96.428571	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	L6_CT	938	89.872068	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	L6_IT	1259	93.645751	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	L6_IT_CAR3	171	97.660819	rheMac10	20.08565873	False	False	False	False	False
+M1	macaque	L6b	550	97.272727	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	LAMP5	713	4.0673212	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	MGC	1767	3.7351443	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	OGC	12978	4.5153336	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	OPC	919	1.523395	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	PVALB	1230	8.3739837	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	SNCG	358	5.5865922	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	SST	1881	34.343434	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	VIP	914	3.0634573	rheMac10	20.08565873	False	False	False	True	False
+M1	macaque	VLMC	262	4.5801527	rheMac10	20.08565873	False	False	False	False	False
+M1	marmoset	ASC	1076	20.260223	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	ChC	246	6.9105691	calJac4	32.01879949	False	False	False	False	False
+M1	marmoset	Endo	1017	3.0481809	calJac4	32.01879949	False	False	False	False	False
+M1	marmoset	L2_3_IT	4489	91.178436	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	L4_5_IT	5558	86.631882	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	L5_6_NP	642	61.838006	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	L5_ET	501	96.407186	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	L6_CT	1493	77.093101	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	L6_IT	1579	92.146928	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	L6_IT_CAR3	206	92.23301	calJac4	32.01879949	False	False	False	False	False
+M1	marmoset	L6b	513	84.210526	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	LAMP5	672	12.053571	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	MGC	1502	4.460719	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	OGC	8520	4.600939	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	OPC	1111	4.230423	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	PVALB	1660	17.710843	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	SNCG	430	34.186047	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	SST	1440	11.527778	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	VIP	922	7.2668113	calJac4	32.01879949	False	False	False	True	False
+M1	marmoset	VLMC	733	12.278308	calJac4	32.01879949	False	False	False	False	False
+M1	mouse	ASC	3125	1.696	mm10	13.03176069	False	False	False	True	False
+M1	mouse	ChC	95	3.1578947	mm10	13.03176069	False	False	False	False	False
+M1	mouse	Endo	181	7.7348066	mm10	13.03176069	False	False	False	False	False
+M1	mouse	L2_3_IT	9492	90.729035	mm10	13.03176069	False	False	False	True	False
+M1	mouse	L4_5_IT	9395	87.546567	mm10	13.03176069	False	False	False	False	False
+M1	mouse	L5_6_NP	841	71.343639	mm10	13.03176069	False	False	False	False	False
+M1	mouse	L5_ET	1295	89.343629	mm10	13.03176069	False	False	False	True	False
+M1	mouse	L6_CT	5141	71.678662	mm10	13.03176069	False	False	False	True	False
+M1	mouse	L6_IT	2376	96.296296	mm10	13.03176069	False	False	False	True	False
+M1	mouse	L6_IT_CAR3	218	97.706422	mm10	13.03176069	False	False	False	False	False
+M1	mouse	L6b	315	96.190476	mm10	13.03176069	False	False	False	True	False
+M1	mouse	LAMP5	900	2.6666667	mm10	13.03176069	False	False	False	True	False
+M1	mouse	MGC	3129	2.2690956	mm10	13.03176069	False	False	False	True	False
+M1	mouse	OGC	5262	1.3492968	mm10	13.03176069	False	False	False	True	False
+M1	mouse	OPC	335	12.537313	mm10	13.03176069	False	False	False	True	False
+M1	mouse	PVALB	1823	2.7975864	mm10	13.03176069	False	False	False	True	False
+M1	mouse	SNCG	395	3.5443038	mm10	13.03176069	False	False	False	True	False
+M1	mouse	SST	1342	3.1296572	mm10	13.03176069	False	False	False	True	False
+M1	mouse	VIP	833	3.3613445	mm10	13.03176069	False	False	False	True	False
+M1	mouse	VLMC	911	17.892426	mm10	13.03176069	False	False	False	False	False

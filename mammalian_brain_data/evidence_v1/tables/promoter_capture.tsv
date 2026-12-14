@@ -1,0 +1,5 @@
+culture	source	assembly	chrom	prom_point	TSS_distance	within_2kb	partner_point	score	partner_TE_1kb	partner_TE_id
+cortical	GSM3106832_cortical.cutoff.5.washU.txt.gz	hg19	chr2	200331146	1316	True	200682970	5.31	21.3	
+astrocyte	GSM3106838_astrocyte.cutoff.5.washU.txt.gz	hg19	chr2	NA	NA	False	NA	NA	NA	NA
+hippocampal	GSM3598046_hippocampal.cutoff.5.washU.txt.gz	hg19	chr2	200331146	1316	True	200594416	5.63	89.9	hg19_200594017_200596090_L1PA8
+motor	GSM3598048_motor.cutoff.5.washU.txt.gz	hg19	chr2	NA	NA	False	NA	NA	NA	NA

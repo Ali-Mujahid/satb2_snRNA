@@ -1,0 +1,441 @@
+species	cell	gate	source	n	detected	pct	multiple
+human	ASC	all	Unit 506daf5339	321	10	3.115264798	0
+human	ASC	all	Unit d597ac2aef	533	30	5.628517824	4
+human	ASC	all	Unit a3699580a4	973	159	16.34121274	63
+human	ASC	markers	Unit 506daf5339	141	4	2.836879433	0
+human	ASC	markers	Unit d597ac2aef	292	14	4.794520548	0
+human	ASC	markers	Unit a3699580a4	685	109	15.91240876	43
+human	ChC	all	Unit 506daf5339	145	5	3.448275862	3
+human	ChC	all	Unit d597ac2aef	98	2	2.040816327	0
+human	ChC	all	Unit a3699580a4	54	2	3.703703704	1
+human	ChC	markers	Unit 506daf5339	88	2	2.272727273	1
+human	ChC	markers	Unit d597ac2aef	62	1	1.612903226	0
+human	ChC	markers	Unit a3699580a4	50	1	2	0
+human	L2_3_IT	all	Unit 506daf5339	3603	3013	83.62475715	2319
+human	L2_3_IT	all	Unit d597ac2aef	2286	1891	82.72090989	1440
+human	L2_3_IT	all	Unit a3699580a4	172	162	94.18604651	157
+human	L2_3_IT	markers	Unit 506daf5339	2565	2208	86.08187135	1733
+human	L2_3_IT	markers	Unit d597ac2aef	1740	1480	85.05747126	1150
+human	L2_3_IT	markers	Unit a3699580a4	125	125	100	123
+human	L4_5_IT	all	Unit 506daf5339	1561	1205	77.19410634	907
+human	L4_5_IT	all	Unit d597ac2aef	1454	1247	85.76341128	1039
+human	L4_5_IT	all	Unit a3699580a4	77	22	28.57142857	19
+human	L4_5_IT	markers	Unit 506daf5339	1099	900	81.89262966	721
+human	L4_5_IT	markers	Unit d597ac2aef	1148	1027	89.45993031	882
+human	L4_5_IT	markers	Unit a3699580a4	16	16	100	16
+human	L5_6_NP	all	Unit 506daf5339	91	75	82.41758242	60
+human	L5_6_NP	all	Unit d597ac2aef	152	140	92.10526316	124
+human	L5_6_NP	all	Unit a3699580a4	3	3	100	3
+human	L5_6_NP	markers	Unit 506daf5339	50	46	92	38
+human	L5_6_NP	markers	Unit d597ac2aef	90	83	92.22222222	71
+human	L5_6_NP	markers	Unit a3699580a4	3	3	100	3
+human	L5_ET	all	Unit 506daf5339	89	84	94.38202247	82
+human	L5_ET	all	Unit d597ac2aef	89	89	100	88
+human	L5_ET	markers	Unit 506daf5339	59	54	91.52542373	53
+human	L5_ET	markers	Unit d597ac2aef	63	63	100	62
+human	L6_CT	all	Unit 506daf5339	328	251	76.52439024	171
+human	L6_CT	all	Unit d597ac2aef	1020	826	80.98039216	605
+human	L6_CT	all	Unit a3699580a4	65	58	89.23076923	52
+human	L6_CT	markers	Unit 506daf5339	224	176	78.57142857	122
+human	L6_CT	markers	Unit d597ac2aef	755	627	83.04635762	472
+human	L6_CT	markers	Unit a3699580a4	52	47	90.38461538	42
+human	L6_IT	all	Unit 506daf5339	438	417	95.20547945	372
+human	L6_IT	all	Unit d597ac2aef	768	752	97.91666667	703
+human	L6_IT	all	Unit a3699580a4	15	15	100	15
+human	L6_IT	markers	Unit 506daf5339	320	307	95.9375	280
+human	L6_IT	markers	Unit d597ac2aef	648	633	97.68518519	600
+human	L6_IT	markers	Unit a3699580a4	15	15	100	15
+human	L6_IT_CAR3	all	Unit 506daf5339	179	177	98.88268156	174
+human	L6_IT_CAR3	all	Unit d597ac2aef	335	330	98.50746269	326
+human	L6_IT_CAR3	all	Unit a3699580a4	1	1	100	1
+human	L6_IT_CAR3	markers	Unit 506daf5339	126	126	100	124
+human	L6_IT_CAR3	markers	Unit d597ac2aef	250	247	98.8	246
+human	L6_IT_CAR3	markers	Unit a3699580a4	1	1	100	1
+human	L6b	all	Unit 506daf5339	266	257	96.61654135	243
+human	L6b	all	Unit d597ac2aef	278	276	99.28057554	263
+human	L6b	all	Unit a3699580a4	12	12	100	12
+human	L6b	markers	Unit 506daf5339	213	212	99.53051643	202
+human	L6b	markers	Unit d597ac2aef	230	229	99.56521739	221
+human	L6b	markers	Unit a3699580a4	11	11	100	11
+human	LAMP5	all	Unit 506daf5339	694	30	4.322766571	12
+human	LAMP5	all	Unit d597ac2aef	367	40	10.89918256	24
+human	LAMP5	all	Unit a3699580a4	110	2	1.818181818	0
+human	LAMP5	markers	Unit 506daf5339	574	8	1.393728223	1
+human	LAMP5	markers	Unit d597ac2aef	291	13	4.467353952	6
+human	LAMP5	markers	Unit a3699580a4	106	2	1.886792453	0
+human	MGC	all	Unit 506daf5339	220	5	2.272727273	0
+human	MGC	all	Unit d597ac2aef	501	21	4.191616766	3
+human	MGC	all	Unit a3699580a4	370	26	7.027027027	9
+human	MGC	markers	Unit 506daf5339	142	1	0.7042253521	0
+human	MGC	markers	Unit d597ac2aef	331	10	3.021148036	2
+human	MGC	markers	Unit a3699580a4	250	21	8.4	5
+human	OGC	all	Unit 506daf5339	3358	201	5.985705777	36
+human	OGC	all	Unit d597ac2aef	3968	328	8.266129032	63
+human	OGC	all	Unit a3699580a4	7362	1432	19.45123608	729
+human	OGC	markers	Unit 506daf5339	2621	127	4.845478825	19
+human	OGC	markers	Unit d597ac2aef	2969	211	7.106769956	35
+human	OGC	markers	Unit a3699580a4	5982	1076	17.98729522	539
+human	PVALB	all	Unit 506daf5339	855	31	3.625730994	10
+human	PVALB	all	Unit d597ac2aef	816	40	4.901960784	11
+human	PVALB	all	Unit a3699580a4	120	5	4.166666667	3
+human	PVALB	markers	Unit 506daf5339	760	20	2.631578947	3
+human	PVALB	markers	Unit d597ac2aef	670	19	2.835820896	4
+human	PVALB	markers	Unit a3699580a4	115	4	3.47826087	3
+human	SNCG	all	Unit 506daf5339	331	26	7.854984894	12
+human	SNCG	all	Unit d597ac2aef	159	27	16.98113208	17
+human	SNCG	all	Unit a3699580a4	94	3	3.191489362	0
+human	SNCG	markers	Unit 506daf5339	199	8	4.020100503	2
+human	SNCG	markers	Unit d597ac2aef	108	7	6.481481481	4
+human	SNCG	markers	Unit a3699580a4	76	3	3.947368421	0
+human	SST	all	Unit 506daf5339	1165	27	2.317596567	6
+human	SST	all	Unit d597ac2aef	803	40	4.98132005	15
+human	SST	all	Unit a3699580a4	453	8	1.766004415	0
+human	SST	markers	Unit 506daf5339	843	13	1.542111507	4
+human	SST	markers	Unit d597ac2aef	592	17	2.871621622	4
+human	SST	markers	Unit a3699580a4	378	7	1.851851852	0
+human	VIP	all	Unit 506daf5339	1127	29	2.573203194	6
+human	VIP	all	Unit d597ac2aef	649	12	1.848998459	4
+human	VIP	all	Unit a3699580a4	414	18	4.347826087	2
+human	VIP	markers	Unit 506daf5339	780	16	2.051282051	1
+human	VIP	markers	Unit d597ac2aef	451	2	0.44345898	0
+human	VIP	markers	Unit a3699580a4	390	17	4.358974359	2
+macaque	ASC	all	Dheni	232	24	10.34482759	8
+macaque	ASC	all	Mac3	285	22	7.719298246	10
+macaque	ASC	all	R2	178	8	4.494382022	3
+macaque	ASC	markers	Dheni	80	5	6.25	0
+macaque	ASC	markers	Mac3	84	1	1.19047619	0
+macaque	ASC	markers	R2	71	2	2.816901408	0
+macaque	ChC	all	Dheni	72	2	2.777777778	1
+macaque	ChC	all	Mac3	35	0	0	0
+macaque	ChC	all	R2	18	0	0	0
+macaque	ChC	markers	Dheni	54	2	3.703703704	1
+macaque	ChC	markers	Mac3	19	0	0	0
+macaque	ChC	markers	R2	12	0	0	0
+macaque	L2_3_IT	all	Dheni	4666	4222	90.48435491	3636
+macaque	L2_3_IT	all	Mac3	620	592	95.48387097	543
+macaque	L2_3_IT	all	R2	597	584	97.82244556	562
+macaque	L2_3_IT	markers	Dheni	1829	1707	93.32968835	1545
+macaque	L2_3_IT	markers	Mac3	356	348	97.75280899	326
+macaque	L2_3_IT	markers	R2	335	329	98.20895522	319
+macaque	L4_5_IT	all	Dheni	1974	1714	86.82877406	1501
+macaque	L4_5_IT	all	Mac3	718	556	77.43732591	460
+macaque	L4_5_IT	all	R2	527	480	91.08159393	460
+macaque	L4_5_IT	markers	Dheni	1040	971	93.36538462	900
+macaque	L4_5_IT	markers	Mac3	371	316	85.17520216	276
+macaque	L4_5_IT	markers	R2	321	299	93.14641745	289
+macaque	L5_6_NP	all	Dheni	190	159	83.68421053	119
+macaque	L5_6_NP	all	Mac3	58	47	81.03448276	35
+macaque	L5_6_NP	all	R2	42	32	76.19047619	28
+macaque	L5_6_NP	markers	Dheni	88	74	84.09090909	59
+macaque	L5_6_NP	markers	Mac3	24	21	87.5	15
+macaque	L5_6_NP	markers	R2	22	20	90.90909091	18
+macaque	L5_ET	all	Dheni	195	186	95.38461538	171
+macaque	L5_ET	all	Mac3	66	65	98.48484848	65
+macaque	L5_ET	all	R2	19	19	100	19
+macaque	L5_ET	markers	Dheni	66	65	98.48484848	60
+macaque	L5_ET	markers	Mac3	43	43	100	43
+macaque	L5_ET	markers	R2	15	15	100	15
+macaque	L6_CT	all	Dheni	586	529	90.27303754	458
+macaque	L6_CT	all	Mac3	180	151	83.88888889	126
+macaque	L6_CT	all	R2	172	163	94.76744186	153
+macaque	L6_CT	markers	Dheni	332	313	94.27710843	284
+macaque	L6_CT	markers	Mac3	123	105	85.36585366	87
+macaque	L6_CT	markers	R2	106	102	96.22641509	98
+macaque	L6_IT	all	Dheni	825	770	93.33333333	697
+macaque	L6_IT	all	Mac3	243	228	93.82716049	204
+macaque	L6_IT	all	R2	191	181	94.76439791	180
+macaque	L6_IT	markers	Dheni	500	483	96.6	457
+macaque	L6_IT	markers	Mac3	149	139	93.2885906	125
+macaque	L6_IT	markers	R2	129	125	96.89922481	124
+macaque	L6_IT_CAR3	all	Dheni	103	99	96.11650485	90
+macaque	L6_IT_CAR3	all	Mac3	40	40	100	39
+macaque	L6_IT_CAR3	all	R2	28	28	100	28
+macaque	L6_IT_CAR3	markers	Dheni	62	59	95.16129032	57
+macaque	L6_IT_CAR3	markers	Mac3	20	20	100	20
+macaque	L6_IT_CAR3	markers	R2	22	22	100	22
+macaque	L6b	all	Dheni	301	296	98.33887043	278
+macaque	L6b	all	Mac3	137	130	94.89051095	120
+macaque	L6b	all	R2	112	109	97.32142857	101
+macaque	L6b	markers	Dheni	215	213	99.06976744	208
+macaque	L6b	markers	Mac3	82	78	95.12195122	71
+macaque	L6b	markers	R2	78	77	98.71794872	74
+macaque	LAMP5	all	Dheni	253	11	4.347826087	6
+macaque	LAMP5	all	Mac3	279	11	3.94265233	5
+macaque	LAMP5	all	R2	181	7	3.867403315	4
+macaque	LAMP5	markers	Dheni	218	7	3.211009174	2
+macaque	LAMP5	markers	Mac3	194	8	4.12371134	3
+macaque	LAMP5	markers	R2	134	1	0.7462686567	0
+macaque	MGC	all	Dheni	429	12	2.797202797	3
+macaque	MGC	all	Mac3	858	44	5.128205128	11
+macaque	MGC	all	R2	480	10	2.083333333	4
+macaque	MGC	markers	Dheni	271	7	2.58302583	1
+macaque	MGC	markers	Mac3	316	15	4.746835443	2
+macaque	MGC	markers	R2	312	5	1.602564103	1
+macaque	OGC	all	Dheni	4994	294	5.887064477	54
+macaque	OGC	all	Mac3	4301	131	3.045803302	16
+macaque	OGC	all	R2	3683	161	4.371436329	28
+macaque	OGC	markers	Dheni	3453	149	4.315088329	20
+macaque	OGC	markers	Mac3	2973	82	2.758156744	12
+macaque	OGC	markers	R2	2904	124	4.269972452	26
+macaque	PVALB	all	Dheni	625	58	9.28	41
+macaque	PVALB	all	Mac3	328	30	9.146341463	16
+macaque	PVALB	all	R2	277	15	5.415162455	12
+macaque	PVALB	markers	Dheni	532	31	5.827067669	16
+macaque	PVALB	markers	Mac3	259	16	6.177606178	7
+macaque	PVALB	markers	R2	232	7	3.017241379	5
+macaque	SNCG	all	Dheni	134	11	8.208955224	9
+macaque	SNCG	all	Mac3	136	7	5.147058824	3
+macaque	SNCG	all	R2	88	2	2.272727273	1
+macaque	SNCG	markers	Dheni	88	4	4.545454545	3
+macaque	SNCG	markers	Mac3	63	1	1.587301587	1
+macaque	SNCG	markers	R2	59	0	0	0
+macaque	SST	all	Dheni	1345	617	45.87360595	427
+macaque	SST	all	Mac3	253	15	5.928853755	4
+macaque	SST	all	R2	283	14	4.946996466	11
+macaque	SST	markers	Dheni	654	146	22.32415902	95
+macaque	SST	markers	Mac3	171	10	5.847953216	2
+macaque	SST	markers	R2	226	5	2.212389381	4
+macaque	VIP	all	Dheni	373	14	3.753351206	4
+macaque	VIP	all	Mac3	249	6	2.409638554	1
+macaque	VIP	all	R2	292	8	2.739726027	3
+macaque	VIP	markers	Dheni	231	8	3.463203463	2
+macaque	VIP	markers	Mac3	138	4	2.898550725	1
+macaque	VIP	markers	R2	137	3	2.189781022	1
+marmoset	ASC	all	Meadow	242	49	20.24793388	36
+marmoset	ASC	all	Peregrine	509	101	19.84282908	67
+marmoset	ASC	all	Webster	325	68	20.92307692	47
+marmoset	ASC	markers	Meadow	54	1	1.851851852	0
+marmoset	ASC	markers	Peregrine	91	3	3.296703297	0
+marmoset	ASC	markers	Webster	79	3	3.797468354	1
+marmoset	ChC	all	Meadow	54	4	7.407407407	0
+marmoset	ChC	all	Peregrine	127	5	3.937007874	4
+marmoset	ChC	all	Webster	65	8	12.30769231	7
+marmoset	ChC	markers	Meadow	19	2	10.52631579	0
+marmoset	ChC	markers	Peregrine	51	1	1.960784314	1
+marmoset	ChC	markers	Webster	26	1	3.846153846	1
+marmoset	L2_3_IT	all	Meadow	1639	1490	90.90909091	1314
+marmoset	L2_3_IT	all	Peregrine	1235	1153	93.36032389	1017
+marmoset	L2_3_IT	all	Webster	1615	1450	89.78328173	1258
+marmoset	L2_3_IT	markers	Meadow	807	753	93.30855019	678
+marmoset	L2_3_IT	markers	Peregrine	640	611	95.46875	548
+marmoset	L2_3_IT	markers	Webster	858	808	94.17249417	720
+marmoset	L4_5_IT	all	Meadow	1662	1433	86.22141998	1227
+marmoset	L4_5_IT	all	Peregrine	2397	2135	89.06967042	1794
+marmoset	L4_5_IT	all	Webster	1499	1247	83.18879253	1036
+marmoset	L4_5_IT	markers	Meadow	748	675	90.24064171	600
+marmoset	L4_5_IT	markers	Peregrine	1283	1191	92.82930631	1026
+marmoset	L4_5_IT	markers	Webster	744	671	90.18817204	590
+marmoset	L5_6_NP	all	Meadow	130	67	51.53846154	49
+marmoset	L5_6_NP	all	Peregrine	426	281	65.96244131	185
+marmoset	L5_6_NP	all	Webster	86	49	56.97674419	36
+marmoset	L5_6_NP	markers	Meadow	65	39	60	30
+marmoset	L5_6_NP	markers	Peregrine	187	136	72.72727273	100
+marmoset	L5_6_NP	markers	Webster	46	26	56.52173913	21
+marmoset	L5_ET	all	Meadow	63	61	96.82539683	59
+marmoset	L5_ET	all	Peregrine	388	374	96.39175258	351
+marmoset	L5_ET	all	Webster	50	48	96	45
+marmoset	L5_ET	markers	Meadow	43	42	97.6744186	42
+marmoset	L5_ET	markers	Peregrine	227	221	97.35682819	209
+marmoset	L5_ET	markers	Webster	26	25	96.15384615	22
+marmoset	L6_CT	all	Meadow	362	256	70.71823204	173
+marmoset	L6_CT	all	Peregrine	837	678	81.00358423	490
+marmoset	L6_CT	all	Webster	294	217	73.80952381	156
+marmoset	L6_CT	markers	Meadow	200	157	78.5	114
+marmoset	L6_CT	markers	Peregrine	460	376	81.73913043	281
+marmoset	L6_CT	markers	Webster	180	139	77.22222222	108
+marmoset	L6_IT	all	Meadow	385	343	89.09090909	297
+marmoset	L6_IT	all	Peregrine	898	841	93.65256125	734
+marmoset	L6_IT	all	Webster	296	271	91.55405405	245
+marmoset	L6_IT	markers	Meadow	228	215	94.29824561	187
+marmoset	L6_IT	markers	Peregrine	529	497	93.95085066	446
+marmoset	L6_IT	markers	Webster	172	165	95.93023256	154
+marmoset	L6_IT_CAR3	all	Meadow	64	60	93.75	55
+marmoset	L6_IT_CAR3	all	Peregrine	75	69	92	65
+marmoset	L6_IT_CAR3	all	Webster	67	61	91.04477612	55
+marmoset	L6_IT_CAR3	markers	Meadow	34	34	100	32
+marmoset	L6_IT_CAR3	markers	Peregrine	44	40	90.90909091	39
+marmoset	L6_IT_CAR3	markers	Webster	37	33	89.18918919	32
+marmoset	L6b	all	Meadow	129	101	78.29457364	77
+marmoset	L6b	all	Peregrine	272	240	88.23529412	202
+marmoset	L6b	all	Webster	112	91	81.25	68
+marmoset	L6b	markers	Meadow	84	69	82.14285714	54
+marmoset	L6b	markers	Peregrine	167	151	90.41916168	137
+marmoset	L6b	markers	Webster	68	60	88.23529412	46
+marmoset	LAMP5	all	Meadow	185	24	12.97297297	15
+marmoset	LAMP5	all	Peregrine	335	31	9.253731343	21
+marmoset	LAMP5	all	Webster	152	26	17.10526316	19
+marmoset	LAMP5	markers	Meadow	84	5	5.952380952	3
+marmoset	LAMP5	markers	Peregrine	159	12	7.547169811	6
+marmoset	LAMP5	markers	Webster	86	6	6.976744186	3
+marmoset	MGC	all	Meadow	495	18	3.636363636	8
+marmoset	MGC	all	Peregrine	792	33	4.166666667	20
+marmoset	MGC	all	Webster	215	16	7.441860465	8
+marmoset	MGC	markers	Meadow	227	3	1.321585903	1
+marmoset	MGC	markers	Peregrine	357	4	1.120448179	1
+marmoset	MGC	markers	Webster	131	6	4.580152672	1
+marmoset	OGC	all	Meadow	1437	72	5.010438413	11
+marmoset	OGC	all	Peregrine	5514	246	4.461371055	56
+marmoset	OGC	all	Webster	1569	74	4.71637986	15
+marmoset	OGC	markers	Meadow	1149	49	4.264577894	6
+marmoset	OGC	markers	Peregrine	4437	146	3.290511607	23
+marmoset	OGC	markers	Webster	1309	43	3.284950344	6
+marmoset	PVALB	all	Meadow	400	79	19.75	54
+marmoset	PVALB	all	Peregrine	888	118	13.28828829	81
+marmoset	PVALB	all	Webster	372	97	26.07526882	74
+marmoset	PVALB	markers	Meadow	281	34	12.09964413	20
+marmoset	PVALB	markers	Peregrine	630	52	8.253968254	28
+marmoset	PVALB	markers	Webster	245	35	14.28571429	25
+marmoset	SNCG	all	Meadow	141	38	26.95035461	34
+marmoset	SNCG	all	Peregrine	152	50	32.89473684	41
+marmoset	SNCG	all	Webster	137	59	43.06569343	47
+marmoset	SNCG	markers	Meadow	45	11	24.44444444	9
+marmoset	SNCG	markers	Peregrine	49	5	10.20408163	4
+marmoset	SNCG	markers	Webster	37	8	21.62162162	5
+marmoset	SST	all	Meadow	359	47	13.09192201	29
+marmoset	SST	all	Peregrine	672	64	9.523809524	40
+marmoset	SST	all	Webster	409	55	13.44743276	36
+marmoset	SST	markers	Meadow	202	21	10.3960396	12
+marmoset	SST	markers	Peregrine	373	27	7.238605898	14
+marmoset	SST	markers	Webster	238	20	8.403361345	10
+marmoset	VIP	all	Meadow	262	17	6.488549618	9
+marmoset	VIP	all	Peregrine	378	16	4.232804233	5
+marmoset	VIP	all	Webster	282	34	12.05673759	18
+marmoset	VIP	markers	Meadow	109	3	2.752293578	3
+marmoset	VIP	markers	Peregrine	113	6	5.309734513	1
+marmoset	VIP	markers	Webster	111	7	6.306306306	5
+mouse	ASC	all	mop2c	868	13	1.497695853	2
+mouse	ASC	all	mop3c	723	6	0.8298755187	0
+mouse	ASC	all	mop4b	553	10	1.808318264	1
+mouse	ASC	all	mop5d	981	24	2.44648318	0
+mouse	ASC	markers	mop2c	296	6	2.027027027	1
+mouse	ASC	markers	mop3c	177	0	0	0
+mouse	ASC	markers	mop4b	155	4	2.580645161	1
+mouse	ASC	markers	mop5d	301	12	3.986710963	0
+mouse	ChC	all	mop2c	30	0	0	0
+mouse	ChC	all	mop3c	21	1	4.761904762	0
+mouse	ChC	all	mop4b	19	1	5.263157895	0
+mouse	ChC	all	mop5d	25	1	4	0
+mouse	ChC	markers	mop2c	16	0	0	0
+mouse	ChC	markers	mop3c	13	1	7.692307692	0
+mouse	ChC	markers	mop4b	13	0	0	0
+mouse	ChC	markers	mop5d	14	0	0	0
+mouse	L2_3_IT	all	mop2c	3793	3348	88.26786185	2699
+mouse	L2_3_IT	all	mop3c	1829	1628	89.01038819	1292
+mouse	L2_3_IT	all	mop4b	1553	1451	93.43206697	1286
+mouse	L2_3_IT	all	mop5d	2317	2185	94.30297799	1950
+mouse	L2_3_IT	markers	mop2c	2072	1896	91.50579151	1600
+mouse	L2_3_IT	markers	mop3c	1140	1034	90.70175439	848
+mouse	L2_3_IT	markers	mop4b	981	920	93.78185525	820
+mouse	L2_3_IT	markers	mop5d	1342	1297	96.64679583	1181
+mouse	L4_5_IT	all	mop2c	1937	1608	83.01497161	1240
+mouse	L4_5_IT	all	mop3c	2259	1979	87.60513502	1638
+mouse	L4_5_IT	all	mop4b	1885	1730	91.77718833	1486
+mouse	L4_5_IT	all	mop5d	3314	2908	87.74894387	2521
+mouse	L4_5_IT	markers	mop2c	962	849	88.25363825	704
+mouse	L4_5_IT	markers	mop3c	1467	1336	91.07021132	1145
+mouse	L4_5_IT	markers	mop4b	1231	1156	93.90739236	1039
+mouse	L4_5_IT	markers	mop5d	1857	1768	95.20732364	1596
+mouse	L5_6_NP	all	mop2c	57	47	82.45614035	35
+mouse	L5_6_NP	all	mop3c	214	140	65.42056075	97
+mouse	L5_6_NP	all	mop4b	239	180	75.31380753	122
+mouse	L5_6_NP	all	mop5d	331	233	70.39274924	170
+mouse	L5_6_NP	markers	mop2c	36	30	83.33333333	24
+mouse	L5_6_NP	markers	mop3c	88	64	72.72727273	49
+mouse	L5_6_NP	markers	mop4b	101	81	80.1980198	55
+mouse	L5_6_NP	markers	mop5d	149	112	75.16778523	90
+mouse	L5_ET	all	mop2c	50	49	98	47
+mouse	L5_ET	all	mop3c	441	389	88.20861678	328
+mouse	L5_ET	all	mop4b	306	273	89.21568627	242
+mouse	L5_ET	all	mop5d	498	446	89.55823293	384
+mouse	L5_ET	markers	mop2c	35	35	100	33
+mouse	L5_ET	markers	mop3c	348	309	88.79310345	264
+mouse	L5_ET	markers	mop4b	228	205	89.9122807	185
+mouse	L5_ET	markers	mop5d	355	321	90.42253521	282
+mouse	L6_CT	all	mop2c	27	21	77.77777778	16
+mouse	L6_CT	all	mop3c	1272	830	65.25157233	522
+mouse	L6_CT	all	mop4b	1521	1070	70.34845496	731
+mouse	L6_CT	all	mop5d	2321	1764	76.0017234	1260
+mouse	L6_CT	markers	mop2c	18	16	88.88888889	12
+mouse	L6_CT	markers	mop3c	903	603	66.77740864	397
+mouse	L6_CT	markers	mop4b	1103	790	71.62284678	544
+mouse	L6_CT	markers	mop5d	1569	1234	78.64882091	898
+mouse	L6_IT	all	mop2c	97	86	88.65979381	69
+mouse	L6_IT	all	mop3c	650	618	95.07692308	557
+mouse	L6_IT	all	mop4b	637	618	97.01726845	572
+mouse	L6_IT	all	mop5d	992	966	97.37903226	908
+mouse	L6_IT	markers	mop2c	60	52	86.66666667	43
+mouse	L6_IT	markers	mop3c	482	462	95.85062241	415
+mouse	L6_IT	markers	mop4b	474	461	97.25738397	431
+mouse	L6_IT	markers	mop5d	684	670	97.95321637	635
+mouse	L6_IT_CAR3	all	mop2c	10	10	100	9
+mouse	L6_IT_CAR3	all	mop3c	117	114	97.43589744	107
+mouse	L6_IT_CAR3	all	mop4b	38	37	97.36842105	35
+mouse	L6_IT_CAR3	all	mop5d	53	52	98.11320755	43
+mouse	L6_IT_CAR3	markers	mop2c	4	4	100	4
+mouse	L6_IT_CAR3	markers	mop3c	86	85	98.8372093	79
+mouse	L6_IT_CAR3	markers	mop4b	25	25	100	24
+mouse	L6_IT_CAR3	markers	mop5d	31	31	100	27
+mouse	L6b	all	mop2c	10	9	90	9
+mouse	L6b	all	mop3c	63	57	90.47619048	48
+mouse	L6b	all	mop4b	92	89	96.73913043	81
+mouse	L6b	all	mop5d	150	148	98.66666667	134
+mouse	L6b	markers	mop2c	6	6	100	6
+mouse	L6b	markers	mop3c	43	39	90.69767442	34
+mouse	L6b	markers	mop4b	73	72	98.63013699	65
+mouse	L6b	markers	mop5d	111	111	100	102
+mouse	LAMP5	all	mop2c	306	5	1.633986928	0
+mouse	LAMP5	all	mop3c	172	1	0.5813953488	0
+mouse	LAMP5	all	mop4b	171	8	4.678362573	0
+mouse	LAMP5	all	mop5d	251	10	3.984063745	1
+mouse	LAMP5	markers	mop2c	244	4	1.639344262	0
+mouse	LAMP5	markers	mop3c	145	1	0.6896551724	0
+mouse	LAMP5	markers	mop4b	158	7	4.430379747	0
+mouse	LAMP5	markers	mop5d	222	8	3.603603604	0
+mouse	MGC	all	mop2c	956	21	2.19665272	9
+mouse	MGC	all	mop3c	416	8	1.923076923	4
+mouse	MGC	all	mop4b	720	19	2.638888889	9
+mouse	MGC	all	mop5d	1037	23	2.217936355	11
+mouse	MGC	markers	mop2c	625	8	1.28	0
+mouse	MGC	markers	mop3c	274	2	0.7299270073	0
+mouse	MGC	markers	mop4b	468	9	1.923076923	2
+mouse	MGC	markers	mop5d	708	10	1.412429379	1
+mouse	OGC	all	mop2c	636	6	0.9433962264	1
+mouse	OGC	all	mop3c	915	8	0.8743169399	0
+mouse	OGC	all	mop4b	1497	24	1.603206413	1
+mouse	OGC	all	mop5d	2214	33	1.490514905	0
+mouse	OGC	markers	mop2c	563	4	0.7104795737	1
+mouse	OGC	markers	mop3c	818	6	0.7334963325	0
+mouse	OGC	markers	mop4b	1308	22	1.681957187	1
+mouse	OGC	markers	mop5d	1922	29	1.508844953	0
+mouse	PVALB	all	mop2c	376	8	2.127659574	1
+mouse	PVALB	all	mop3c	449	15	3.340757238	4
+mouse	PVALB	all	mop4b	443	4	0.9029345372	2
+mouse	PVALB	all	mop5d	555	24	4.324324324	0
+mouse	PVALB	markers	mop2c	270	5	1.851851852	1
+mouse	PVALB	markers	mop3c	355	12	3.38028169	3
+mouse	PVALB	markers	mop4b	383	2	0.5221932115	1
+mouse	PVALB	markers	mop5d	459	23	5.010893246	0
+mouse	SNCG	all	mop2c	130	5	3.846153846	2
+mouse	SNCG	all	mop3c	69	1	1.449275362	0
+mouse	SNCG	all	mop4b	80	0	0	0
+mouse	SNCG	all	mop5d	116	8	6.896551724	6
+mouse	SNCG	markers	mop2c	91	1	1.098901099	1
+mouse	SNCG	markers	mop3c	53	0	0	0
+mouse	SNCG	markers	mop4b	61	0	0	0
+mouse	SNCG	markers	mop5d	91	4	4.395604396	2
+mouse	SST	all	mop2c	220	8	3.636363636	0
+mouse	SST	all	mop3c	372	9	2.419354839	0
+mouse	SST	all	mop4b	366	6	1.639344262	3
+mouse	SST	all	mop5d	384	19	4.947916667	6
+mouse	SST	markers	mop2c	98	5	5.102040816	0
+mouse	SST	markers	mop3c	186	8	4.301075269	0
+mouse	SST	markers	mop4b	195	5	2.564102564	2
+mouse	SST	markers	mop5d	220	10	4.545454545	1
+mouse	VIP	all	mop2c	277	10	3.610108303	1
+mouse	VIP	all	mop3c	164	3	1.829268293	0
+mouse	VIP	all	mop4b	169	3	1.775147929	1
+mouse	VIP	all	mop5d	223	12	5.381165919	4
+mouse	VIP	markers	mop2c	103	3	2.912621359	1
+mouse	VIP	markers	mop3c	71	2	2.816901408	0
+mouse	VIP	markers	mop4b	89	3	3.370786517	1
+mouse	VIP	markers	mop5d	118	3	2.542372881	0

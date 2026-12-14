@@ -1,0 +1,10 @@
+view	assembly	all_calls	within_500kb	body	promoter	file
+Mouse cerebellum wt	mm10	8042	2	0	0	GSE138822_loopsWtKoMerged.10kb.bedpe.gz
+Mouse cerebellum ko	mm10	8540	1	0	0	GSE138822_loopsWtKoMerged.10kb.bedpe.gz
+Rhesus fetal CP	rheMac8	9399	10	2	2	GSE163177_CP_HICCPUS_10kb_loops.bedpe.gz
+Rhesus fetal GZ	rheMac8	15048	11	0	0	GSE163177_GZ_HICCPUS_10kb_loops.bedpe.gz
+Human Wernicke NeuN−	hg38	1504	0	0	0	GSE229816_loops.NeuNminus.hi-c_merged.res-5kb.noM_Y.bedpe.gz
+Human Wernicke NeuN+	hg38	802	2	2	2	GSE229816_loops.NeuNplus.hi-c_merged.res-5kb.noM_Y.bedpe.gz
+Human PFC	hg38	5405	3	0	0	GSM6592101_human_PFC_loop_bin25kb.bedpe.gz
+Mouse cortex sham	mm10	14779	16	5	4	GSM8919254_HiC_Sham_loops.txt.gz
+Mouse cortex 6 h MCAO	mm10	15592	23	9	4	GSM8919255_HiC_MCAO_loops.txt.gz

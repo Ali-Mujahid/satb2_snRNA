@@ -1,0 +1,5 @@
+label	marker_gate	all_n	all_positive	gated_n	gated_positive	gated_multi_UMI
+374	GABA	1117	290	16	1	0
+374	GLU	1117	290	783	225	208
+381	GABA	465	136	425	125	109
+381	GLU	465	136	1	0	0

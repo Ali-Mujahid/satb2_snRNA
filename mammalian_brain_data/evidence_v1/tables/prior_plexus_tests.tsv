@@ -1,0 +1,7 @@
+cell_type	endpoint	P60	P11	mean_difference_pp	p	q
+Epithelial cells	RNA_pct	4.67908053	6.82265801	-2.14357747	0.5	1
+Epithelial cells	ATAC_pct	14.130054	12.8069046	1.32314945	0.9	1
+Epithelial cells	joint_pct	0.557761151	0.977759917	-0.419998766	0.1	0.6
+Mesenchymal cells	RNA_pct	1.37737785	1.7660038	-0.38862595	0.8	1
+Mesenchymal cells	ATAC_pct	14.7205905	11.7689336	2.9516569	0.4	1
+Mesenchymal cells	joint_pct	0.323624595	0.0751597143	0.248464881	1	1

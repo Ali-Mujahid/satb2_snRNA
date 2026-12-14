@@ -1,0 +1,352 @@
+binding	peaks	accessible	triple	shared50	assembly	access	study	age	tissue	accession
+CB	40	19	2	2	hg38	ASCNT	cCRE	adult	cell type	ASCNT.bed
+DLPFC	1635	705	128	85	hg38	ASCNT	cCRE	adult	cell type	ASCNT.bed
+DLPFC_NEUN	13664	5185	1133	849	hg38	ASCNT	cCRE	adult	cell type	ASCNT.bed
+FP	915	200	36	24	hg38	ASCNT	cCRE	adult	cell type	ASCNT.bed
+FP_NEUN	9473	3421	539	378	hg38	ASCNT	cCRE	adult	cell type	ASCNT.bed
+OL	7258	3326	755	561	hg38	ASCNT	cCRE	adult	cell type	ASCNT.bed
+OL_NEUN	14563	7368	1276	862	hg38	ASCNT	cCRE	adult	cell type	ASCNT.bed
+CB	40	25	2	2	hg38	ASCT	cCRE	adult	cell type	ASCT.bed
+DLPFC	1635	900	179	128	hg38	ASCT	cCRE	adult	cell type	ASCT.bed
+DLPFC_NEUN	13664	6705	1673	1286	hg38	ASCT	cCRE	adult	cell type	ASCT.bed
+FP	915	319	72	56	hg38	ASCT	cCRE	adult	cell type	ASCT.bed
+FP_NEUN	9473	4394	881	660	hg38	ASCT	cCRE	adult	cell type	ASCT.bed
+OL	7258	4166	1057	809	hg38	ASCT	cCRE	adult	cell type	ASCT.bed
+OL_NEUN	14563	8821	1796	1280	hg38	ASCT	cCRE	adult	cell type	ASCT.bed
+CB	40	12	2	2	hg38	CBGA	cCRE	adult	cell type	CBGA.bed
+DLPFC	1635	380	56	34	hg38	CBGA	cCRE	adult	cell type	CBGA.bed
+DLPFC_NEUN	13664	2824	455	313	hg38	CBGA	cCRE	adult	cell type	CBGA.bed
+FP	915	100	7	4	hg38	CBGA	cCRE	adult	cell type	CBGA.bed
+FP_NEUN	9473	2160	266	160	hg38	CBGA	cCRE	adult	cell type	CBGA.bed
+OL	7258	1805	310	212	hg38	CBGA	cCRE	adult	cell type	CBGA.bed
+OL_NEUN	14563	4440	544	307	hg38	CBGA	cCRE	adult	cell type	CBGA.bed
+CB	40	24	3	3	hg38	CBGRC	cCRE	adult	cell type	CBGRC.bed
+DLPFC	1635	783	166	121	hg38	CBGRC	cCRE	adult	cell type	CBGRC.bed
+DLPFC_NEUN	13664	5988	1500	1161	hg38	CBGRC	cCRE	adult	cell type	CBGRC.bed
+FP	915	294	71	57	hg38	CBGRC	cCRE	adult	cell type	CBGRC.bed
+FP_NEUN	9473	4114	836	629	hg38	CBGRC	cCRE	adult	cell type	CBGRC.bed
+OL	7258	3644	902	701	hg38	CBGRC	cCRE	adult	cell type	CBGRC.bed
+OL_NEUN	14563	8179	1604	1137	hg38	CBGRC	cCRE	adult	cell type	CBGRC.bed
+CB	40	19	1	1	hg38	CT	cCRE	adult	cell type	CT.bed
+DLPFC	1635	1334	372	302	hg38	CT	cCRE	adult	cell type	CT.bed
+DLPFC_NEUN	13664	11125	3745	3098	hg38	CT	cCRE	adult	cell type	CT.bed
+FP	915	795	259	214	hg38	CT	cCRE	adult	cell type	CT.bed
+FP_NEUN	9473	7884	2486	2044	hg38	CT	cCRE	adult	cell type	CT.bed
+OL	7258	6032	1963	1624	hg38	CT	cCRE	adult	cell type	CT.bed
+OL_NEUN	14563	12319	3400	2663	hg38	CT	cCRE	adult	cell type	CT.bed
+CB	40	2	0	0	hg38	EC	cCRE	adult	cell type	EC.bed
+DLPFC	1635	48	4	2	hg38	EC	cCRE	adult	cell type	EC.bed
+DLPFC_NEUN	13664	271	19	8	hg38	EC	cCRE	adult	cell type	EC.bed
+FP	915	10	2	0	hg38	EC	cCRE	adult	cell type	EC.bed
+FP_NEUN	9473	234	14	8	hg38	EC	cCRE	adult	cell type	EC.bed
+OL	7258	186	21	11	hg38	EC	cCRE	adult	cell type	EC.bed
+OL_NEUN	14563	381	20	9	hg38	EC	cCRE	adult	cell type	EC.bed
+CB	40	21	2	2	hg38	ITL23	cCRE	adult	cell type	ITL23.bed
+DLPFC	1635	1476	424	346	hg38	ITL23	cCRE	adult	cell type	ITL23.bed
+DLPFC_NEUN	13664	12921	4608	3835	hg38	ITL23	cCRE	adult	cell type	ITL23.bed
+FP	915	862	291	243	hg38	ITL23	cCRE	adult	cell type	ITL23.bed
+FP_NEUN	9473	8850	2940	2440	hg38	ITL23	cCRE	adult	cell type	ITL23.bed
+OL	7258	6930	2378	1969	hg38	ITL23	cCRE	adult	cell type	ITL23.bed
+OL_NEUN	14563	13911	4142	3294	hg38	ITL23	cCRE	adult	cell type	ITL23.bed
+CB	40	21	2	2	hg38	ITL4	cCRE	adult	cell type	ITL4.bed
+DLPFC	1635	1400	413	336	hg38	ITL4	cCRE	adult	cell type	ITL4.bed
+DLPFC_NEUN	13664	12079	4270	3559	hg38	ITL4	cCRE	adult	cell type	ITL4.bed
+FP	915	834	284	237	hg38	ITL4	cCRE	adult	cell type	ITL4.bed
+FP_NEUN	9473	8459	2803	2328	hg38	ITL4	cCRE	adult	cell type	ITL4.bed
+OL	7258	6671	2292	1914	hg38	ITL4	cCRE	adult	cell type	ITL4.bed
+OL_NEUN	14563	13582	4022	3195	hg38	ITL4	cCRE	adult	cell type	ITL4.bed
+CB	40	20	1	1	hg38	ITL5	cCRE	adult	cell type	ITL5.bed
+DLPFC	1635	1452	422	343	hg38	ITL5	cCRE	adult	cell type	ITL5.bed
+DLPFC_NEUN	13664	12627	4460	3708	hg38	ITL5	cCRE	adult	cell type	ITL5.bed
+FP	915	855	288	240	hg38	ITL5	cCRE	adult	cell type	ITL5.bed
+FP_NEUN	9473	8698	2863	2376	hg38	ITL5	cCRE	adult	cell type	ITL5.bed
+OL	7258	6807	2328	1940	hg38	ITL5	cCRE	adult	cell type	ITL5.bed
+OL_NEUN	14563	13620	4003	3177	hg38	ITL5	cCRE	adult	cell type	ITL5.bed
+CB	40	20	1	1	hg38	ITL6_1	cCRE	adult	cell type	ITL6_1.bed
+DLPFC	1635	1432	407	330	hg38	ITL6_1	cCRE	adult	cell type	ITL6_1.bed
+DLPFC_NEUN	13664	12425	4381	3654	hg38	ITL6_1	cCRE	adult	cell type	ITL6_1.bed
+FP	915	840	281	233	hg38	ITL6_1	cCRE	adult	cell type	ITL6_1.bed
+FP_NEUN	9473	8583	2828	2343	hg38	ITL6_1	cCRE	adult	cell type	ITL6_1.bed
+OL	7258	6498	2174	1799	hg38	ITL6_1	cCRE	adult	cell type	ITL6_1.bed
+OL_NEUN	14563	13286	3841	3038	hg38	ITL6_1	cCRE	adult	cell type	ITL6_1.bed
+CB	40	19	1	1	hg38	LAMP5_1	cCRE	adult	cell type	LAMP5_1.bed
+DLPFC	1635	833	165	117	hg38	LAMP5_1	cCRE	adult	cell type	LAMP5_1.bed
+DLPFC_NEUN	13664	6398	1547	1170	hg38	LAMP5_1	cCRE	adult	cell type	LAMP5_1.bed
+FP	915	303	64	48	hg38	LAMP5_1	cCRE	adult	cell type	LAMP5_1.bed
+FP_NEUN	9473	4248	827	596	hg38	LAMP5_1	cCRE	adult	cell type	LAMP5_1.bed
+OL	7258	3872	942	723	hg38	LAMP5_1	cCRE	adult	cell type	LAMP5_1.bed
+OL_NEUN	14563	8443	1610	1134	hg38	LAMP5_1	cCRE	adult	cell type	LAMP5_1.bed
+CB	40	25	2	2	hg38	MGC	cCRE	adult	cell type	MGC.bed
+DLPFC	1635	724	143	98	hg38	MGC	cCRE	adult	cell type	MGC.bed
+DLPFC_NEUN	13664	5337	1309	992	hg38	MGC	cCRE	adult	cell type	MGC.bed
+FP	915	201	35	23	hg38	MGC	cCRE	adult	cell type	MGC.bed
+FP_NEUN	9473	3474	634	452	hg38	MGC	cCRE	adult	cell type	MGC.bed
+OL	7258	3281	793	597	hg38	MGC	cCRE	adult	cell type	MGC.bed
+OL_NEUN	14563	7352	1356	919	hg38	MGC	cCRE	adult	cell type	MGC.bed
+CB	40	18	1	1	hg38	NP	cCRE	adult	cell type	NP.bed
+DLPFC	1635	926	229	184	hg38	NP	cCRE	adult	cell type	NP.bed
+DLPFC_NEUN	13664	7014	2034	1625	hg38	NP	cCRE	adult	cell type	NP.bed
+FP	915	439	132	110	hg38	NP	cCRE	adult	cell type	NP.bed
+FP_NEUN	9473	5020	1281	1007	hg38	NP	cCRE	adult	cell type	NP.bed
+OL	7258	4162	1210	977	hg38	NP	cCRE	adult	cell type	NP.bed
+OL_NEUN	14563	9006	2017	1480	hg38	NP	cCRE	adult	cell type	NP.bed
+CB	40	26	3	3	hg38	OGC	cCRE	adult	cell type	OGC.bed
+DLPFC	1635	898	177	129	hg38	OGC	cCRE	adult	cell type	OGC.bed
+DLPFC_NEUN	13664	6768	1740	1354	hg38	OGC	cCRE	adult	cell type	OGC.bed
+FP	915	312	72	58	hg38	OGC	cCRE	adult	cell type	OGC.bed
+FP_NEUN	9473	4325	888	655	hg38	OGC	cCRE	adult	cell type	OGC.bed
+OL	7258	4143	1056	821	hg38	OGC	cCRE	adult	cell type	OGC.bed
+OL_NEUN	14563	8498	1700	1202	hg38	OGC	cCRE	adult	cell type	OGC.bed
+CB	40	24	3	3	hg38	OPC	cCRE	adult	cell type	OPC.bed
+DLPFC	1635	847	166	116	hg38	OPC	cCRE	adult	cell type	OPC.bed
+DLPFC_NEUN	13664	6514	1565	1181	hg38	OPC	cCRE	adult	cell type	OPC.bed
+FP	915	295	55	41	hg38	OPC	cCRE	adult	cell type	OPC.bed
+FP_NEUN	9473	4285	816	583	hg38	OPC	cCRE	adult	cell type	OPC.bed
+OL	7258	3993	971	730	hg38	OPC	cCRE	adult	cell type	OPC.bed
+OL_NEUN	14563	8651	1691	1190	hg38	OPC	cCRE	adult	cell type	OPC.bed
+CB	40	0	0	0	hg38	PER	cCRE	adult	cell type	PER.bed
+DLPFC	1635	2	0	0	hg38	PER	cCRE	adult	cell type	PER.bed
+DLPFC_NEUN	13664	24	3	2	hg38	PER	cCRE	adult	cell type	PER.bed
+FP	915	0	0	0	hg38	PER	cCRE	adult	cell type	PER.bed
+FP_NEUN	9473	25	3	1	hg38	PER	cCRE	adult	cell type	PER.bed
+OL	7258	15	4	3	hg38	PER	cCRE	adult	cell type	PER.bed
+OL_NEUN	14563	44	2	1	hg38	PER	cCRE	adult	cell type	PER.bed
+CB	40	21	3	3	hg38	PVALB	cCRE	adult	cell type	PVALB.bed
+DLPFC	1635	1074	239	182	hg38	PVALB	cCRE	adult	cell type	PVALB.bed
+DLPFC_NEUN	13664	8435	2344	1840	hg38	PVALB	cCRE	adult	cell type	PVALB.bed
+FP	915	463	117	96	hg38	PVALB	cCRE	adult	cell type	PVALB.bed
+FP_NEUN	9473	5546	1330	1018	hg38	PVALB	cCRE	adult	cell type	PVALB.bed
+OL	7258	4919	1367	1089	hg38	PVALB	cCRE	adult	cell type	PVALB.bed
+OL_NEUN	14563	10297	2387	1764	hg38	PVALB	cCRE	adult	cell type	PVALB.bed
+CB	40	21	2	2	hg38	SST	cCRE	adult	cell type	SST.bed
+DLPFC	1635	1040	231	175	hg38	SST	cCRE	adult	cell type	SST.bed
+DLPFC_NEUN	13664	8301	2289	1806	hg38	SST	cCRE	adult	cell type	SST.bed
+FP	915	472	115	94	hg38	SST	cCRE	adult	cell type	SST.bed
+FP_NEUN	9473	5509	1297	1004	hg38	SST	cCRE	adult	cell type	SST.bed
+OL	7258	4702	1264	998	hg38	SST	cCRE	adult	cell type	SST.bed
+OL_NEUN	14563	10081	2268	1664	hg38	SST	cCRE	adult	cell type	SST.bed
+CB	40	6	1	1	hg38	SUB	cCRE	adult	cell type	SUB.bed
+DLPFC	1635	137	21	15	hg38	SUB	cCRE	adult	cell type	SUB.bed
+DLPFC_NEUN	13664	925	145	107	hg38	SUB	cCRE	adult	cell type	SUB.bed
+FP	915	34	4	4	hg38	SUB	cCRE	adult	cell type	SUB.bed
+FP_NEUN	9473	751	114	80	hg38	SUB	cCRE	adult	cell type	SUB.bed
+OL	7258	609	92	65	hg38	SUB	cCRE	adult	cell type	SUB.bed
+OL_NEUN	14563	1186	135	89	hg38	SUB	cCRE	adult	cell type	SUB.bed
+CB	40	13	1	1	hg38	THMGA	cCRE	adult	cell type	THMGA.bed
+DLPFC	1635	385	59	37	hg38	THMGA	cCRE	adult	cell type	THMGA.bed
+DLPFC_NEUN	13664	2705	425	275	hg38	THMGA	cCRE	adult	cell type	THMGA.bed
+FP	915	104	14	5	hg38	THMGA	cCRE	adult	cell type	THMGA.bed
+FP_NEUN	9473	2044	239	141	hg38	THMGA	cCRE	adult	cell type	THMGA.bed
+OL	7258	1785	313	210	hg38	THMGA	cCRE	adult	cell type	THMGA.bed
+OL_NEUN	14563	4184	508	293	hg38	THMGA	cCRE	adult	cell type	THMGA.bed
+CB	40	22	2	2	hg38	VIP	cCRE	adult	cell type	VIP.bed
+DLPFC	1635	900	191	143	hg38	VIP	cCRE	adult	cell type	VIP.bed
+DLPFC_NEUN	13664	6943	1768	1361	hg38	VIP	cCRE	adult	cell type	VIP.bed
+FP	915	355	70	53	hg38	VIP	cCRE	adult	cell type	VIP.bed
+FP_NEUN	9473	4679	979	753	hg38	VIP	cCRE	adult	cell type	VIP.bed
+OL	7258	4148	1079	849	hg38	VIP	cCRE	adult	cell type	VIP.bed
+OL_NEUN	14563	9033	1876	1342	hg38	VIP	cCRE	adult	cell type	VIP.bed
+GSE201433_E17.5_cortex	8674	4311	351	258	mm10	ASCG	cCRE	adult	cell type	ASCG.bed
+GSE222608_cortical_neurons	14952	8033	2760	2239	mm10	ASCG	cCRE	adult	cell type	ASCG.bed
+GSE68910.SATB2.cortex	612	404	41	31	mm10	ASCG	cCRE	adult	cell type	ASCG.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	28	3	2	mm10	ASCG	cCRE	adult	cell type	ASCG.bed
+GSE201433_E17.5_cortex	8674	4248	335	242	mm10	ASCN	cCRE	adult	cell type	ASCN.bed
+GSE222608_cortical_neurons	14952	8112	2775	2254	mm10	ASCN	cCRE	adult	cell type	ASCN.bed
+GSE68910.SATB2.cortex	612	344	36	27	mm10	ASCN	cCRE	adult	cell type	ASCN.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	24	3	2	mm10	ASCN	cCRE	adult	cell type	ASCN.bed
+GSE201433_E17.5_cortex	8674	4354	355	263	mm10	ASCW	cCRE	adult	cell type	ASCW.bed
+GSE222608_cortical_neurons	14952	8049	2763	2245	mm10	ASCW	cCRE	adult	cell type	ASCW.bed
+GSE68910.SATB2.cortex	612	425	42	32	mm10	ASCW	cCRE	adult	cell type	ASCW.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	27	4	3	mm10	ASCW	cCRE	adult	cell type	ASCW.bed
+GSE201433_E17.5_cortex	8674	6412	840	668	mm10	CA1GL1	cCRE	adult	cell type	CA1GL1.bed
+GSE222608_cortical_neurons	14952	7819	2722	2232	mm10	CA1GL1	cCRE	adult	cell type	CA1GL1.bed
+GSE68910.SATB2.cortex	612	234	20	15	mm10	CA1GL1	cCRE	adult	cell type	CA1GL1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	27	4	3	mm10	CA1GL1	cCRE	adult	cell type	CA1GL1.bed
+GSE201433_E17.5_cortex	8674	6581	882	699	mm10	CA1GL2	cCRE	adult	cell type	CA1GL2.bed
+GSE222608_cortical_neurons	14952	7892	2751	2249	mm10	CA1GL2	cCRE	adult	cell type	CA1GL2.bed
+GSE68910.SATB2.cortex	612	248	22	17	mm10	CA1GL2	cCRE	adult	cell type	CA1GL2.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	37	5	4	mm10	CA1GL2	cCRE	adult	cell type	CA1GL2.bed
+GSE201433_E17.5_cortex	8674	5863	721	560	mm10	CA1GL3	cCRE	adult	cell type	CA1GL3.bed
+GSE222608_cortical_neurons	14952	7649	2670	2195	mm10	CA1GL3	cCRE	adult	cell type	CA1GL3.bed
+GSE68910.SATB2.cortex	612	194	19	14	mm10	CA1GL3	cCRE	adult	cell type	CA1GL3.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	30	4	3	mm10	CA1GL3	cCRE	adult	cell type	CA1GL3.bed
+GSE201433_E17.5_cortex	8674	6225	798	629	mm10	CA3GL1	cCRE	adult	cell type	CA3GL1.bed
+GSE222608_cortical_neurons	14952	8150	2820	2298	mm10	CA3GL1	cCRE	adult	cell type	CA3GL1.bed
+GSE68910.SATB2.cortex	612	254	18	13	mm10	CA3GL1	cCRE	adult	cell type	CA3GL1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	42	8	7	mm10	CA3GL1	cCRE	adult	cell type	CA3GL1.bed
+GSE201433_E17.5_cortex	8674	6079	718	558	mm10	CA3GL2	cCRE	adult	cell type	CA3GL2.bed
+GSE222608_cortical_neurons	14952	8306	2898	2363	mm10	CA3GL2	cCRE	adult	cell type	CA3GL2.bed
+GSE68910.SATB2.cortex	612	262	20	15	mm10	CA3GL2	cCRE	adult	cell type	CA3GL2.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	39	8	7	mm10	CA3GL2	cCRE	adult	cell type	CA3GL2.bed
+GSE201433_E17.5_cortex	8674	5610	649	514	mm10	CTGL1	cCRE	adult	cell type	CTGL1.bed
+GSE222608_cortical_neurons	14952	7947	2788	2290	mm10	CTGL1	cCRE	adult	cell type	CTGL1.bed
+GSE68910.SATB2.cortex	612	163	12	8	mm10	CTGL1	cCRE	adult	cell type	CTGL1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	29	3	2	mm10	CTGL1	cCRE	adult	cell type	CTGL1.bed
+GSE201433_E17.5_cortex	8674	4684	394	290	mm10	D1MSN1	cCRE	adult	cell type	D1MSN1.bed
+GSE222608_cortical_neurons	14952	7695	2618	2143	mm10	D1MSN1	cCRE	adult	cell type	D1MSN1.bed
+GSE68910.SATB2.cortex	612	179	15	10	mm10	D1MSN1	cCRE	adult	cell type	D1MSN1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	26	2	1	mm10	D1MSN1	cCRE	adult	cell type	D1MSN1.bed
+GSE201433_E17.5_cortex	8674	4617	401	296	mm10	D2MSN1	cCRE	adult	cell type	D2MSN1.bed
+GSE222608_cortical_neurons	14952	7371	2490	2024	mm10	D2MSN1	cCRE	adult	cell type	D2MSN1.bed
+GSE68910.SATB2.cortex	612	155	14	10	mm10	D2MSN1	cCRE	adult	cell type	D2MSN1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	24	2	1	mm10	D2MSN1	cCRE	adult	cell type	D2MSN1.bed
+GSE201433_E17.5_cortex	8674	5702	622	489	mm10	DGGR	cCRE	adult	cell type	DGGR.bed
+GSE222608_cortical_neurons	14952	7944	2749	2241	mm10	DGGR	cCRE	adult	cell type	DGGR.bed
+GSE68910.SATB2.cortex	612	246	23	17	mm10	DGGR	cCRE	adult	cell type	DGGR.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	38	4	3	mm10	DGGR	cCRE	adult	cell type	DGGR.bed
+GSE201433_E17.5_cortex	8674	5642	662	527	mm10	ITL23GL1	cCRE	adult	cell type	ITL23GL1.bed
+GSE222608_cortical_neurons	14952	8079	2798	2293	mm10	ITL23GL1	cCRE	adult	cell type	ITL23GL1.bed
+GSE68910.SATB2.cortex	612	196	17	12	mm10	ITL23GL1	cCRE	adult	cell type	ITL23GL1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	31	4	3	mm10	ITL23GL1	cCRE	adult	cell type	ITL23GL1.bed
+GSE201433_E17.5_cortex	8674	5865	690	545	mm10	ITL23GL2	cCRE	adult	cell type	ITL23GL2.bed
+GSE222608_cortical_neurons	14952	7839	2723	2222	mm10	ITL23GL2	cCRE	adult	cell type	ITL23GL2.bed
+GSE68910.SATB2.cortex	612	202	20	15	mm10	ITL23GL2	cCRE	adult	cell type	ITL23GL2.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	32	4	3	mm10	ITL23GL2	cCRE	adult	cell type	ITL23GL2.bed
+GSE201433_E17.5_cortex	8674	5782	660	523	mm10	ITL23GL3	cCRE	adult	cell type	ITL23GL3.bed
+GSE222608_cortical_neurons	14952	7841	2726	2228	mm10	ITL23GL3	cCRE	adult	cell type	ITL23GL3.bed
+GSE68910.SATB2.cortex	612	212	19	14	mm10	ITL23GL3	cCRE	adult	cell type	ITL23GL3.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	31	3	2	mm10	ITL23GL3	cCRE	adult	cell type	ITL23GL3.bed
+GSE201433_E17.5_cortex	8674	5363	589	456	mm10	ITL4GL1	cCRE	adult	cell type	ITL4GL1.bed
+GSE222608_cortical_neurons	14952	8023	2786	2276	mm10	ITL4GL1	cCRE	adult	cell type	ITL4GL1.bed
+GSE68910.SATB2.cortex	612	172	17	11	mm10	ITL4GL1	cCRE	adult	cell type	ITL4GL1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	32	4	3	mm10	ITL4GL1	cCRE	adult	cell type	ITL4GL1.bed
+GSE201433_E17.5_cortex	8674	5879	722	571	mm10	ITL5GL1	cCRE	adult	cell type	ITL5GL1.bed
+GSE222608_cortical_neurons	14952	7955	2769	2272	mm10	ITL5GL1	cCRE	adult	cell type	ITL5GL1.bed
+GSE68910.SATB2.cortex	612	203	22	16	mm10	ITL5GL1	cCRE	adult	cell type	ITL5GL1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	32	7	6	mm10	ITL5GL1	cCRE	adult	cell type	ITL5GL1.bed
+GSE201433_E17.5_cortex	8674	5018	487	364	mm10	LAMGA1	cCRE	adult	cell type	LAMGA1.bed
+GSE222608_cortical_neurons	14952	8210	2779	2274	mm10	LAMGA1	cCRE	adult	cell type	LAMGA1.bed
+GSE68910.SATB2.cortex	612	303	27	21	mm10	LAMGA1	cCRE	adult	cell type	LAMGA1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	21	2	1	mm10	LAMGA1	cCRE	adult	cell type	LAMGA1.bed
+GSE201433_E17.5_cortex	8674	3522	264	188	mm10	MGL	cCRE	adult	cell type	MGL.bed
+GSE222608_cortical_neurons	14952	6060	2161	1753	mm10	MGL	cCRE	adult	cell type	MGL.bed
+GSE68910.SATB2.cortex	612	95	6	4	mm10	MGL	cCRE	adult	cell type	MGL.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	31	6	5	mm10	MGL	cCRE	adult	cell type	MGL.bed
+GSE201433_E17.5_cortex	8674	4036	302	214	mm10	MOL	cCRE	adult	cell type	MOL.bed
+GSE222608_cortical_neurons	14952	7203	2502	2031	mm10	MOL	cCRE	adult	cell type	MOL.bed
+GSE68910.SATB2.cortex	612	235	18	12	mm10	MOL	cCRE	adult	cell type	MOL.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	24	3	2	mm10	MOL	cCRE	adult	cell type	MOL.bed
+GSE201433_E17.5_cortex	8674	5086	526	400	mm10	NPGL1	cCRE	adult	cell type	NPGL1.bed
+GSE222608_cortical_neurons	14952	7915	2669	2182	mm10	NPGL1	cCRE	adult	cell type	NPGL1.bed
+GSE68910.SATB2.cortex	612	145	10	7	mm10	NPGL1	cCRE	adult	cell type	NPGL1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	28	3	2	mm10	NPGL1	cCRE	adult	cell type	NPGL1.bed
+GSE201433_E17.5_cortex	8674	4569	358	258	mm10	OPC	cCRE	adult	cell type	OPC.bed
+GSE222608_cortical_neurons	14952	8235	2754	2231	mm10	OPC	cCRE	adult	cell type	OPC.bed
+GSE68910.SATB2.cortex	612	294	25	21	mm10	OPC	cCRE	adult	cell type	OPC.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	21	3	2	mm10	OPC	cCRE	adult	cell type	OPC.bed
+GSE201433_E17.5_cortex	8674	3951	283	201	mm10	PER	cCRE	adult	cell type	PER.bed
+GSE222608_cortical_neurons	14952	7301	2492	2017	mm10	PER	cCRE	adult	cell type	PER.bed
+GSE68910.SATB2.cortex	612	143	12	8	mm10	PER	cCRE	adult	cell type	PER.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	28	4	3	mm10	PER	cCRE	adult	cell type	PER.bed
+GSE201433_E17.5_cortex	8674	4793	437	322	mm10	PVGA1	cCRE	adult	cell type	PVGA1.bed
+GSE222608_cortical_neurons	14952	8108	2725	2221	mm10	PVGA1	cCRE	adult	cell type	PVGA1.bed
+GSE68910.SATB2.cortex	612	177	12	9	mm10	PVGA1	cCRE	adult	cell type	PVGA1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	26	3	2	mm10	PVGA1	cCRE	adult	cell type	PVGA1.bed
+GSE201433_E17.5_cortex	8674	4766	435	321	mm10	PVGA2	cCRE	adult	cell type	PVGA2.bed
+GSE222608_cortical_neurons	14952	8350	2820	2307	mm10	PVGA2	cCRE	adult	cell type	PVGA2.bed
+GSE68910.SATB2.cortex	612	175	15	10	mm10	PVGA2	cCRE	adult	cell type	PVGA2.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	32	4	3	mm10	PVGA2	cCRE	adult	cell type	PVGA2.bed
+GSE201433_E17.5_cortex	8674	3300	239	165	mm10	PVM	cCRE	adult	cell type	PVM.bed
+GSE222608_cortical_neurons	14952	5199	1850	1491	mm10	PVM	cCRE	adult	cell type	PVM.bed
+GSE68910.SATB2.cortex	612	84	6	4	mm10	PVM	cCRE	adult	cell type	PVM.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	25	4	3	mm10	PVM	cCRE	adult	cell type	PVM.bed
+GSE201433_E17.5_cortex	8674	5014	506	372	mm10	SSTGA1	cCRE	adult	cell type	SSTGA1.bed
+GSE222608_cortical_neurons	14952	8136	2750	2245	mm10	SSTGA1	cCRE	adult	cell type	SSTGA1.bed
+GSE68910.SATB2.cortex	612	164	15	12	mm10	SSTGA1	cCRE	adult	cell type	SSTGA1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	26	2	1	mm10	SSTGA1	cCRE	adult	cell type	SSTGA1.bed
+GSE201433_E17.5_cortex	8674	5006	478	357	mm10	SSTGA2	cCRE	adult	cell type	SSTGA2.bed
+GSE222608_cortical_neurons	14952	8124	2724	2224	mm10	SSTGA2	cCRE	adult	cell type	SSTGA2.bed
+GSE68910.SATB2.cortex	612	186	17	14	mm10	SSTGA2	cCRE	adult	cell type	SSTGA2.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	27	2	1	mm10	SSTGA2	cCRE	adult	cell type	SSTGA2.bed
+GSE201433_E17.5_cortex	8674	3676	253	180	mm10	VEC	cCRE	adult	cell type	VEC.bed
+GSE222608_cortical_neurons	14952	6399	2152	1735	mm10	VEC	cCRE	adult	cell type	VEC.bed
+GSE68910.SATB2.cortex	612	127	11	5	mm10	VEC	cCRE	adult	cell type	VEC.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	28	3	2	mm10	VEC	cCRE	adult	cell type	VEC.bed
+GSE201433_E17.5_cortex	8674	5120	487	361	mm10	VIPGA1	cCRE	adult	cell type	VIPGA1.bed
+GSE222608_cortical_neurons	14952	8484	2910	2383	mm10	VIPGA1	cCRE	adult	cell type	VIPGA1.bed
+GSE68910.SATB2.cortex	612	312	36	28	mm10	VIPGA1	cCRE	adult	cell type	VIPGA1.bed
+GSE77005.SATB2.hippocampus_primary-neuron	476	32	3	2	mm10	VIPGA1	cCRE	adult	cell type	VIPGA1.bed
+GSE201433_E17.5_cortex	8674	4860	357	268	mm10	forebrain E13.5	ENCODE	E13.5	forebrain	ENCSR903GMO ENCFF268NCW
+GSE222608_cortical_neurons	14952	7391	2106	1670	mm10	forebrain E13.5	ENCODE	E13.5	forebrain	ENCSR903GMO ENCFF268NCW
+GSE68910.SATB2.cortex	612	509	50	40	mm10	forebrain E13.5	ENCODE	E13.5	forebrain	ENCSR903GMO ENCFF268NCW
+GSE77005.SATB2.hippocampus_primary-neuron	476	16	1	0	mm10	forebrain E13.5	ENCODE	E13.5	forebrain	ENCSR903GMO ENCFF268NCW
+GSE201433_E17.5_cortex	8674	4261	268	194	mm10	forebrain E12.5	ENCODE	E12.5	forebrain	ENCSR559FAJ ENCFF822ZQE
+GSE222608_cortical_neurons	14952	6931	1925	1518	mm10	forebrain E12.5	ENCODE	E12.5	forebrain	ENCSR559FAJ ENCFF822ZQE
+GSE68910.SATB2.cortex	612	328	21	15	mm10	forebrain E12.5	ENCODE	E12.5	forebrain	ENCSR559FAJ ENCFF822ZQE
+GSE77005.SATB2.hippocampus_primary-neuron	476	18	2	1	mm10	forebrain E12.5	ENCODE	E12.5	forebrain	ENCSR559FAJ ENCFF822ZQE
+GSE201433_E17.5_cortex	8674	6017	702	550	mm10	forebrain P0	ENCODE	P0	forebrain	ENCSR310MLB ENCFF624GUH
+GSE222608_cortical_neurons	14952	8327	2053	1561	mm10	forebrain P0	ENCODE	P0	forebrain	ENCSR310MLB ENCFF624GUH
+GSE68910.SATB2.cortex	612	377	27	23	mm10	forebrain P0	ENCODE	P0	forebrain	ENCSR310MLB ENCFF624GUH
+GSE77005.SATB2.hippocampus_primary-neuron	476	19	4	3	mm10	forebrain P0	ENCODE	P0	forebrain	ENCSR310MLB ENCFF624GUH
+GSE201433_E17.5_cortex	8674	6108	694	555	mm10	forebrain E16.5	ENCODE	E16.5	forebrain	ENCSR836PUC ENCFF477UEA
+GSE222608_cortical_neurons	14952	7970	2144	1697	mm10	forebrain E16.5	ENCODE	E16.5	forebrain	ENCSR836PUC ENCFF477UEA
+GSE68910.SATB2.cortex	612	554	53	44	mm10	forebrain E16.5	ENCODE	E16.5	forebrain	ENCSR836PUC ENCFF477UEA
+GSE77005.SATB2.hippocampus_primary-neuron	476	14	3	2	mm10	forebrain E16.5	ENCODE	E16.5	forebrain	ENCSR836PUC ENCFF477UEA
+GSE201433_E17.5_cortex	8674	5009	393	292	mm10	forebrain E14.5	ENCODE	E14.5	forebrain	ENCSR810HQR ENCFF776MOH
+GSE222608_cortical_neurons	14952	7667	2188	1767	mm10	forebrain E14.5	ENCODE	E14.5	forebrain	ENCSR810HQR ENCFF776MOH
+GSE68910.SATB2.cortex	612	535	51	40	mm10	forebrain E14.5	ENCODE	E14.5	forebrain	ENCSR810HQR ENCFF776MOH
+GSE77005.SATB2.hippocampus_primary-neuron	476	15	2	1	mm10	forebrain E14.5	ENCODE	E14.5	forebrain	ENCSR810HQR ENCFF776MOH
+GSE201433_E17.5_cortex	8674	5638	562	441	mm10	forebrain E15.5	ENCODE	E15.5	forebrain	ENCSR976LWP ENCFF116TWU
+GSE222608_cortical_neurons	14952	7622	2228	1794	mm10	forebrain E15.5	ENCODE	E15.5	forebrain	ENCSR976LWP ENCFF116TWU
+GSE68910.SATB2.cortex	612	531	48	38	mm10	forebrain E15.5	ENCODE	E15.5	forebrain	ENCSR976LWP ENCFF116TWU
+GSE77005.SATB2.hippocampus_primary-neuron	476	16	1	0	mm10	forebrain E15.5	ENCODE	E15.5	forebrain	ENCSR976LWP ENCFF116TWU
+GSE201433_E17.5_cortex	8674	4235	255	182	mm10	forebrain E11.5	ENCODE	E11.5	forebrain	ENCSR273UFV ENCFF337QKU
+GSE222608_cortical_neurons	14952	6895	1827	1443	mm10	forebrain E11.5	ENCODE	E11.5	forebrain	ENCSR273UFV ENCFF337QKU
+GSE68910.SATB2.cortex	612	409	31	24	mm10	forebrain E11.5	ENCODE	E11.5	forebrain	ENCSR273UFV ENCFF337QKU
+GSE77005.SATB2.hippocampus_primary-neuron	476	19	2	1	mm10	forebrain E11.5	ENCODE	E11.5	forebrain	ENCSR273UFV ENCFF337QKU
+GSE201433_E17.5_cortex	8674	3886	231	162	mm10	midbrain P0	ENCODE	P0	midbrain	ENCSR211OCS ENCFF071YFF
+GSE222608_cortical_neurons	14952	6512	1605	1231	mm10	midbrain P0	ENCODE	P0	midbrain	ENCSR211OCS ENCFF071YFF
+GSE68910.SATB2.cortex	612	163	11	7	mm10	midbrain P0	ENCODE	P0	midbrain	ENCSR211OCS ENCFF071YFF
+GSE77005.SATB2.hippocampus_primary-neuron	476	17	3	2	mm10	midbrain P0	ENCODE	P0	midbrain	ENCSR211OCS ENCFF071YFF
+GSE201433_E17.5_cortex	8674	3964	231	157	mm10	midbrain E14.5	ENCODE	E14.5	midbrain	ENCSR384JBF ENCFF507HYG
+GSE222608_cortical_neurons	14952	6104	1495	1156	mm10	midbrain E14.5	ENCODE	E14.5	midbrain	ENCSR384JBF ENCFF507HYG
+GSE68910.SATB2.cortex	612	238	15	13	mm10	midbrain E14.5	ENCODE	E14.5	midbrain	ENCSR384JBF ENCFF507HYG
+GSE77005.SATB2.hippocampus_primary-neuron	476	13	1	0	mm10	midbrain E14.5	ENCODE	E14.5	midbrain	ENCSR384JBF ENCFF507HYG
+GSE201433_E17.5_cortex	8674	4362	292	204	mm10	midbrain E16.5	ENCODE	E16.5	midbrain	ENCSR096JCC ENCFF466FLA
+GSE222608_cortical_neurons	14952	7115	2030	1654	mm10	midbrain E16.5	ENCODE	E16.5	midbrain	ENCSR096JCC ENCFF466FLA
+GSE68910.SATB2.cortex	612	302	20	15	mm10	midbrain E16.5	ENCODE	E16.5	midbrain	ENCSR096JCC ENCFF466FLA
+GSE77005.SATB2.hippocampus_primary-neuron	476	15	2	1	mm10	midbrain E16.5	ENCODE	E16.5	midbrain	ENCSR096JCC ENCFF466FLA
+GSE201433_E17.5_cortex	8674	4480	312	222	mm10	midbrain E15.5	ENCODE	E15.5	midbrain	ENCSR468GUI ENCFF223UAD
+GSE222608_cortical_neurons	14952	7316	2150	1757	mm10	midbrain E15.5	ENCODE	E15.5	midbrain	ENCSR468GUI ENCFF223UAD
+GSE68910.SATB2.cortex	612	315	23	19	mm10	midbrain E15.5	ENCODE	E15.5	midbrain	ENCSR468GUI ENCFF223UAD
+GSE77005.SATB2.hippocampus_primary-neuron	476	19	3	2	mm10	midbrain E15.5	ENCODE	E15.5	midbrain	ENCSR468GUI ENCFF223UAD
+GSE201433_E17.5_cortex	8674	4245	264	190	mm10	midbrain E11.5	ENCODE	E11.5	midbrain	ENCSR382RUC ENCFF016FUK
+GSE222608_cortical_neurons	14952	7241	1995	1613	mm10	midbrain E11.5	ENCODE	E11.5	midbrain	ENCSR382RUC ENCFF016FUK
+GSE68910.SATB2.cortex	612	309	19	16	mm10	midbrain E11.5	ENCODE	E11.5	midbrain	ENCSR382RUC ENCFF016FUK
+GSE77005.SATB2.hippocampus_primary-neuron	476	26	4	3	mm10	midbrain E11.5	ENCODE	E11.5	midbrain	ENCSR382RUC ENCFF016FUK
+GSE201433_E17.5_cortex	8674	4251	268	194	mm10	midbrain E12.5	ENCODE	E12.5	midbrain	ENCSR154BXN ENCFF015YRF
+GSE222608_cortical_neurons	14952	6839	1837	1451	mm10	midbrain E12.5	ENCODE	E12.5	midbrain	ENCSR154BXN ENCFF015YRF
+GSE68910.SATB2.cortex	612	336	22	18	mm10	midbrain E12.5	ENCODE	E12.5	midbrain	ENCSR154BXN ENCFF015YRF
+GSE77005.SATB2.hippocampus_primary-neuron	476	22	3	2	mm10	midbrain E12.5	ENCODE	E12.5	midbrain	ENCSR154BXN ENCFF015YRF
+GSE201433_E17.5_cortex	8674	4493	297	214	mm10	midbrain E13.5	ENCODE	E13.5	midbrain	ENCSR819QOJ ENCFF656LAK
+GSE222608_cortical_neurons	14952	7727	2268	1822	mm10	midbrain E13.5	ENCODE	E13.5	midbrain	ENCSR819QOJ ENCFF656LAK
+GSE68910.SATB2.cortex	612	375	25	20	mm10	midbrain E13.5	ENCODE	E13.5	midbrain	ENCSR819QOJ ENCFF656LAK
+GSE77005.SATB2.hippocampus_primary-neuron	476	23	4	3	mm10	midbrain E13.5	ENCODE	E13.5	midbrain	ENCSR819QOJ ENCFF656LAK
+GSE201433_E17.5_cortex	8674	4292	278	201	mm10	hindbrain E13.5	ENCODE	E13.5	hindbrain	ENCSR176BYZ ENCFF875HXI
+GSE222608_cortical_neurons	14952	7090	1981	1576	mm10	hindbrain E13.5	ENCODE	E13.5	hindbrain	ENCSR176BYZ ENCFF875HXI
+GSE68910.SATB2.cortex	612	308	20	15	mm10	hindbrain E13.5	ENCODE	E13.5	hindbrain	ENCSR176BYZ ENCFF875HXI
+GSE77005.SATB2.hippocampus_primary-neuron	476	21	2	1	mm10	hindbrain E13.5	ENCODE	E13.5	hindbrain	ENCSR176BYZ ENCFF875HXI
+GSE201433_E17.5_cortex	8674	4163	258	184	mm10	hindbrain E14.5	ENCODE	E14.5	hindbrain	ENCSR798FDL ENCFF672ZUG
+GSE222608_cortical_neurons	14952	6723	1691	1307	mm10	hindbrain E14.5	ENCODE	E14.5	hindbrain	ENCSR798FDL ENCFF672ZUG
+GSE68910.SATB2.cortex	612	256	17	13	mm10	hindbrain E14.5	ENCODE	E14.5	hindbrain	ENCSR798FDL ENCFF672ZUG
+GSE77005.SATB2.hippocampus_primary-neuron	476	15	1	0	mm10	hindbrain E14.5	ENCODE	E14.5	hindbrain	ENCSR798FDL ENCFF672ZUG
+GSE201433_E17.5_cortex	8674	4461	294	211	mm10	hindbrain P0	ENCODE	P0	hindbrain	ENCSR312LQX ENCFF361TVF
+GSE222608_cortical_neurons	14952	7810	2030	1586	mm10	hindbrain P0	ENCODE	P0	hindbrain	ENCSR312LQX ENCFF361TVF
+GSE68910.SATB2.cortex	612	293	21	14	mm10	hindbrain P0	ENCODE	P0	hindbrain	ENCSR312LQX ENCFF361TVF
+GSE77005.SATB2.hippocampus_primary-neuron	476	18	3	2	mm10	hindbrain P0	ENCODE	P0	hindbrain	ENCSR312LQX ENCFF361TVF
+GSE201433_E17.5_cortex	8674	4233	277	203	mm10	hindbrain E11.5	ENCODE	E11.5	hindbrain	ENCSR012YAB ENCFF684VWY
+GSE222608_cortical_neurons	14952	6903	1944	1560	mm10	hindbrain E11.5	ENCODE	E11.5	hindbrain	ENCSR012YAB ENCFF684VWY
+GSE68910.SATB2.cortex	612	304	19	14	mm10	hindbrain E11.5	ENCODE	E11.5	hindbrain	ENCSR012YAB ENCFF684VWY
+GSE77005.SATB2.hippocampus_primary-neuron	476	26	3	2	mm10	hindbrain E11.5	ENCODE	E11.5	hindbrain	ENCSR012YAB ENCFF684VWY
+GSE201433_E17.5_cortex	8674	4259	272	188	mm10	hindbrain E15.5	ENCODE	E15.5	hindbrain	ENCSR662KNY ENCFF359TLQ
+GSE222608_cortical_neurons	14952	7098	1864	1457	mm10	hindbrain E15.5	ENCODE	E15.5	hindbrain	ENCSR662KNY ENCFF359TLQ
+GSE68910.SATB2.cortex	612	303	21	15	mm10	hindbrain E15.5	ENCODE	E15.5	hindbrain	ENCSR662KNY ENCFF359TLQ
+GSE77005.SATB2.hippocampus_primary-neuron	476	12	1	0	mm10	hindbrain E15.5	ENCODE	E15.5	hindbrain	ENCSR662KNY ENCFF359TLQ
+GSE201433_E17.5_cortex	8674	4620	323	231	mm10	hindbrain E16.5	ENCODE	E16.5	hindbrain	ENCSR623GSD ENCFF708MHD
+GSE222608_cortical_neurons	14952	7885	2173	1709	mm10	hindbrain E16.5	ENCODE	E16.5	hindbrain	ENCSR623GSD ENCFF708MHD
+GSE68910.SATB2.cortex	612	365	30	22	mm10	hindbrain E16.5	ENCODE	E16.5	hindbrain	ENCSR623GSD ENCFF708MHD
+GSE77005.SATB2.hippocampus_primary-neuron	476	20	3	2	mm10	hindbrain E16.5	ENCODE	E16.5	hindbrain	ENCSR623GSD ENCFF708MHD
+GSE201433_E17.5_cortex	8674	4316	274	200	mm10	hindbrain E12.5	ENCODE	E12.5	hindbrain	ENCSR088UYE ENCFF342IPN
+GSE222608_cortical_neurons	14952	7124	1974	1589	mm10	hindbrain E12.5	ENCODE	E12.5	hindbrain	ENCSR088UYE ENCFF342IPN
+GSE68910.SATB2.cortex	612	346	22	17	mm10	hindbrain E12.5	ENCODE	E12.5	hindbrain	ENCSR088UYE ENCFF342IPN
+GSE77005.SATB2.hippocampus_primary-neuron	476	23	3	2	mm10	hindbrain E12.5	ENCODE	E12.5	hindbrain	ENCSR088UYE ENCFF342IPN

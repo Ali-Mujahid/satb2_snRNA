@@ -1,0 +1,6 @@
+start	end	URL	sha256
+109340000	109350000	https://api.genome.ucsc.edu/getData/track?genome=rheMac8;track=rmsk;chrom=chr2;start=109340000;end=109350000	05f0f1396f33c95f88d6e9074b97e9c75059e548b98e490271394a5a46e8c1c3
+134290000	134300000	https://api.genome.ucsc.edu/getData/track?genome=rheMac8;track=rmsk;chrom=chr2;start=134290000;end=134300000	ccc8c07ba9cd57092f5d4bf880b951cb942cd4bc2dea05da299e7fd04a7983bc
+134740000	134750000	https://api.genome.ucsc.edu/getData/track?genome=rheMac8;track=rmsk;chrom=chr2;start=134740000;end=134750000	ed6c5174579cb93d61e3d7332590d0f0a3353e974ae7697f84f6315654abc2f4
+134940000	134950000	https://api.genome.ucsc.edu/getData/track?genome=rheMac8;track=rmsk;chrom=chr2;start=134940000;end=134950000	ccae49db5e5c4cea17fe4c6cb1af8555d0d29a5ab6e067604113f88cef557fab
+135370000	135380000	https://api.genome.ucsc.edu/getData/track?genome=rheMac8;track=rmsk;chrom=chr2;start=135370000;end=135380000	2d3a6fdf3cabd5c0d9475f91fd990677414814ecb5026e3848c61d9e87b66ea1

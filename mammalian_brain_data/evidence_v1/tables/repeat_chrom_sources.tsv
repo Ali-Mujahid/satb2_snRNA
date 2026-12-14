@@ -1,0 +1,5 @@
+source	sha256	chrom	records
+https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/rmsk.txt.gz	db60e6aa7ac175f8f5465cd01b48b550e67e1fb0fd828608d8343481867bb276	chr2	353593
+https://hgdownload.soe.ucsc.edu/goldenPath/rheMac10/database/rmsk.txt.gz	163b3c1d1bec73269ec0356dc3ee4eb5575a6c9f87f4998f7c7f58f2cc434c1b	chr12	186763
+https://hgdownload.soe.ucsc.edu/goldenPath/calJac4/database/rmsk.txt.gz	2000fb1e0911bdd0f627ea8aaf52e58e74b4e27daf3cfa30b21bd3a076799a3d	chr6	226007
+https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/rmsk.txt.gz	df05a29324acb52a2c04599f3b68a080f6604e94df7e2d531782438a90e13461	chr1	258126

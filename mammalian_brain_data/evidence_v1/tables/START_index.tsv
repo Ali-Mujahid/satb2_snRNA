@@ -1,0 +1,22 @@
+page	title	evidence
+1	Where is SATB2 expressed outside pyramidal neurons?	Reading guide   /   Cellular evidence 2-11   ·   Repeats and contacts 12-18   ·   Methods and sources 19-21
+2	Two hypothalamic populations stand out	Data   /   CX000 · mouse_paired · atlas_combined_tests · HypoMap cross-check [1,4,5]
+3	The pontine signal survives a two-UMI threshold	Data   /   CX426 · pons_sources · target_markers · atlas_CX426_gates [2,3,6]
+4	The class ranking depends on which cells enter the comparison	Data   /   PFC_donors · PFC_tests · rank_recheck · M1_evidence [7,8]
+5	What accompanies a positive SATB2 profile?	Data   /   GSE229169 · M1_evidence · M1_unit_check · marker_retention [8,9]
+6	Some outliers persist after filtering	Data   /   marker_retention · M1_unit_check · dev-mammal-inhibneurons · GSE229169
+7	Striatal and cortical signals tell different stories	Data   /   RNA_coverage · paired_TE · marker_retention · GSE303115 [10,11]
+8	The best glial lead comes from human astrocytes	Data   /   U-PsychAD · astro_map_values · PsychAD_joint · PsychAD_per_peak [12]
+9	Promoter accessibility supports a candidate, with little TE specificity	Data   /   PsychAD_donors · PsychAD_TE_tests · PFC_differential. Family sizes differ from the original marker analysis.
+10	Developing granule-lineage profiles deserve follow-up	Data   /   ANTIPODE · developmental_RNA · developmental_TE · age_pathology_TE. Missing groups are marked with a dash.
+11	Cell-state composition explains much of the mouse disease contrast	Data   /   MG4_markers · atlas_combined_tests, MG_sensitivity · Age_tests · EAE_tests · Rat_tests · prior_group_tests
+12	The main promoter and the gene body have different repeat landscapes	Data   /   TE_locus · TE_ATAC_intervals · TE_signal · TE_fragment_signals · TE_sources [13]
+13	Repeat density tracks compartments differently across species	Data   /   chromosome_PC1_TE · TE_pc_trends · prior_binding_summary · TE_reference_access · GSE100033 [13-15]
+14	An open promoter can occur in a B compartment	Data   /   PC1_qc · AB_compartments · M1_evidence · M1_signal · M1_contacts. Full 78 profiles in the companion atlas [8].
+15	Insulation places a boundary close to the human start site	Data   /   insulation · domains · boundary_calls · domain_reference · GSM6592101 [8,16]
+16	Loop pileups are visible across several classes	Data   /   loop_aggregate · loop_pileups · aggregate_TSS · aggregate_boundaries · boundary_rotation
+17	One oligodendrocyte contact illustrates the limits of TE overlap	Data   /   Nott_sources · PLAC_PE · TE_Nott_peaks · enhancer_base_overlap [17]
+18	Promoter contacts depend on tissue and assay	Data   /   HiC_loop_calls · TE_loop_anchors · promoter_capture · domain_reference [16,18,19]
+19	How the evidence was graded	Definitions   /   pp, percentage points · q, BH-adjusted p · UMIs, unique molecular identifiers · NA, unavailable
+20	What each genomic measurement supports	Data   /   Native coordinates, code, assay coverage, sensitivity thresholds, references and table keys accompany the report.
+21	What is conserved, and what remains open?	Independent evidence report   /   14 December 2026   ·   Processed public data only   ·   Exploratory secondary analysis

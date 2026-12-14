@@ -1,0 +1,5 @@
+file	url	sha256
+GSM3106832_cortical.cutoff.5.washU.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3106nnn/GSM3106832/suppl/GSM3106832_cortical.cutoff.5.washU.txt.gz	054955d4322a043f3ccbcf374bfef4948ac0758c6c9f7957d5ffe5a3e6bcfe6a
+GSM3106838_astrocyte.cutoff.5.washU.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3106nnn/GSM3106838/suppl/GSM3106838_astrocyte.cutoff.5.washU.txt.gz	9715ce134494e731d725ed391bfe354532bcf2f1e8a552e9a4f69bc1acd418e0
+GSM3598046_hippocampal.cutoff.5.washU.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3598nnn/GSM3598046/suppl/GSM3598046_hippocampal.cutoff.5.washU.txt.gz	c9a710c5a248600375158ee5c17f6b8c00a5e97b976ac81e004d85896092d573
+GSM3598048_motor.cutoff.5.washU.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3598nnn/GSM3598048/suppl/GSM3598048_motor.cutoff.5.washU.txt.gz	be996b11f5ba6f98e0acb8e4c0463a2e9451ae947cfdd79b10568620f7ba6faa

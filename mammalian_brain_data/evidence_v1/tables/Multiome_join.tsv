@@ -1,0 +1,10 @@
+library	species	matched_suffix	matrix_cells	retained_cells	barcode_matches	runner_up_matches	exact_RNA_depth_fraction	depth_corr	status
+Cat1351	cat	2_cat	8718	8352	8352	90	1	1	unresolved feature
+Cat2066	cat	3_cat	7858	7330	7330	91	1	1	unresolved feature
+Cat2079	cat	1_cat	7761	6590	6590	102	1	1	unresolved feature
+Cow	cow	1_calf	7703	7308	7308	NA	1	1	paired
+Horse	horse	1_foal	7685	7451	7451	NA	1	1	paired
+Rabbit1	rabbit	1_rabbit	11520	9647	9647	131	1	1	paired
+Rabbit2	rabbit	2_rabbit	8860	7900	7900	121	1	1	paired
+Rat1	rat	1_rat	6766	6341	6341	43	1	1	paired
+Rat2	rat	2_rat	6469	5278	5278	49	1	1	paired
