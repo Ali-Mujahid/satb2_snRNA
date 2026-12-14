@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="604.8pt" height="669.6pt" viewBox="0 0 604.8 669.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T14:59:35.551526</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 669.6 
+L 604.8 669.6 
+L 604.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 111.888 210.924 
+L 219.5424 210.924 
+L 219.5424 140.616 
+L 111.888 140.616 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p71292d1463)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAcEAAAElCAYAAACcbll8AAAEvElEQVR4nO3XMUoEQRRF0Wl7BJlAIzNxIe7EHbhUt2BoZKKJoIEI4x6soCjuOXnD43dwqe357fV8YFl3p5vZEyDttF/OnsCAi5GPAWBlIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZx6v9OHsDA75/f9xvYS+f77MnMOjh9t4NF+YlCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFkiCECWCAKQJYIAZIkgAFnb9ePTefYI/m//+HK+lW2zBzBs8xNX5iUIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIwKHqD6eGD/bWH8AaAAAAAElFTkSuQmCC" id="imagef7a8e52c9a" transform="scale(1 -1) translate(0 -70.32)" x="111.84" y="-140.64" width="107.76" height="70.32"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="125.3448" y="219.926148" transform="rotate(-0 125.3448 219.926148)">Hu</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="152.2584" y="219.926766" transform="rotate(-0 152.2584 219.926766)">Rh</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="179.172" y="219.926148" transform="rotate(-0 179.172 219.926148)">Ma</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="206.0856" y="219.926148" transform="rotate(-0 206.0856 219.926148)">Ms</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142e43" x="108.888" y="155.335074" transform="rotate(-0 108.888 155.335074)">L2/3 IT</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142e43" x="108.888" y="178.771074" transform="rotate(-0 108.888 178.771074)">Astrocytes</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142e43" x="108.888" y="202.207383" transform="rotate(-0 108.888 202.207383)">Oligodend.</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="125.3448" y="154.308219" transform="rotate(-0 125.3448 154.308219)">83.6</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="152.2584" y="154.308219" transform="rotate(-0 152.2584 154.308219)">91.8</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="179.172" y="154.308219" transform="rotate(-0 179.172 154.308219)">91.2</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="206.0856" y="154.308219" transform="rotate(-0 206.0856 154.308219)">90.7</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="125.3448" y="177.744219" transform="rotate(-0 125.3448 177.744219)">10.9</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="152.2584" y="177.744219" transform="rotate(-0 152.2584 177.744219)">7.8</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="179.172" y="177.744219" transform="rotate(-0 179.172 177.744219)">20.3</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="206.0856" y="177.744219" transform="rotate(-0 206.0856 177.744219)">1.7</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="125.3448" y="201.180219" transform="rotate(-0 125.3448 201.180219)">13.4</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="152.2584" y="201.180219" transform="rotate(-0 152.2584 201.180219)">4.5</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="179.172" y="201.180219" transform="rotate(-0 179.172 201.180219)">4.6</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="206.0856" y="201.180219" transform="rotate(-0 206.0856 201.180219)">1.3</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="165.7152" y="134.616" transform="rotate(-0 165.7152 134.616)">RNA detected (%)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 234.0576 210.924 
+L 341.712 210.924 
+L 341.712 140.616 
+L 234.0576 140.616 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p9abad347fe)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAcEAAAElCAYAAACcbll8AAAE0ElEQVR4nO3XLU5DURhF0ZY/0TQIKlB1CAwMomNhBDg8FoUgwFzwJHjGgSAhQZQ58MTLzV7L3+TkMzt3+fL5vl8wrLubh7knMNH9660bDuxivZl7AhMcTHkMACMTQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcg6Wh0ez72BCb53l+43uM3Jau4JTPD1++N+A/MTBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgKzl1dPjfu4R/N/19tz5Brc9O517AhM8v32438D8BAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAFYVP0BwsgSUqR1QPQAAAAASUVORK5CYII=" id="imagefd14793326" transform="scale(1 -1) translate(0 -70.32)" x="234" y="-140.64" width="107.76" height="70.32"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_8"/>
+     <g id="text_21">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="247.5144" y="219.926148" transform="rotate(-0 247.5144 219.926148)">Hu</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_9"/>
+     <g id="text_22">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="274.428" y="219.926766" transform="rotate(-0 274.428 219.926766)">Rh</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_10"/>
+     <g id="text_23">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="301.3416" y="219.926148" transform="rotate(-0 301.3416 219.926148)">Ma</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_11"/>
+     <g id="text_24">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="328.2552" y="219.926148" transform="rotate(-0 328.2552 219.926148)">Ms</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_12"/>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14"/>
+    </g>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="247.5144" y="154.308219" transform="rotate(-0 247.5144 154.308219)">31.2</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="274.428" y="154.308219" transform="rotate(-0 274.428 154.308219)">24.8</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="301.3416" y="154.308219" transform="rotate(-0 301.3416 154.308219)">20.8</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="328.2552" y="154.308219" transform="rotate(-0 328.2552 154.308219)">35.3</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="247.5144" y="177.744219" transform="rotate(-0 247.5144 177.744219)">13.7</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="274.428" y="177.744219" transform="rotate(-0 274.428 177.744219)">37.1</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="301.3416" y="177.744219" transform="rotate(-0 301.3416 177.744219)">12.6</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="328.2552" y="177.744219" transform="rotate(-0 328.2552 177.744219)">12.1</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="247.5144" y="201.180219" transform="rotate(-0 247.5144 201.180219)">15.3</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="274.428" y="201.180219" transform="rotate(-0 274.428 201.180219)">52.9</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="301.3416" y="201.180219" transform="rotate(-0 301.3416 201.180219)">15.9</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="328.2552" y="201.180219" transform="rotate(-0 328.2552 201.180219)">9.5</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="287.8848" y="134.616" transform="rotate(-0 287.8848 134.616)">Promoter ATAC</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 356.2272 210.924 
+L 463.8816 210.924 
+L 463.8816 140.616 
+L 356.2272 140.616 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p991126bb1c)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAcEAAAElCAYAAACcbll8AAAEyElEQVR4nO3XIU4DURhG0UIrKpEEwQ4Inp2wGLokVoJsSEAjEHU0QFoBi3hi8nLP8ZN8+cXcmYvt0+5vxbQeH+6XnsCg55dXN5zY6fi79AQGXI48DAAzE0EAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHI2tzdXi+9gQGH47f7Te58+Fp6AgPWPyf3m5g/QQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcja7N8/lt7AgP3ad8zstm+fS09gwPnmyv0m5g0KQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIQJYIApAlggBkiSAAWSIIwKrqHwqQGKgWQsawAAAAAElFTkSuQmCC" id="image01e9ef416b" transform="scale(1 -1) translate(0 -70.32)" x="356.16" y="-140.64" width="107.76" height="70.32"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_9">
+     <g id="line2d_15"/>
+     <g id="text_38">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="369.684" y="219.926148" transform="rotate(-0 369.684 219.926148)">Hu</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_16"/>
+     <g id="text_39">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="396.5976" y="219.926766" transform="rotate(-0 396.5976 219.926766)">Rh</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_17"/>
+     <g id="text_40">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="423.5112" y="219.926148" transform="rotate(-0 423.5112 219.926148)">Ma</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_18"/>
+     <g id="text_41">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="450.4248" y="219.926148" transform="rotate(-0 450.4248 219.926148)">Ms</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_7">
+     <g id="line2d_19"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20"/>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_21"/>
+    </g>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="369.684" y="154.308219" transform="rotate(-0 369.684 154.308219)">0.92</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="396.5976" y="154.308219" transform="rotate(-0 396.5976 154.308219)">0.90</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="423.5112" y="154.308219" transform="rotate(-0 423.5112 154.308219)">1.18</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="450.4248" y="154.308219" transform="rotate(-0 450.4248 154.308219)">1.03</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="369.684" y="177.744219" transform="rotate(-0 369.684 177.744219)">0.71</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="396.5976" y="177.744219" transform="rotate(-0 396.5976 177.744219)">0.63</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="423.5112" y="177.744219" transform="rotate(-0 423.5112 177.744219)">0.96</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="450.4248" y="177.744219" transform="rotate(-0 450.4248 177.744219)">1.01</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="369.684" y="201.180219" transform="rotate(-0 369.684 201.180219)">0.88</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="396.5976" y="201.180219" transform="rotate(-0 396.5976 201.180219)">0.57</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="423.5112" y="201.180219" transform="rotate(-0 423.5112 201.180219)">0.84</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="450.4248" y="201.180219" transform="rotate(-0 450.4248 201.180219)">0.90</text>
+   </g>
+   <g id="text_54">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="410.0544" y="134.616" transform="rotate(-0 410.0544 134.616)">Contact O/E</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 478.3968 210.924 
+L 586.0512 210.924 
+L 586.0512 140.616 
+L 478.3968 140.616 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p2e0267bca3)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAcEAAAElCAYAAACcbll8AAAElUlEQVR4nO3XMQ0CURRFwYWgAAHYQgbVNiRUJDQ0OMQBFhYRFC/kzBj4N785ebtlvWwLf+tze0xP4EfH+9UfwpD91MMAME0EAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIEsEAcgSQQCyRBCALBEEIGu3nl/b9AgAmOASBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgCwRBCBLBAHIEkEAskQQgKzD8/Se3gAAI1yCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCAGSJIABZIghAlggCkCWCACxVX9Y7CxEAC1gZAAAAAElFTkSuQmCC" id="image46ea1aeae3" transform="scale(1 -1) translate(0 -70.32)" x="478.32" y="-140.64" width="107.76" height="70.32"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_13">
+     <g id="line2d_22"/>
+     <g id="text_55">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="491.8536" y="219.926148" transform="rotate(-0 491.8536 219.926148)">Hu</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_23"/>
+     <g id="text_56">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="518.7672" y="219.926766" transform="rotate(-0 518.7672 219.926766)">Rh</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_24"/>
+     <g id="text_57">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="545.6808" y="219.926148" transform="rotate(-0 545.6808 219.926148)">Ma</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_25"/>
+     <g id="text_58">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="572.5944" y="219.926148" transform="rotate(-0 572.5944 219.926148)">Ms</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8"/>
+   <g id="patch_6">
+    <path d="M 478.3968 210.924 
+L 478.3968 140.616 
+" style="fill: none; stroke: #dae4e9; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 478.3968 210.924 
+L 586.0512 210.924 
+" style="fill: none; stroke: #dae4e9; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_59">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="491.8536" y="154.567984" transform="rotate(-0 491.8536 154.567984)">A</text>
+   </g>
+   <g id="text_60">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="518.7672" y="154.567984" transform="rotate(-0 518.7672 154.567984)">A</text>
+   </g>
+   <g id="text_61">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="545.6808" y="154.567984" transform="rotate(-0 545.6808 154.567984)">A</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="572.5944" y="154.567984" transform="rotate(-0 572.5944 154.567984)">A</text>
+   </g>
+   <g id="text_63">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="491.8536" y="178.003984" transform="rotate(-0 491.8536 178.003984)">B</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="518.7672" y="178.003984" transform="rotate(-0 518.7672 178.003984)">B</text>
+   </g>
+   <g id="text_65">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="545.6808" y="178.003984" transform="rotate(-0 545.6808 178.003984)">B</text>
+   </g>
+   <g id="text_66">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="572.5944" y="178.003984" transform="rotate(-0 572.5944 178.003984)">B</text>
+   </g>
+   <g id="text_67">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="491.8536" y="201.439984" transform="rotate(-0 491.8536 201.439984)">A</text>
+   </g>
+   <g id="text_68">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132e46" x="518.7672" y="201.439984" transform="rotate(-0 518.7672 201.439984)">?</text>
+   </g>
+   <g id="text_69">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="545.6808" y="201.439984" transform="rotate(-0 545.6808 201.439984)">A</text>
+   </g>
+   <g id="text_70">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="572.5944" y="201.439984" transform="rotate(-0 572.5944 201.439984)">A</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 8.35px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="532.224" y="134.616" transform="rotate(-0 532.224 134.616)">A/B call</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_8">
+    <path d="M 108.864 569.16 
+L 574.56 569.16 
+L 574.56 504.2088 
+L 108.864 504.2088 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 291.323693 522.710051 
+L 484.401254 522.710051 
+L 484.401254 513.262604 
+L 291.323693 513.262604 
+z
+" clip-path="url(#pb3d206ba54)" style="fill: #00756f"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 320.662541 542.392233 
+L 329.790182 542.392233 
+L 329.790182 532.944785 
+L 320.662541 532.944785 
+z
+" clip-path="url(#pb3d206ba54)" style="fill: #c34927"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 379.247098 562.074415 
+L 472.851994 562.074415 
+L 472.851994 552.626967 
+L 379.247098 552.626967 
+z
+" clip-path="url(#pb3d206ba54)" style="fill: #376eaa"/>
+   </g>
+   <g id="matplotlib.axis_9">
+    <g id="xtick_17">
+     <g id="line2d_26"/>
+     <g id="text_72">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="108.864" y="578.162148" transform="rotate(-0 108.864 578.162148)">0</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_27"/>
+     <g id="text_73">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="202.0032" y="578.162148" transform="rotate(-0 202.0032 578.162148)">1</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_28"/>
+     <g id="text_74">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="295.1424" y="578.162148" transform="rotate(-0 295.1424 578.162148)">2</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_29"/>
+     <g id="text_75">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="388.2816" y="578.162148" transform="rotate(-0 388.2816 578.162148)">3</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_30"/>
+     <g id="text_76">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="481.4208" y="578.162148" transform="rotate(-0 481.4208 578.162148)">4</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_31"/>
+     <g id="text_77">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="574.56" y="578.162148" transform="rotate(-0 574.56 578.162148)">5</text>
+     </g>
+    </g>
+    <g id="text_78">
+     <text style="font-size: 8.35px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #142e43" x="341.712" y="589.404695" transform="rotate(-0 341.712 589.404695)">OLIG2 partner bin, kb from hg19 chr2 200,465,000</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_10">
+    <g id="ytick_10">
+     <g id="line2d_32"/>
+     <g id="text_79">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142e43" x="105.864" y="520.98771" transform="rotate(-0 105.864 520.98771)">Enhancer</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_33"/>
+     <g id="text_80">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142e43" x="105.864" y="540.669892" transform="rotate(-0 105.864 540.669892)">AluJb</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_34"/>
+     <g id="text_81">
+      <text style="font-size: 7.9px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142e43" x="105.864" y="560.352074" transform="rotate(-0 105.864 560.352074)">ATAC peak</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_12">
+    <path d="M 108.864 569.16 
+L 574.56 569.16 
+" style="fill: none; stroke: #dae4e9; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142e43" x="282.941165" y="520.116726" transform="rotate(-0 282.941165 520.116726)">2,073 bp</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142e43" x="312.280013" y="539.798908" transform="rotate(-0 312.280013 539.798908)">98 bp</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #142e43" x="370.86457" y="559.481089" transform="rotate(-0 370.86457 559.481089)">1,005 bp</text>
+   </g>
+  </g>
+  <g id="line2d_35">
+   <path d="M 15.12 80.352 
+L 589.68 80.352 
+" style="fill: none; stroke: #c5d1d9; stroke-width: 0.86; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_36">
+   <path d="M 15.12 287.928 
+L 589.68 287.928 
+" style="fill: none; stroke: #c5d1d9; stroke-width: 0.86; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_37">
+   <path d="M 15.12 406.4472 
+L 195.9552 406.4472 
+" style="fill: none; stroke: #00756f; stroke-width: 0.86; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_38">
+   <path d="M 211.68 406.4472 
+L 392.5152 406.4472 
+" style="fill: none; stroke: #376eaa; stroke-width: 0.86; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_39">
+   <path d="M 408.24 406.4472 
+L 589.0752 406.4472 
+" style="fill: none; stroke: #c34927; stroke-width: 0.86; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_40">
+   <path d="M 15.12 454.6584 
+L 589.68 454.6584 
+" style="fill: none; stroke: #c5d1d9; stroke-width: 0.86; stroke-linecap: square"/>
+  </g>
+  <g id="text_85">
+   <text style="font-weight: 700; font-size: 9.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00756f" x="15.12" y="25.977853" transform="rotate(-0 15.12 25.977853)">WORKING MODEL</text>
+  </g>
+  <g id="text_86">
+   <text style="font-weight: 700; font-size: 15.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e46" x="15.12" y="49.598044" transform="rotate(-0 15.12 49.598044)">When does SATB2 RNA indicate local transcription?</text>
+  </g>
+  <g id="text_87">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536d7e" x="15.12" y="69.253775" transform="rotate(-0 15.12 69.253775)">A cell label, a permissive locus and a detected transcript answer different questions.</text>
+  </g>
+  <g id="text_88">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00756f" x="15.12" y="100.351712" transform="rotate(-0 15.12 100.351712)">01    Compare the same cell classes across motor cortices</text>
+  </g>
+  <g id="text_89">
+   <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536d7e" x="15.12" y="243.523294" transform="rotate(-0 15.12 243.523294)">Hu, human. Rh, rhesus. Ma, marmoset. Ms, mouse. Each column uses the same class label across separate assays.</text>
+  </g>
+  <g id="text_90">
+   <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(15.12 259.317025)">Layer 2/3 IT neurons have frequent RNA and four A calls. Astrocytes have four B calls despite measurable ATAC.</text>
+   <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(15.12 272.013025)">Oligodendrocytes frequently fall in A with little RNA. A/B status alone cannot classify an RNA-positive nucleus.</text>
+  </g>
+  <g id="text_91">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00756f" x="15.12" y="308.554344" transform="rotate(-0 15.12 308.554344)">02    Separate possible origins of a positive profile</text>
+  </g>
+  <g id="text_92">
+   <text style="font-weight: 700; font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00756f" x="15.12" y="334.650303" transform="rotate(-0 15.12 334.650303)">Cell-intrinsic expression</text>
+  </g>
+  <g id="text_93">
+   <text style="font-weight: 700; font-size: 8.75px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536d7e" x="15.12" y="350.583373" transform="rotate(-0 15.12 350.583373)">Strong neuronal candidate</text>
+  </g>
+  <g id="text_94">
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(15.12 369.59755)">Mouse clusters 23-2 and 59</text>
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(15.12 380.88905)">exceed lineage controls in all</text>
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(15.12 393.03305)">40 animals after filtering.</text>
+  </g>
+  <g id="text_95">
+   <text style="font-size: 8.45px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(15.12 424.132766)">Evidence in the same tissue</text>
+   <text style="font-size: 8.45px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(15.12 434.975172)">supports targeted localisation.</text>
+  </g>
+  <g id="text_96">
+   <text style="font-weight: 700; font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #376eaa" x="211.68" y="335.575459" transform="rotate(-0 211.68 335.575459)">Permissive chromatin</text>
+  </g>
+  <g id="text_97">
+   <text style="font-weight: 700; font-size: 8.75px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536d7e" x="211.68" y="351.465209" transform="rotate(-0 211.68 351.465209)">Glial candidate</text>
+  </g>
+  <g id="text_98">
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(211.68 368.667363)">PFC astrocyte promoter access</text>
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(211.68 380.88905)">is 4.43 points higher in RNA+</text>
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(211.68 393.88555)">nuclei across 152 donors.</text>
+  </g>
+  <g id="text_99">
+   <text style="font-size: 8.45px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(211.68 424.132766)">Ambient RNA and co-isolation</text>
+   <text style="font-size: 8.45px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(211.68 434.975172)">remain possible.</text>
+  </g>
+  <g id="text_100">
+   <text style="font-weight: 700; font-size: 9.55px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c34927" x="408.24" y="334.612998" transform="rotate(-0 408.24 334.612998)">Changing cell mixture</text>
+  </g>
+  <g id="text_101">
+   <text style="font-weight: 700; font-size: 8.75px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536d7e" x="408.24" y="350.583373" transform="rotate(-0 408.24 350.583373)">State-sensitive signal</text>
+  </g>
+  <g id="text_102">
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(408.24 368.74505)">The microglial difference falls</text>
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(408.24 380.88905)">from +3.27 to +0.18 points</text>
+   <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(408.24 393.88555)">when MG4 is omitted.</text>
+  </g>
+  <g id="text_103">
+   <text style="font-size: 8.45px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(408.24 424.132766)">Within-state induction cannot</text>
+   <text style="font-size: 8.45px; font-family: 'DejaVu Sans'; fill: #132e46" transform="translate(408.24 434.975172)">be estimated from eight control nuclei.</text>
+  </g>
+  <g id="text_104">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00756f" x="15.12" y="477.062937" transform="rotate(-0 15.12 477.062937)">03    Evaluate the exact bases within a candidate contact</text>
+  </g>
+  <g id="text_105">
+   <text style="font-weight: 700; font-size: 9.1px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e46" x="15.12" y="623.482831" transform="rotate(-0 15.12 623.482831)">The contact reaches the 5 kb bin. The 98 AluJb bases overlap the enhancer annotation and miss the ATAC peak.</text>
+  </g>
+  <g id="text_106">
+   <text style="font-size: 8.65px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536d7e" x="15.12" y="643.136159" transform="rotate(-0 15.12 643.136159)">An enhancer mechanism would require a functional test. These coordinates cannot establish TE-mediated control.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p71292d1463">
+   <rect x="111.888" y="140.616" width="107.6544" height="70.308"/>
+  </clipPath>
+  <clipPath id="p9abad347fe">
+   <rect x="234.0576" y="140.616" width="107.6544" height="70.308"/>
+  </clipPath>
+  <clipPath id="p991126bb1c">
+   <rect x="356.2272" y="140.616" width="107.6544" height="70.308"/>
+  </clipPath>
+  <clipPath id="p2e0267bca3">
+   <rect x="478.3968" y="140.616" width="107.6544" height="70.308"/>
+  </clipPath>
+  <clipPath id="pb3d206ba54">
+   <rect x="108.864" y="504.2088" width="465.696" height="64.9512"/>
+  </clipPath>
+ </defs>
+</svg>

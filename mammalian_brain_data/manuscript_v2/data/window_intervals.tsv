@@ -1,0 +1,9 @@
+chrom	start	end	TE_bp	central_1kb	all_1kb
+chr2	199457341	199457841	0	False	True
+chr2	199458346	199458846	0	False	True
+chr2	199459146	199459646	0	False	False
+chr2	199459689	199460189	0	False	False
+chr2	199463985	199464485	0	True	True
+chr2	199464588	199465088	0	True	True
+chr2	199470524	199471024	0	False	True
+chr2	199471379	199471879	0	False	True
