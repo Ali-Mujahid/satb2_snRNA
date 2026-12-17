@@ -1,0 +1,150 @@
+typ	cluster	sample	screen	n	pos	two	pct
+VMH_cluster	ESR1_1	Sample_794-AA-2	source	41	4	1	9.75609756
+VMH_cluster	ESR1_1	Sample_794-AA-3	source	47	7	4	14.893617
+VMH_cluster	ESR1_2	Sample_794-AA-2	source	445	205	140	46.0674157
+VMH_cluster	ESR1_2	Sample_794-AA-3	source	379	167	132	44.0633245
+VMH_cluster	FOXP2	Sample_794-AA-2	source	182	37	16	20.3296703
+VMH_cluster	FOXP2	Sample_794-AA-3	source	174	34	21	19.5402299
+VMH_cluster	LEPR	Sample_794-AA-2	source	551	256	182	46.46098
+VMH_cluster	LEPR	Sample_794-AA-3	source	500	239	178	47.8
+VMH_cluster	NFIB_1	Sample_794-AA-2	source	109	11	2	10.0917431
+VMH_cluster	NFIB_1	Sample_794-AA-3	source	96	8	3	8.33333333
+VMH_cluster	NFIB_2	Sample_794-AA-2	source	232	66	42	28.4482759
+VMH_cluster	NFIB_2	Sample_794-AA-3	source	191	60	41	31.4136126
+VMH_cluster	QRFPR	Sample_794-AA-2	source	420	76	39	18.0952381
+VMH_cluster	QRFPR	Sample_794-AA-3	source	385	79	49	20.5194805
+VMH_cluster	ESR1_1	Sample_794-AA-2	exclude flagged	39	3	0	7.69230769
+VMH_cluster	ESR1_1	Sample_794-AA-3	exclude flagged	46	6	3	13.0434783
+VMH_cluster	ESR1_2	Sample_794-AA-2	exclude flagged	421	193	133	45.8432304
+VMH_cluster	ESR1_2	Sample_794-AA-3	exclude flagged	367	159	126	43.3242507
+VMH_cluster	FOXP2	Sample_794-AA-2	exclude flagged	168	36	16	21.4285714
+VMH_cluster	FOXP2	Sample_794-AA-3	exclude flagged	149	30	19	20.1342282
+VMH_cluster	LEPR	Sample_794-AA-2	exclude flagged	516	236	170	45.7364341
+VMH_cluster	LEPR	Sample_794-AA-3	exclude flagged	462	221	166	47.8354978
+VMH_cluster	NFIB_1	Sample_794-AA-2	exclude flagged	107	10	2	9.34579439
+VMH_cluster	NFIB_1	Sample_794-AA-3	exclude flagged	94	8	3	8.5106383
+VMH_cluster	NFIB_2	Sample_794-AA-2	exclude flagged	177	37	20	20.9039548
+VMH_cluster	NFIB_2	Sample_794-AA-3	exclude flagged	144	36	25	25
+VMH_cluster	QRFPR	Sample_794-AA-2	exclude flagged	379	62	31	16.3588391
+VMH_cluster	QRFPR	Sample_794-AA-3	exclude flagged	364	74	46	20.3296703
+VMH_cluster	ESR1_1	Sample_794-AA-2	strict GLU	29	2	0	6.89655172
+VMH_cluster	ESR1_1	Sample_794-AA-3	strict GLU	36	5	3	13.8888889
+VMH_cluster	ESR1_2	Sample_794-AA-2	strict GLU	330	150	100	45.4545455
+VMH_cluster	ESR1_2	Sample_794-AA-3	strict GLU	288	127	99	44.0972222
+VMH_cluster	FOXP2	Sample_794-AA-2	strict GLU	112	27	13	24.1071429
+VMH_cluster	FOXP2	Sample_794-AA-3	strict GLU	107	24	14	22.4299065
+VMH_cluster	LEPR	Sample_794-AA-2	strict GLU	366	167	119	45.6284153
+VMH_cluster	LEPR	Sample_794-AA-3	strict GLU	316	156	118	49.3670886
+VMH_cluster	NFIB_1	Sample_794-AA-2	strict GLU	73	7	1	9.5890411
+VMH_cluster	NFIB_1	Sample_794-AA-3	strict GLU	73	6	2	8.21917808
+VMH_cluster	NFIB_2	Sample_794-AA-2	strict GLU	129	29	17	22.4806202
+VMH_cluster	NFIB_2	Sample_794-AA-3	strict GLU	105	22	16	20.952381
+VMH_cluster	QRFPR	Sample_794-AA-2	strict GLU	283	48	25	16.9611307
+VMH_cluster	QRFPR	Sample_794-AA-3	strict GLU	259	57	40	22.007722
+Neuron_cluster	1.0	Sample_794-AA-2	source	14	1	0	7.14285714
+Neuron_cluster	1.0	Sample_794-AA-3	source	10	1	1	10
+Neuron_cluster	2.0	Sample_794-AA-2	source	68	62	62	91.1764706
+Neuron_cluster	2.0	Sample_794-AA-3	source	71	65	63	91.5492958
+Neuron_cluster	3.0	Sample_794-AA-2	source	273	22	4	8.05860806
+Neuron_cluster	3.0	Sample_794-AA-3	source	245	21	2	8.57142857
+Neuron_cluster	4.0	Sample_794-AA-2	source	200	12	4	6
+Neuron_cluster	4.0	Sample_794-AA-3	source	204	16	5	7.84313725
+Neuron_cluster	5.0	Sample_794-AA-2	source	406	31	5	7.63546798
+Neuron_cluster	5.0	Sample_794-AA-3	source	347	21	6	6.0518732
+Neuron_cluster	6.0	Sample_794-AA-2	source	232	15	6	6.46551724
+Neuron_cluster	6.0	Sample_794-AA-3	source	232	16	11	6.89655172
+Neuron_cluster	7.0	Sample_794-AA-2	source	123	101	86	82.1138211
+Neuron_cluster	7.0	Sample_794-AA-3	source	107	84	75	78.5046729
+Neuron_cluster	8.0	Sample_794-AA-2	source	41	32	26	78.0487805
+Neuron_cluster	8.0	Sample_794-AA-3	source	41	31	23	75.6097561
+Neuron_cluster	9.0	Sample_794-AA-2	source	67	13	8	19.4029851
+Neuron_cluster	9.0	Sample_794-AA-3	source	41	10	7	24.3902439
+Neuron_cluster	10.0	Sample_794-AA-2	source	188	41	20	21.8085106
+Neuron_cluster	10.0	Sample_794-AA-3	source	181	35	22	19.3370166
+Neuron_cluster	11.0	Sample_794-AA-2	source	111	12	2	10.8108108
+Neuron_cluster	11.0	Sample_794-AA-3	source	99	9	4	9.09090909
+Neuron_cluster	12.0	Sample_794-AA-2	source	375	70	36	18.6666667
+Neuron_cluster	12.0	Sample_794-AA-3	source	351	75	49	21.3675214
+Neuron_cluster	13.0	Sample_794-AA-2	source	318	94	53	29.5597484
+Neuron_cluster	13.0	Sample_794-AA-3	source	261	72	47	27.5862069
+Neuron_cluster	14.0	Sample_794-AA-2	source	262	154	118	58.778626
+Neuron_cluster	14.0	Sample_794-AA-3	source	249	141	118	56.626506
+Neuron_cluster	15.0	Sample_794-AA-2	source	68	38	30	55.8823529
+Neuron_cluster	15.0	Sample_794-AA-3	source	57	27	17	47.3684211
+Neuron_cluster	16.0	Sample_794-AA-2	source	477	202	137	42.3480084
+Neuron_cluster	16.0	Sample_794-AA-3	source	433	196	147	45.2655889
+Neuron_cluster	17.0	Sample_794-AA-2	source	198	51	31	25.7575758
+Neuron_cluster	17.0	Sample_794-AA-3	source	158	47	31	29.7468354
+Neuron_cluster	18.0	Sample_794-AA-2	source	47	9	2	19.1489362
+Neuron_cluster	18.0	Sample_794-AA-3	source	51	7	3	13.7254902
+Neuron_cluster	19.0	Sample_794-AA-2	source	41	10	1	24.3902439
+Neuron_cluster	19.0	Sample_794-AA-3	source	27	5	3	18.5185185
+Neuron_cluster	1.0	Sample_794-AA-2	exclude flagged	14	1	0	7.14285714
+Neuron_cluster	1.0	Sample_794-AA-3	exclude flagged	10	1	1	10
+Neuron_cluster	2.0	Sample_794-AA-2	exclude flagged	68	62	62	91.1764706
+Neuron_cluster	2.0	Sample_794-AA-3	exclude flagged	71	65	63	91.5492958
+Neuron_cluster	3.0	Sample_794-AA-2	exclude flagged	273	22	4	8.05860806
+Neuron_cluster	3.0	Sample_794-AA-3	exclude flagged	245	21	2	8.57142857
+Neuron_cluster	4.0	Sample_794-AA-2	exclude flagged	200	12	4	6
+Neuron_cluster	4.0	Sample_794-AA-3	exclude flagged	204	16	5	7.84313725
+Neuron_cluster	5.0	Sample_794-AA-2	exclude flagged	406	31	5	7.63546798
+Neuron_cluster	5.0	Sample_794-AA-3	exclude flagged	347	21	6	6.0518732
+Neuron_cluster	6.0	Sample_794-AA-2	exclude flagged	232	15	6	6.46551724
+Neuron_cluster	6.0	Sample_794-AA-3	exclude flagged	232	16	11	6.89655172
+Neuron_cluster	7.0	Sample_794-AA-2	exclude flagged	123	101	86	82.1138211
+Neuron_cluster	7.0	Sample_794-AA-3	exclude flagged	107	84	75	78.5046729
+Neuron_cluster	8.0	Sample_794-AA-2	exclude flagged	41	32	26	78.0487805
+Neuron_cluster	8.0	Sample_794-AA-3	exclude flagged	41	31	23	75.6097561
+Neuron_cluster	9.0	Sample_794-AA-2	exclude flagged	67	13	8	19.4029851
+Neuron_cluster	9.0	Sample_794-AA-3	exclude flagged	41	10	7	24.3902439
+Neuron_cluster	10.0	Sample_794-AA-2	exclude flagged	172	37	17	21.5116279
+Neuron_cluster	10.0	Sample_794-AA-3	exclude flagged	155	31	20	20
+Neuron_cluster	11.0	Sample_794-AA-2	exclude flagged	108	11	2	10.1851852
+Neuron_cluster	11.0	Sample_794-AA-3	exclude flagged	97	9	4	9.27835052
+Neuron_cluster	12.0	Sample_794-AA-2	exclude flagged	332	58	30	17.4698795
+Neuron_cluster	12.0	Sample_794-AA-3	exclude flagged	329	70	46	21.2765957
+Neuron_cluster	13.0	Sample_794-AA-2	exclude flagged	299	87	51	29.09699
+Neuron_cluster	13.0	Sample_794-AA-3	exclude flagged	252	66	43	26.1904762
+Neuron_cluster	14.0	Sample_794-AA-2	exclude flagged	251	144	109	57.3705179
+Neuron_cluster	14.0	Sample_794-AA-3	exclude flagged	241	135	113	56.0165975
+Neuron_cluster	15.0	Sample_794-AA-2	exclude flagged	29	17	15	58.6206897
+Neuron_cluster	15.0	Sample_794-AA-3	exclude flagged	25	10	5	40
+Neuron_cluster	16.0	Sample_794-AA-2	exclude flagged	458	195	135	42.5764192
+Neuron_cluster	16.0	Sample_794-AA-3	exclude flagged	414	192	145	46.3768116
+Neuron_cluster	17.0	Sample_794-AA-2	exclude flagged	175	35	18	20
+Neuron_cluster	17.0	Sample_794-AA-3	exclude flagged	130	29	19	22.3076923
+Neuron_cluster	18.0	Sample_794-AA-2	exclude flagged	47	9	2	19.1489362
+Neuron_cluster	18.0	Sample_794-AA-3	exclude flagged	51	7	3	13.7254902
+Neuron_cluster	19.0	Sample_794-AA-2	exclude flagged	41	10	1	24.3902439
+Neuron_cluster	19.0	Sample_794-AA-3	exclude flagged	27	5	3	18.5185185
+Neuron_cluster	3.0	Sample_794-AA-2	strict GLU	44	2	0	4.54545455
+Neuron_cluster	3.0	Sample_794-AA-3	strict GLU	22	1	0	4.54545455
+Neuron_cluster	4.0	Sample_794-AA-2	strict GLU	13	0	0	0
+Neuron_cluster	4.0	Sample_794-AA-3	strict GLU	13	0	0	0
+Neuron_cluster	5.0	Sample_794-AA-2	strict GLU	42	1	0	2.38095238
+Neuron_cluster	5.0	Sample_794-AA-3	strict GLU	33	1	0	3.03030303
+Neuron_cluster	6.0	Sample_794-AA-2	strict GLU	25	1	0	4
+Neuron_cluster	6.0	Sample_794-AA-3	strict GLU	21	0	0	0
+Neuron_cluster	8.0	Sample_794-AA-3	strict GLU	1	1	0	100
+Neuron_cluster	9.0	Sample_794-AA-2	strict GLU	25	6	4	24
+Neuron_cluster	9.0	Sample_794-AA-3	strict GLU	12	2	1	16.6666667
+Neuron_cluster	10.0	Sample_794-AA-2	strict GLU	113	27	14	23.8938053
+Neuron_cluster	10.0	Sample_794-AA-3	strict GLU	108	23	13	21.2962963
+Neuron_cluster	11.0	Sample_794-AA-2	strict GLU	75	8	1	10.6666667
+Neuron_cluster	11.0	Sample_794-AA-3	strict GLU	76	7	3	9.21052632
+Neuron_cluster	12.0	Sample_794-AA-2	strict GLU	243	44	23	18.1069959
+Neuron_cluster	12.0	Sample_794-AA-3	strict GLU	234	54	40	23.0769231
+Neuron_cluster	13.0	Sample_794-AA-2	strict GLU	236	67	36	28.3898305
+Neuron_cluster	13.0	Sample_794-AA-3	strict GLU	189	50	31	26.4550265
+Neuron_cluster	14.0	Sample_794-AA-2	strict GLU	195	110	83	56.4102564
+Neuron_cluster	14.0	Sample_794-AA-3	strict GLU	194	109	91	56.185567
+Neuron_cluster	15.0	Sample_794-AA-2	strict GLU	23	13	12	56.5217391
+Neuron_cluster	15.0	Sample_794-AA-3	strict GLU	19	7	3	36.8421053
+Neuron_cluster	16.0	Sample_794-AA-2	strict GLU	320	138	94	43.125
+Neuron_cluster	16.0	Sample_794-AA-3	strict GLU	275	133	103	48.3636364
+Neuron_cluster	17.0	Sample_794-AA-2	strict GLU	125	26	15	20.8
+Neuron_cluster	17.0	Sample_794-AA-3	strict GLU	95	17	11	17.8947368
+Neuron_cluster	18.0	Sample_794-AA-2	strict GLU	31	6	2	19.3548387
+Neuron_cluster	18.0	Sample_794-AA-3	strict GLU	39	4	1	10.2564103
+Neuron_cluster	19.0	Sample_794-AA-2	strict GLU	25	7	1	28
+Neuron_cluster	19.0	Sample_794-AA-3	strict GLU	13	3	1	23.0769231

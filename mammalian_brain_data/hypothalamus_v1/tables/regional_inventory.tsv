@@ -1,0 +1,345 @@
+code	species	gene	value_scale	cell_type	region	n	positive	mapped	sum_value	library_sum	pct_positive	mean_value	sd_value	positive_mean	pooled_CPM	units	units_ge20	unit_median_pct	unit_median_CPM	unit_Q1_pct	unit_Q3_pct
+CX000	Mouse	Satb2	viewer X • noninteger	neuron	hypothalamus	665450	39003	665450	192896.2	NA	5.861147	0.2898733	1.180934	4.945676	NA	79	79	5.830809	NA	5.426073	6.250747
+CX000	Mouse	Satb2	viewer X • noninteger	microglial cell	hypothalamus	24120	1258	24120	7366.811	NA	5.215589	0.3054233	1.306674	5.855971	NA	79	77	4.489796	NA	3.319502	6.361829
+CX000	Mouse	Satb2	viewer X • noninteger	astrocyte	hypothalamus	169688	2087	169688	11074.11	NA	1.229904	0.06526159	0.5869337	5.306234	NA	78	78	1.175346	NA	0.936393	1.471426
+CX000	Mouse	Satb2	viewer X • noninteger	brain vascular cell	hypothalamus	26405	714	26405	4197.757	NA	2.704033	0.1589758	0.9568508	5.879211	NA	79	78	2.675941	NA	1.84969	3.194707
+CX000	Mouse	Satb2	viewer X • noninteger	oligodendrocyte	hypothalamus	122115	1182	122115	6570.343	NA	0.9679401	0.05380455	0.545966	5.558666	NA	79	77	0.8997429	NA	0.6859756	1.157025
+CX000	Mouse	Satb2	viewer X • noninteger	mesothelial fibroblast of the leptomeninx	hypothalamus	44831	1913	44831	10479.56	NA	4.267137	0.233757	1.11267	5.478076	NA	79	79	4.145729	NA	3.246297	5.108555
+CX000	Mouse	Satb2	viewer X • noninteger	border associated macrophage	hypothalamus	2664	96	2664	556.8146	NA	3.603604	0.2090145	1.084644	5.800152	NA	79	60	3.448276	NA	0	5.311005
+CX000	Mouse	Satb2	viewer X • noninteger	ependymal cell	hypothalamus	18967	215	18967	1152.943	NA	1.133548	0.0607868	0.5693038	5.362527	NA	79	76	0.9726543	NA	0.538702	1.624042
+CX000	Mouse	Satb2	viewer X • noninteger	oligodendrocyte precursor cell	hypothalamus	47818	85	47818	404.6837	NA	0.1777573	0.008462999	0.2011471	4.760985	NA	79	77	0	NA	0	0.2285714
+CX000	Mouse	Satb2	viewer X • noninteger	tanycyte	hypothalamus	46724	975	46724	5174.757	NA	2.086722	0.1107516	0.7608515	5.307443	NA	79	77	1.898734	NA	1.360544	2.69179
+CX000	Mouse	Satb2	viewer X • noninteger	T cell	hypothalamus	609	6	609	32.25059	NA	0.9852217	0.05295663	0.5326631	5.375098	NA	76	4	1.428571	NA	0	3.229814
+CX003	Mouse	Satb2	viewer X • integer	oligodendrocyte (Mmus)	hypothalamus	462	0	0	0	NA	0	0	0	NA	NA	4	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	myelin-forming oligodendrocyte (Mmus)	hypothalamus	285	1	0	1	NA	0.3508772	0.003508772	0.05923489	1	NA	4	2	0.2008032	NA	0.1004016	0.3012048
+CX003	Mouse	Satb2	viewer X • integer	newly formed oligodendrocyte (Mmus)	hypothalamus	251	0	0	0	NA	0	0	0	NA	NA	4	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	commited oligodendrocyte precursor (Mmus)	hypothalamus	188	0	0	0	NA	0	0	0	NA	NA	3	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	cerebral cortex GABAergic interneuron	hypothalamus	29	0	0	0	NA	0	0	0	NA	NA	2	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	neuron	hypothalamus	44	0	0	0	NA	0	0	0	NA	NA	3	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	GABAergic neuron	hypothalamus	1094	5	0	8	NA	0.4570384	0.007312614	0.1129392	1.6	NA	5	4	0	NA	0	0.1467136
+CX003	Mouse	Satb2	viewer X • integer	glutamatergic neuron	hypothalamus	73	2	0	2	NA	2.739726	0.02739726	0.1643677	1	NA	4	1	3.278689	NA	3.278689	3.278689
+CX003	Mouse	Satb2	viewer X • integer	forebrain radial glial cell	hypothalamus	3	0	0	0	NA	0	0	0	NA	NA	3	0	NA	NA	NA	NA
+CX003	Mouse	Satb2	viewer X • integer	ependymal cell (Mmus)	hypothalamus	52	0	0	0	NA	0	0	0	NA	NA	4	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	hypendemal cell (Mmus)	hypothalamus	13	0	0	0	NA	0	0	0	NA	NA	1	0	NA	NA	NA	NA
+CX003	Mouse	Satb2	viewer X • integer	peptidergic neuron	hypothalamus	691	2	0	2	NA	0.2894356	0.002894356	0.05376022	1	NA	4	4	0	NA	0	0.102459
+CX003	Mouse	Satb2	viewer X • integer	vasopressin-secreting magnocellular cell	hypothalamus	170	0	0	0	NA	0	0	0	NA	NA	5	3	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	oxytocin-secreting magnocellular cell	hypothalamus	97	0	0	0	NA	0	0	0	NA	NA	4	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	GABA-Chol neuron	hypothalamus	123	1	0	1	NA	0.8130081	0.008130081	0.09016696	1	NA	5	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	vascular leptomeningeal cell	hypothalamus	56	0	0	0	NA	0	0	0	NA	NA	4	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	smooth muscle cell	hypothalamus	76	0	0	0	NA	0	0	0	NA	NA	4	2	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	pericyte	hypothalamus	228	0	0	0	NA	0	0	0	NA	NA	4	2	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	endothelial cell of vascular tree	hypothalamus	147	0	0	0	NA	0	0	0	NA	NA	4	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	microglial cell	hypothalamus	253	0	0	0	NA	0	0	0	NA	NA	5	2	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	perivascular macrophage	hypothalamus	128	0	0	0	NA	0	0	0	NA	NA	5	2	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	astrocyte of cerebrum (Mmus)	hypothalamus	37	0	0	0	NA	0	0	0	NA	NA	3	1	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	astrocyte	hypothalamus	918	0	0	0	NA	0	0	0	NA	NA	5	4	0	NA	0	0
+CX003	Mouse	Satb2	viewer X • integer	choroid plexus epithelial cell	hypothalamus	5	0	0	0	NA	0	0	0	NA	NA	2	0	NA	NA	NA	NA
+CX054	Human	SATB2	viewer X • noninteger	astrocyte	hypothalamus / NA	56344	5643	56344	7266.066	NA	10.01526	0.128959	0.4186619	1.287625	NA	8	8	9.892868	NA	8.156716	10.75007
+CX054	Human	SATB2	viewer X • noninteger	ependymal cell	hypothalamus / Vent	1165	343	1165	478.2156	NA	29.44206	0.4104855	0.7043059	1.394215	NA	8	5	27.04225	NA	18.38235	41.93548
+CX054	Human	SATB2	viewer X • noninteger	oligodendrocyte	hypothalamus / NA	27445	639	27445	792.961	NA	2.328293	0.02889273	0.2005292	1.24094	NA	8	8	4.352713	NA	2.024393	6.726411
+CX054	Human	SATB2	viewer X • noninteger	oligodendrocyte	hypothalamus / Fx/OT/ac	133273	11342	133273	16749.85	NA	8.510351	0.1256808	0.4404216	1.476799	NA	8	8	9.041603	NA	8.001056	9.876756
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / NA	39973	1017	39973	877.6563	NA	2.544217	0.02195623	0.1600303	0.8629855	NA	8	8	2.794422	NA	1.869393	2.998624
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / POA	3743	150	3743	173.5556	NA	4.007481	0.04636805	0.2555585	1.157037	NA	8	5	3.125	NA	2.380952	4.175556
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / Perivent	1401	311	1401	573.3956	NA	22.19843	0.409276	0.8185168	1.843716	NA	4	3	26.875	NA	21.85692	32.55515
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / LPOA	4152	100	4152	68.35826	NA	2.408478	0.01646394	0.1255813	0.6835826	NA	7	5	2.856148	NA	1.126516	4.615385
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / SCN	1039	48	1039	56.03183	NA	4.619827	0.05392861	0.2698549	1.16733	NA	4	3	5.333333	NA	3.853107	7.029083
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / LH	6393	132	6393	90.58129	NA	2.064758	0.01416882	0.1229651	0.6862219	NA	8	6	4.454685	NA	2.619386	6.777074
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / MAM	1582	28	1582	16.34906	NA	1.769912	0.01033442	0.09070748	0.5838949	NA	7	4	4.636964	NA	2.759837	6.538779
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / MPOA	2560	225	2560	353.3664	NA	8.789062	0.1380337	0.493491	1.570517	NA	5	3	8.661417	NA	5.815857	11.46158
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / DMH	1757	30	1757	29.71958	NA	1.707456	0.01691496	0.1503855	0.9906527	NA	4	3	2.820513	NA	1.790967	4.041835
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / VMH	2717	339	2717	439.3217	NA	12.477	0.1616937	0.475192	1.295934	NA	4	3	15.0838	NA	12.11208	17.85709
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / LTN	502	24	502	13.97872	NA	4.780876	0.02784606	0.1423383	0.5824467	NA	3	3	7.352941	NA	5.187045	9.390756
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / Vent	227	2	227	0.8476692	NA	0.8810573	0.003734226	0.04742586	0.4238346	NA	3	3	0.7751938	NA	0.3875969	1.045492
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / ARC	651	8	651	4.150121	NA	1.228879	0.006374994	0.06887583	0.5187651	NA	3	3	1.754386	NA	0.9926664	3.281039
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / PVN	635	35	635	46.26917	NA	5.511811	0.07286483	0.3377883	1.321976	NA	5	2	5.188758	NA	4.809569	5.567947
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / SON	346	3	346	1.370159	NA	0.867052	0.003959998	0.04628256	0.4567197	NA	3	3	1.197605	NA	0.5988024	1.368033
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / Thalamus	460	18	460	10.59967	NA	3.913043	0.02304277	0.1386686	0.5888707	NA	6	3	1.702128	NA	1.586358	6.068455
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / TMN	1131	18	1131	11.67813	NA	1.591512	0.01032549	0.09835923	0.6487853	NA	5	3	1.513623	NA	1.423478	2.344113
+CX054	Human	SATB2	viewer X • noninteger	neuron	hypothalamus / Thalamaus	227	7	227	4.665115	NA	3.0837	0.02055117	0.130481	0.6664449	NA	6	3	0	NA	0	3.797468
+CX054	Human	SATB2	viewer X • noninteger	endothelial cell	hypothalamus / Vascular	1323	57	1323	81.65853	NA	4.30839	0.06172225	0.3142721	1.432606	NA	8	5	4.580153	NA	3.286385	4.918033
+CX054	Human	SATB2	viewer X • noninteger	microglial cell	hypothalamus / NA	19226	1081	19226	1811.419	NA	5.622594	0.09421713	0.4047246	1.675688	NA	8	8	4.806162	NA	2.815448	5.724479
+CX054	Human	SATB2	viewer X • noninteger	microglial cell	hypothalamus / Vascular	445	24	445	34.20506	NA	5.393258	0.07686531	0.3398016	1.425211	NA	8	4	3.867849	NA	2.910108	5.506718
+CX054	Human	SATB2	viewer X • noninteger	fibroblast	hypothalamus / Vascular	700	28	700	41.11293	NA	4	0.05873276	0.2984126	1.468319	NA	8	5	3.571429	NA	3.045685	4.347826
+CX054	Human	SATB2	viewer X • noninteger	mural cell	hypothalamus / Vascular	2163	119	2163	174.8738	NA	5.501618	0.08084781	0.362361	1.469528	NA	8	6	6.275333	NA	5.681487	7.209133
+CX054	Human	SATB2	viewer X • noninteger	microglial cell	hypothalamus / ME	384	3	384	4.365688	NA	0.78125	0.01136898	0.1406206	1.455229	NA	8	3	0.4291845	NA	0.2145923	1.419412
+CX086	Human	SATB2	UMI	erythrocyte	hypothalamus	681	1	0	1	3695062	0.1468429	0.001468429	0.03832008	1	0.2706315	4	2	0.08680556	0.1678636	0.04340278	0.1302083
+CX086	Human	SATB2	UMI	fibroblast	hypothalamus	235	14	0	18	3178119	5.957447	0.07659574	0.3372924	1.285714	5.663728	1	1	5.957447	5.663728	5.957447	5.957447
+CX086	Human	SATB2	UMI	glioblast	hypothalamus	6295	468	0	558	39394200	7.434472	0.08864178	0.3402222	1.192308	14.16452	4	3	1.538462	4.222948	1.338221	4.96337
+CX086	Human	SATB2	UMI	macrophage	hypothalamus	1135	24	0	27	8363523	2.114537	0.02378855	0.1740626	1.125	3.228305	4	2	2.348842	3.676004	2.241211	2.456472
+CX086	Human	SATB2	UMI	neural crest cell	hypothalamus	6	0	0	0	41787	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX086	Human	SATB2	UMI	neuroblast (sensu Vertebrata)	hypothalamus	4804	56	0	67	18466350	1.165695	0.01394671	0.1414255	1.196429	3.628221	4	4	1.405883	3.451866	0.876098	2.019538
+CX086	Human	SATB2	UMI	neuron	hypothalamus	17936	289	0	432	63752780	1.611285	0.02408564	0.2428337	1.49481	6.776175	4	4	1.687796	6.654942	1.340555	2.29531
+CX086	Human	SATB2	UMI	neuroblast (sensu Nematoda and Protostomia)	hypothalamus	562	12	0	15	1992389	2.135231	0.02669039	0.1916233	1.25	7.52865	4	2	2.467236	8.426536	1.849003	3.08547
+CX086	Human	SATB2	UMI	oligodendrocyte	hypothalamus	265	21	0	24	1959162	7.924528	0.09056604	0.3246584	1.142857	12.25014	2	1	8.045977	12.33333	8.045977	8.045977
+CX086	Human	SATB2	UMI	radial glial cell	hypothalamus	13201	340	0	388	56519000	2.575562	0.02939171	0.1966762	1.141176	6.864948	4	4	2.716273	7.268844	2.401391	3.55026
+CX086	Human	SATB2	UMI	cell	hypothalamus	1547	85	0	106	14508160	5.494505	0.06851972	0.3224431	1.247059	7.306235	4	3	3.947368	7.247453	3.860477	4.739642
+CX233	Human	SATB2	UMI	intratelencephalic-projecting glutamatergic cortical neuron	hypothalamus	9	7	9	42	115370	77.77778	4.666667	5	6	364.0461	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	near-projecting glutamatergic cortical neuron	hypothalamus	1	0	1	0	6341	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	neuron	hypothalamus	11799	344	11799	869	165148900	2.915501	0.07365031	0.645705	2.526163	5.26192	1	1	2.915501	5.26192	2.915501	2.915501
+CX233	Human	SATB2	UMI	amygdala excitatory neuron	hypothalamus	12	6	12	17	260480	50	1.416667	2.644319	2.833333	65.26413	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	hippocampal CA1-3 neuron	hypothalamus	12	4	12	25	261209	33.33333	2.083333	4.077841	6.25	95.7088	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	medial ganglionic eminence derived interneuron	hypothalamus	6	0	6	0	66773	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	thalamic excitatory neuron	hypothalamus	7	0	7	0	140982	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	midbrain-derived inhibitory neuron	hypothalamus	467	2	467	3	5293959	0.4282655	0.006423983	0.103384	1.5	0.5666836	1	1	0.4282655	0.5666836	0.4282655	0.4282655
+CX233	Human	SATB2	UMI	mammillary body neuron	hypothalamus	4121	41	4121	47	70675990	0.9949041	0.011405	0.1211434	1.146341	0.6650066	1	1	0.9949041	0.6650066	0.9949041	0.9949041
+CX233	Human	SATB2	UMI	sst chodl GABAergic interneuron	hypothalamus	1	0	1	0	13506	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	Lamp5 Lhx6 neuron	hypothalamus	18	1	18	1	201134	5.555556	0.05555556	0.2357023	1	4.97181	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	caudal ganglionic eminence derived interneuron	hypothalamus	48	0	48	0	419230	0	0	0	NA	0	1	1	0	0	0	0
+CX233	Human	SATB2	UMI	pvalb chandelier GABAergic interneuron	hypothalamus	11	0	11	0	144278	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	committed oligodendrocyte precursor	hypothalamus	8	0	8	0	26934	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	oligodendrocyte precursor cell	hypothalamus	243	4	243	5	698037	1.646091	0.02057613	0.1688209	1.25	7.162944	1	1	1.646091	7.162944	1.646091	1.646091
+CX233	Human	SATB2	UMI	oligodendrocyte	hypothalamus	1355	90	1355	107	3230154	6.642066	0.07896679	0.3267387	1.188889	33.12536	1	1	6.642066	33.12536	6.642066	6.642066
+CX233	Human	SATB2	UMI	astrocyte	hypothalamus	227	21	227	25	644771	9.251101	0.1101322	0.3658346	1.190476	38.77346	1	1	9.251101	38.77346	9.251101	9.251101
+CX233	Human	SATB2	UMI	ependymal cell	hypothalamus	2	0	2	0	7219	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	choroid plexus epithelial cell	hypothalamus	1	0	1	0	4975	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	endothelial cell	hypothalamus	11	1	11	1	22046	9.090909	0.09090909	0.3015113	1	45.3597	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	fibroblast	hypothalamus	41	2	41	2	99337	4.878049	0.04878049	0.2180848	1	20.13349	1	1	4.878049	20.13349	4.878049	4.878049
+CX233	Human	SATB2	UMI	pericyte	hypothalamus	10	0	10	0	22014	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	microglial cell	hypothalamus	297	4	297	5	463505	1.346801	0.01683502	0.1528538	1.25	10.78737	1	1	1.346801	10.78737	1.346801	1.346801
+CX233	Human	SATB2	UMI	central nervous system macrophage	hypothalamus	16	0	16	0	28053	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	monocyte	hypothalamus	2	0	2	0	2621	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	T cell	hypothalamus	2	0	2	0	2034	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX233	Human	SATB2	UMI	natural killer cell	hypothalamus	1	0	1	0	1147	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	neuron	hypothalamus	15196	1285	15196	6161	244078500	8.456173	0.4054356	2.178254	4.794553	25.24188	2	2	8.283243	25.69747	7.302707	9.263779
+CX308	Human	SATB2	UMI	Lamp5 Lhx6 neuron	hypothalamus	35	0	35	0	340094	0	0	0	NA	0	2	1	0	0	0	0
+CX308	Human	SATB2	UMI	caudal ganglionic eminence derived interneuron	hypothalamus	105	0	105	0	1289579	0	0	0	NA	0	2	2	0	0	0	0
+CX308	Human	SATB2	UMI	midbrain-derived inhibitory neuron	hypothalamus	82	1	82	1	1286439	1.219512	0.01219512	0.1104315	1	0.7773396	2	2	1.086957	0.425225	0.5434783	1.630435
+CX308	Human	SATB2	UMI	medial ganglionic eminence derived interneuron	hypothalamus	15	0	15	0	228031	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	pvalb chandelier GABAergic interneuron	hypothalamus	22	0	22	0	252800	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	sst chodl GABAergic interneuron	hypothalamus	5	1	5	1	126869	20	0.2	0.4472136	1	7.882146	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	intratelencephalic-projecting glutamatergic cortical neuron	hypothalamus	10	10	10	165	339191	100	16.5	12.60732	16.5	486.4516	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	mammillary body neuron	hypothalamus	6	0	6	0	33513	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	eccentric medium spiny neuron	hypothalamus	7	0	7	0	168635	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	medium spiny neuron	hypothalamus	11	0	11	0	292175	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	amygdala excitatory neuron	hypothalamus	2	0	2	0	11072	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	hippocampal CA1-3 neuron	hypothalamus	1	0	1	0	1941	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	cerebellar granule cell	hypothalamus	2	0	2	0	2242	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	T cell	hypothalamus	7	0	7	0	13027	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	microglial cell	hypothalamus	167	6	167	7	478513	3.592814	0.04191617	0.2290182	1.166667	14.62865	2	1	3.658537	14.7228	3.658537	3.658537
+CX308	Human	SATB2	UMI	central nervous system macrophage	hypothalamus	8	0	8	0	23579	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	vascular associated smooth muscle cell	hypothalamus	1	0	1	0	9403	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	fibroblast	hypothalamus	8	0	8	0	36357	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	committed oligodendrocyte precursor	hypothalamus	4	0	4	0	16941	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	oligodendrocyte precursor cell	hypothalamus	192	1	192	2	837117	0.5208333	0.01041667	0.1443376	2	2.389152	2	2	0.3703704	1.32638	0.1851852	0.5555556
+CX308	Human	SATB2	UMI	oligodendrocyte	hypothalamus	480	48	480	67	2430421	10	0.1395833	0.4913615	1.395833	27.56724	2	1	9.957627	27.25959	9.957627	9.957627
+CX308	Human	SATB2	UMI	ependymal cell	hypothalamus	5	1	5	1	19989	20	0.2	0.4472136	1	50.02752	2	0	NA	NA	NA	NA
+CX308	Human	SATB2	UMI	astrocyte	hypothalamus	382	34	382	50	1723636	8.900524	0.1308901	0.4735954	1.470588	29.00844	2	2	7.708424	27.60946	5.233522	10.18333
+CX322	Human	SATB2	UMI	neuron	hypothalamus	15627	718	15627	3400	142937100	4.594612	0.2175722	1.585005	4.735376	23.78668	2	2	5.493636	21.34985	4.343395	6.643877
+CX322	Human	SATB2	UMI	intratelencephalic-projecting glutamatergic cortical neuron	hypothalamus	10	7	10	56	125975	70	5.6	6.203941	8	444.5326	2	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	amygdala excitatory neuron	hypothalamus	50	3	50	5	1075281	6	0.1	0.4164966	1.666667	4.649947	2	1	4.081633	2.80947	4.081633	4.081633
+CX322	Human	SATB2	UMI	medium spiny neuron	hypothalamus	1202	20	1202	24	23534050	1.663894	0.01996672	0.1620045	1.2	1.019799	1	1	1.663894	1.019799	1.663894	1.663894
+CX322	Human	SATB2	UMI	eccentric medium spiny neuron	hypothalamus	566	6	566	8	8972617	1.060071	0.01413428	0.1450476	1.333333	0.8916016	2	1	1.061947	0.8919751	1.061947	1.061947
+CX322	Human	SATB2	UMI	caudal ganglionic eminence derived interneuron	hypothalamus	174	3	174	3	1838681	1.724138	0.01724138	0.1305452	1	1.631604	2	2	2.147996	6.212653	1.793422	2.502569
+CX322	Human	SATB2	UMI	Lamp5 Lhx6 neuron	hypothalamus	84	0	84	0	964812	0	0	0	NA	0	2	2	0	0	0	0
+CX322	Human	SATB2	UMI	pvalb chandelier GABAergic interneuron	hypothalamus	23	0	23	0	187355	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	medial ganglionic eminence derived interneuron	hypothalamus	17	0	17	0	225478	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	sst chodl GABAergic interneuron	hypothalamus	49	2	49	3	973616	4.081633	0.06122449	0.3167651	1.5	3.081297	1	1	4.081633	3.081297	4.081633	4.081633
+CX322	Human	SATB2	UMI	midbrain-derived inhibitory neuron	hypothalamus	189	1	189	2	1717008	0.5291005	0.01058201	0.1454786	2	1.164817	2	2	0.5319149	0.6952976	0.2659574	0.7978723
+CX322	Human	SATB2	UMI	mammillary body neuron	hypothalamus	1	0	1	0	2723	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	thalamic excitatory neuron	hypothalamus	1	0	1	0	31693	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	cerebellar granule cell	hypothalamus	8	0	8	0	19378	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	cerebellar inhibitory GABAergic interneuron	hypothalamus	1	0	1	0	3205	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	T cell	hypothalamus	5	0	5	0	7786	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	monocyte	hypothalamus	1	0	1	0	2349	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	microglial cell	hypothalamus	151	4	151	7	358680	2.649007	0.04635762	0.3127885	1.75	19.516	2	1	2.666667	19.57133	2.666667	2.666667
+CX322	Human	SATB2	UMI	endothelial cell	hypothalamus	4	1	4	1	11041	25	0.25	0.5	1	90.57151	1	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	vascular associated smooth muscle cell	hypothalamus	2	0	2	0	2663	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	pericyte	hypothalamus	3	0	3	0	10749	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	fibroblast	hypothalamus	26	1	26	1	72697	3.846154	0.03846154	0.1961161	1	13.75573	2	1	4.347826	14.40154	4.347826	4.347826
+CX322	Human	SATB2	UMI	ependymal cell	hypothalamus	30	0	30	0	55400	0	0	0	NA	0	2	1	0	0	0	0
+CX322	Human	SATB2	UMI	astrocyte	hypothalamus	491	34	491	46	1065292	6.924644	0.09368635	0.3771278	1.352941	43.18065	2	2	7.363834	39.45533	5.163399	9.56427
+CX322	Human	SATB2	UMI	oligodendrocyte precursor cell	hypothalamus	134	1	134	1	528535	0.7462687	0.007462687	0.08638684	1	1.892022	2	2	1.020408	6.545188	0.5102041	1.530612
+CX322	Human	SATB2	UMI	committed oligodendrocyte precursor	hypothalamus	3	0	3	0	9241	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX322	Human	SATB2	UMI	oligodendrocyte	hypothalamus	1175	112	1175	143	4650575	9.531915	0.1217021	0.4143884	1.276786	30.74889	2	2	6.438971	27.03366	4.690074	8.187869
+CX324	Human	SATB2	UMI	medial ganglionic eminence derived interneuron	medial zone of hypothalamus	4	0	4	0	85561	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	mammillary body neuron	medial zone of hypothalamus	3180	46	3180	56	73574340	1.446541	0.01761006	0.1536121	1.217391	0.7611349	1	1	1.446541	0.7611349	1.446541	1.446541
+CX324	Human	SATB2	UMI	neuron	medial zone of hypothalamus	5244	97	5244	210	109224400	1.849733	0.04004577	0.5225399	2.164948	1.922648	1	1	1.849733	1.922648	1.849733	1.849733
+CX324	Human	SATB2	UMI	caudal ganglionic eminence derived interneuron	medial zone of hypothalamus	19	0	19	0	183734	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	Lamp5 Lhx6 neuron	medial zone of hypothalamus	11	0	11	0	147362	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	pvalb chandelier GABAergic interneuron	medial zone of hypothalamus	4	0	4	0	58735	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	midbrain-derived inhibitory neuron	medial zone of hypothalamus	523	1	523	1	8057413	0.1912046	0.001912046	0.04372695	1	0.1241093	1	1	0.1912046	0.1241093	0.1912046	0.1912046
+CX324	Human	SATB2	UMI	thalamic excitatory neuron	medial zone of hypothalamus	1	0	1	0	30906	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	cerebellar granule cell	medial zone of hypothalamus	14	0	14	0	53780	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	cerebellar inhibitory GABAergic interneuron	medial zone of hypothalamus	1	0	1	0	5572	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	near-projecting glutamatergic cortical neuron	medial zone of hypothalamus	1	1	1	8	11959	100	8	NA	8	668.9523	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	cerebral cortex neuron	medial zone of hypothalamus	1	1	1	7	25612	100	7	NA	7	273.3094	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	intratelencephalic-projecting glutamatergic cortical neuron	medial zone of hypothalamus	19	17	19	191	314154	89.47368	10.05263	8.099888	11.23529	607.9821	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	endothelial cell	medial zone of hypothalamus	16	0	16	0	46954	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	vascular associated smooth muscle cell	medial zone of hypothalamus	11	1	11	2	23927	9.090909	0.1818182	0.6030227	2	83.58758	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	pericyte	medial zone of hypothalamus	9	3	9	4	25087	33.33333	0.4444444	0.7264832	1.333333	159.4451	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	fibroblast	medial zone of hypothalamus	25	1	25	3	82157	4	0.12	0.6	3	36.51545	1	1	4	36.51545	4	4
+CX324	Human	SATB2	UMI	astrocyte	medial zone of hypothalamus	141	22	141	23	565254	15.60284	0.1631206	0.3895806	1.045455	40.68967	1	1	15.60284	40.68967	15.60284	15.60284
+CX324	Human	SATB2	UMI	ependymal cell	medial zone of hypothalamus	27	2	27	4	147326	7.407407	0.1481481	0.6015175	2	27.15067	1	1	7.407407	27.15067	7.407407	7.407407
+CX324	Human	SATB2	UMI	committed oligodendrocyte precursor	medial zone of hypothalamus	10	1	10	1	75425	10	0.1	0.3162278	1	13.2582	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	oligodendrocyte	medial zone of hypothalamus	625	98	625	134	2587880	15.68	0.2144	0.5707485	1.367347	51.77984	1	1	15.68	51.77984	15.68	15.68
+CX324	Human	SATB2	UMI	oligodendrocyte precursor cell	medial zone of hypothalamus	113	5	113	6	508241	4.424779	0.05309735	0.2618856	1.2	11.80542	1	1	4.424779	11.80542	4.424779	4.424779
+CX324	Human	SATB2	UMI	microglial cell	medial zone of hypothalamus	94	5	94	6	231069	5.319149	0.06382979	0.2861878	1.2	25.96627	1	1	5.319149	25.96627	5.319149	5.319149
+CX324	Human	SATB2	UMI	central nervous system macrophage	medial zone of hypothalamus	3	0	3	0	6400	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	monocyte	medial zone of hypothalamus	1	0	1	0	4308	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX324	Human	SATB2	UMI	T cell	medial zone of hypothalamus	2	0	2	0	3058	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX327	Mouse	Satb2	viewer X • noninteger	neuron	hypothalamus	204840	5259	204840	5662.411	NA	2.56737	0.02764309	0.1854206	1.076709	NA	12	12	1.498135	NA	0.965332	2.169008
+CX327	Mouse	Satb2	viewer X • noninteger	tanycyte	hypothalamus	9699	22	9699	32.19248	NA	0.2268275	0.003319154	0.07413297	1.463294	NA	0	0	NA	NA	NA	NA
+CX327	Mouse	Satb2	viewer X • noninteger	astrocyte	hypothalamus	51129	173	51129	263.4087	NA	0.3383598	0.005151846	0.09304924	1.522594	NA	12	1	0	NA	0	0
+CX327	Mouse	Satb2	viewer X • noninteger	oligodendrocyte	hypothalamus	44270	93	44270	124.9391	NA	0.2100745	0.002822206	0.06450261	1.343431	NA	12	12	0	NA	0	0
+CX327	Mouse	Satb2	viewer X • noninteger	oligodendrocyte precursor cell	hypothalamus	19586	36	19586	51.75643	NA	0.1838048	0.002642522	0.06386652	1.437679	NA	12	5	0	NA	0	0
+CX327	Mouse	Satb2	viewer X • noninteger	microglial cell	hypothalamus	13898	70	13898	98.19468	NA	0.5036696	0.007065382	0.104568	1.402781	NA	12	3	0	NA	0	0
+CX327	Mouse	Satb2	viewer X • noninteger	pituitary gland cell	hypothalamus	725	4	725	5.598047	NA	0.5517241	0.007721445	0.1137628	1.399512	NA	0	0	NA	NA	NA	NA
+CX327	Mouse	Satb2	viewer X • noninteger	mural cell	hypothalamus	3755	7	3755	11.58636	NA	0.1864181	0.003085581	0.07325453	1.655194	NA	10	0	NA	NA	NA	NA
+CX327	Mouse	Satb2	viewer X • noninteger	fibroblast	hypothalamus	1346	6	1346	7.779736	NA	0.4457652	0.005779893	0.09248151	1.296623	NA	7	0	NA	NA	NA	NA
+CX327	Mouse	Satb2	viewer X • noninteger	endothelial cell	hypothalamus	9776	46	9776	67.38649	NA	0.4705401	0.006893054	0.1024952	1.464924	NA	12	1	0	NA	0	0
+CX327	Mouse	Satb2	viewer X • noninteger	ependymal cell	hypothalamus	4398	16	4398	20.82219	NA	0.3638017	0.004734468	0.08429524	1.301387	NA	0	0	NA	NA	NA	NA
+CX327	Mouse	Satb2	viewer X • noninteger	erythrocyte	hypothalamus	41	0	41	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+CX327	Mouse	Satb2	viewer X • noninteger	hypendymal cell	hypothalamus	41	0	41	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	intratelencephalic-projecting glutamatergic cortical neuron	preoptic area	11	9	11	91	362056	81.81818	8.272727	7.100576	10.11111	251.3423	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	amygdala excitatory neuron	preoptic area	75	64	75	385	2498484	85.33333	5.133333	4.542095	6.015625	154.0934	1	1	85.33333	154.0934	85.33333	85.33333
+CX444	Human	SATB2	UMI	medium spiny neuron	preoptic area	5346	168	5346	221	140886600	3.142536	0.04133932	0.2594749	1.315476	1.568637	1	1	3.142536	1.568637	3.142536	3.142536
+CX444	Human	SATB2	UMI	eccentric medium spiny neuron	preoptic area	2330	23	2330	26	56324240	0.9871245	0.0111588	0.1166843	1.130435	0.461613	1	1	0.9871245	0.461613	0.9871245	0.9871245
+CX444	Human	SATB2	UMI	neuron	preoptic area	5141	324	5141	3605	147981500	6.302276	0.7012254	4.00513	11.12654	24.36115	1	1	6.302276	24.36115	6.302276	6.302276
+CX444	Human	SATB2	UMI	cerebral cortex neuron	preoptic area	7	7	7	199	250240	100	28.42857	21.98376	28.42857	795.2366	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	near-projecting glutamatergic cortical neuron	preoptic area	17	17	17	126	452013	100	7.411765	3.74264	7.411765	278.753	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	midbrain-derived inhibitory neuron	preoptic area	25	0	25	0	331327	0	0	0	NA	0	1	1	0	0	0	0
+CX444	Human	SATB2	UMI	medial ganglionic eminence derived interneuron	preoptic area	22	0	22	0	493958	0	0	0	NA	0	1	1	0	0	0	0
+CX444	Human	SATB2	UMI	sst chodl GABAergic interneuron	preoptic area	63	0	63	0	1323178	0	0	0	NA	0	1	1	0	0	0	0
+CX444	Human	SATB2	UMI	pvalb chandelier GABAergic interneuron	preoptic area	1	0	1	0	13353	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	Lamp5 Lhx6 neuron	preoptic area	49	0	49	0	784324	0	0	0	NA	0	1	1	0	0	0	0
+CX444	Human	SATB2	UMI	caudal ganglionic eminence derived interneuron	preoptic area	161	0	161	0	2335229	0	0	0	NA	0	1	1	0	0	0	0
+CX444	Human	SATB2	UMI	ependymal cell	preoptic area	25	7	25	13	134034	28	0.52	0.9183318	1.857143	96.99032	1	1	28	96.99032	28	28
+CX444	Human	SATB2	UMI	astrocyte	preoptic area	396	36	396	47	2315219	9.090909	0.1186869	0.4252229	1.305556	20.30046	1	1	9.090909	20.30046	9.090909	9.090909
+CX444	Human	SATB2	UMI	committed oligodendrocyte precursor	preoptic area	4	1	4	1	47865	25	0.25	0.5	1	20.89209	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	oligodendrocyte	preoptic area	797	83	797	129	4235412	10.41405	0.161857	0.6140324	1.554217	30.45749	1	1	10.41405	30.45749	10.41405	10.41405
+CX444	Human	SATB2	UMI	oligodendrocyte precursor cell	preoptic area	314	5	314	10	2474400	1.592357	0.03184713	0.3181492	2	4.041384	1	1	1.592357	4.041384	1.592357	1.592357
+CX444	Human	SATB2	UMI	fibroblast	preoptic area	8	0	8	0	33191	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	pericyte	preoptic area	7	1	7	1	26822	14.28571	0.1428571	0.3779645	1	37.28283	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	endothelial cell	preoptic area	1	0	1	0	2357	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	natural killer cell	preoptic area	2	0	2	0	5482	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	T cell	preoptic area	7	0	7	0	19248	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	central nervous system macrophage	preoptic area	2	0	2	0	8930	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX444	Human	SATB2	UMI	microglial cell	preoptic area	168	5	168	5	568204	2.97619	0.0297619	0.1704378	1	8.799656	1	1	2.97619	8.799656	2.97619	2.97619
+CX445	Human	SATB2	UMI	B cell	mammillary body	1	0	1	0	2388	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	microglial cell	mammillary body	1827	109	1827	182	9336312	5.966065	0.09961686	0.4817989	1.669725	19.49378	3	3	5.789474	21.45674	5.682347	6.680226
+CX445	Human	SATB2	UMI	central nervous system macrophage	mammillary body	94	4	94	5	459977	4.255319	0.05319149	0.2690893	1.25	10.87011	3	1	2.777778	5.530606	2.777778	2.777778
+CX445	Human	SATB2	UMI	monocyte	mammillary body	16	0	16	0	61375	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	natural killer cell	mammillary body	19	0	19	0	71267	0	0	0	NA	0	2	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	T cell	mammillary body	108	0	108	0	320602	0	0	0	NA	0	3	2	0	0	0	0
+CX445	Human	SATB2	UMI	endothelial cell	mammillary body	96	1	96	1	650968	1.041667	0.01041667	0.1020621	1	1.536174	3	1	1.204819	1.676508	1.204819	1.204819
+CX445	Human	SATB2	UMI	vascular associated smooth muscle cell	mammillary body	95	11	95	27	505196	11.57895	0.2842105	1.088266	2.454545	53.4446	2	1	10.6383	51.85274	10.6383	10.6383
+CX445	Human	SATB2	UMI	fibroblast	mammillary body	232	8	232	18	1644778	3.448276	0.07758621	0.5606252	2.25	10.94373	3	3	3.571429	12.05165	1.785714	5.952381
+CX445	Human	SATB2	UMI	pericyte	mammillary body	28	5	28	9	165368	17.85714	0.3214286	0.7723735	1.8	54.42407	3	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	choroid plexus epithelial cell	mammillary body	1	1	1	1	2196	100	1	NA	1	455.3734	1	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	ependymal cell	mammillary body	51	18	51	72	688326	35.29412	1.411765	3.377434	4	104.6016	2	1	32.6087	96.0043	32.6087	32.6087
+CX445	Human	SATB2	UMI	astrocyte	mammillary body	1923	628	1923	1383	21517050	32.65731	0.7191888	1.413912	2.202229	64.2746	3	3	26.62116	44.38104	17.34785	33.34116
+CX445	Human	SATB2	UMI	Bergmann glial cell	mammillary body	1	1	1	2	15915	100	2	NA	2	125.6676	1	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	committed oligodendrocyte precursor	mammillary body	23	4	23	14	367920	17.3913	0.6086957	1.616369	3.5	38.05175	3	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	oligodendrocyte precursor cell	mammillary body	1073	54	1073	86	10042870	5.032619	0.08014911	0.3971766	1.592593	8.563292	3	3	5.762712	7.854664	4.853514	5.7632
+CX445	Human	SATB2	UMI	oligodendrocyte	mammillary body	5295	1203	5295	2487	52411780	22.71955	0.4696884	1.155536	2.067332	47.45116	3	3	25.05263	49.61322	18.74536	26.81203
+CX445	Human	SATB2	UMI	neuron	mammillary body	8336	302	8336	1249	339291000	3.622841	0.1498321	1.360416	4.135762	3.681206	3	3	3.699927	3.237116	2.969655	7.247691
+CX445	Human	SATB2	UMI	mammillary body neuron	mammillary body	7917	142	7917	217	408550600	1.793609	0.02740937	0.2423806	1.528169	0.531146	2	2	1.912755	0.5472525	1.733628	2.091881
+CX445	Human	SATB2	UMI	medial ganglionic eminence derived interneuron	mammillary body	10	1	10	1	507334	10	0.1	0.3162278	1	1.971088	3	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	sst chodl GABAergic interneuron	mammillary body	1	0	1	0	66629	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	medium spiny neuron	mammillary body	1	1	1	6	29863	100	6	NA	6	200.9175	1	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	hippocampal CA1-3 neuron	mammillary body	1	0	1	0	63566	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	cerebral cortex neuron	mammillary body	1	1	1	61	107791	100	61	NA	61	565.91	1	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	amygdala excitatory neuron	mammillary body	8	5	8	45	428966	62.5	5.625	7.327785	9	104.9034	2	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	intratelencephalic-projecting glutamatergic cortical neuron	mammillary body	26	26	26	378	746837	100	14.53846	15.50027	14.53846	506.1345	3	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	pvalb chandelier GABAergic interneuron	mammillary body	8	1	8	1	386235	12.5	0.125	0.3535534	1	2.589097	2	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	Lamp5 Lhx6 neuron	mammillary body	12	1	12	1	458669	8.333333	0.08333333	0.2886751	1	2.180221	2	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	caudal ganglionic eminence derived interneuron	mammillary body	40	0	40	0	1192272	0	0	0	NA	0	3	1	0	0	0	0
+CX445	Human	SATB2	UMI	midbrain-derived inhibitory neuron	mammillary body	819	6	819	11	29489530	0.7326007	0.01343101	0.1878076	1.833333	0.3730138	3	2	1.269039	0.495735	0.9134595	1.624619
+CX445	Human	SATB2	UMI	cerebellar inhibitory GABAergic interneuron	mammillary body	11	1	11	1	201000	9.090909	0.09090909	0.3015113	1	4.975124	2	0	NA	NA	NA	NA
+CX445	Human	SATB2	UMI	cerebellar granule cell	mammillary body	81	1	81	1	809987	1.234568	0.01234568	0.1111111	1	1.234588	3	1	1.612903	1.490811	1.612903	1.612903
+CX449	Human	SATB2	UMI	neuron	median tuberal portion	9091	1036	9091	5813	296709400	11.39589	0.6394236	2.968815	5.611004	19.59156	1	1	11.39589	19.59156	11.39589	11.39589
+CX449	Human	SATB2	UMI	medial ganglionic eminence derived interneuron	median tuberal portion	42	0	42	0	1364963	0	0	0	NA	0	1	1	0	0	0	0
+CX449	Human	SATB2	UMI	pvalb chandelier GABAergic interneuron	median tuberal portion	30	3	30	3	920171	10	0.1	0.3051286	1	3.260264	1	1	10	3.260264	10	10
+CX449	Human	SATB2	UMI	Lamp5 Lhx6 neuron	median tuberal portion	57	2	57	3	1456325	3.508772	0.05263158	0.2940513	1.5	2.05998	1	1	3.508772	2.05998	3.508772	3.508772
+CX449	Human	SATB2	UMI	caudal ganglionic eminence derived interneuron	median tuberal portion	256	4	256	4	4982782	1.5625	0.015625	0.1242625	1	0.8027644	1	1	1.5625	0.8027644	1.5625	1.5625
+CX449	Human	SATB2	UMI	mammillary body neuron	median tuberal portion	1346	29	1346	35	56688440	2.154532	0.02600297	0.1929807	1.206897	0.6174098	1	1	2.154532	0.6174098	2.154532	2.154532
+CX449	Human	SATB2	UMI	amygdala excitatory neuron	median tuberal portion	17	17	17	100	1100044	100	5.882353	3.551098	5.882353	90.90545	1	0	NA	NA	NA	NA
+CX449	Human	SATB2	UMI	midbrain-derived inhibitory neuron	median tuberal portion	137	3	137	3	3725759	2.189781	0.02189781	0.146887	1	0.8052051	1	1	2.189781	0.8052051	2.189781	2.189781
+CX449	Human	SATB2	UMI	ependymal cell	median tuberal portion	75	22	75	57	409930	29.33333	0.76	1.675257	2.590909	139.0481	1	1	29.33333	139.0481	29.33333	29.33333
+CX449	Human	SATB2	UMI	astrocyte	median tuberal portion	378	30	378	37	1236048	7.936508	0.0978836	0.3691639	1.233333	29.93411	1	1	7.936508	29.93411	7.936508	7.936508
+CX449	Human	SATB2	UMI	committed oligodendrocyte precursor	median tuberal portion	89	11	89	16	248473	12.35955	0.1797753	0.5551781	1.454545	64.39331	1	1	12.35955	64.39331	12.35955	12.35955
+CX449	Human	SATB2	UMI	oligodendrocyte precursor cell	median tuberal portion	613	18	613	26	3902005	2.936378	0.04241436	0.2708532	1.444444	6.663241	1	1	2.936378	6.663241	2.936378	2.936378
+CX449	Human	SATB2	UMI	oligodendrocyte	median tuberal portion	612	66	612	98	3106059	10.78431	0.1601307	0.5462372	1.484848	31.55124	1	1	10.78431	31.55124	10.78431	10.78431
+CX449	Human	SATB2	UMI	pericyte	median tuberal portion	10	0	10	0	33682	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX449	Human	SATB2	UMI	fibroblast	median tuberal portion	60	2	60	2	223255	3.333333	0.03333333	0.1810203	1	8.958366	1	1	3.333333	8.958366	3.333333	3.333333
+CX449	Human	SATB2	UMI	endothelial cell	median tuberal portion	33	1	33	2	126405	3.030303	0.06060606	0.3481553	2	15.82216	1	1	3.030303	15.82216	3.030303	3.030303
+CX449	Human	SATB2	UMI	B cell	median tuberal portion	1	0	1	0	3557	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX449	Human	SATB2	UMI	monocyte	median tuberal portion	2	0	2	0	7162	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX449	Human	SATB2	UMI	central nervous system macrophage	median tuberal portion	7	0	7	0	22499	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX449	Human	SATB2	UMI	microglial cell	median tuberal portion	289	11	289	15	1025353	3.806228	0.05190311	0.3130354	1.363636	14.62911	1	1	3.806228	14.62911	3.806228	3.806228
+CX449	Human	SATB2	UMI	natural killer cell	median tuberal portion	6	0	6	0	18838	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX449	Human	SATB2	UMI	T cell	median tuberal portion	22	1	22	2	49554	4.545455	0.09090909	0.4264014	2	40.36001	1	1	4.545455	40.36001	4.545455	4.545455
+CX452	Human	SATB2	UMI	intratelencephalic-projecting glutamatergic cortical neuron	supraoptic nucleus	2892	2854	2892	50899	148940400	98.68603	17.59993	12.12574	17.83427	341.7406	1	1	98.68603	341.7406	98.68603	98.68603
+CX452	Human	SATB2	UMI	hippocampal CA1-3 neuron	supraoptic nucleus	1	1	1	7	34235	100	7	NA	7	204.4691	1	0	NA	NA	NA	NA
+CX452	Human	SATB2	UMI	amygdala excitatory neuron	supraoptic nucleus	1755	602	1755	2802	66525940	34.30199	1.596581	4.089254	4.654485	42.11891	1	1	34.30199	42.11891	34.30199	34.30199
+CX452	Human	SATB2	UMI	neuron	supraoptic nucleus	572	272	572	3515	17737410	47.55245	6.145105	11.43986	12.92279	198.1688	1	1	47.55245	198.1688	47.55245	47.55245
+CX452	Human	SATB2	UMI	near-projecting glutamatergic cortical neuron	supraoptic nucleus	156	143	156	1990	5480048	91.66667	12.75641	11.30879	13.91608	363.1355	1	1	91.66667	363.1355	91.66667	91.66667
+CX452	Human	SATB2	UMI	cerebral cortex neuron	supraoptic nucleus	268	248	268	5346	12057670	92.53731	19.94776	19.31226	21.55645	443.3692	1	1	92.53731	443.3692	92.53731	92.53731
+CX452	Human	SATB2	UMI	eccentric medium spiny neuron	supraoptic nucleus	434	47	434	54	14253590	10.82949	0.124424	0.3762005	1.148936	3.788518	1	1	10.82949	3.788518	10.82949	10.82949
+CX452	Human	SATB2	UMI	medium spiny neuron	supraoptic nucleus	435	53	435	70	14729810	12.18391	0.1609195	0.523053	1.320755	4.752266	1	1	12.18391	4.752266	12.18391	12.18391
+CX452	Human	SATB2	UMI	sst chodl GABAergic interneuron	supraoptic nucleus	22	1	22	1	491051	4.545455	0.04545455	0.2132007	1	2.036448	1	1	4.545455	2.036448	4.545455	4.545455
+CX452	Human	SATB2	UMI	medial ganglionic eminence derived interneuron	supraoptic nucleus	1291	154	1291	169	37669300	11.92874	0.1309063	0.3702888	1.097403	4.486412	1	1	11.92874	4.486412	11.92874	11.92874
+CX452	Human	SATB2	UMI	pvalb chandelier GABAergic interneuron	supraoptic nucleus	68	9	68	10	2188208	13.23529	0.1470588	0.3964283	1.111111	4.569949	1	1	13.23529	4.569949	13.23529	13.23529
+CX452	Human	SATB2	UMI	Lamp5 Lhx6 neuron	supraoptic nucleus	218	26	218	27	7357578	11.92661	0.1238532	0.3438463	1.038462	3.669686	1	1	11.92661	3.669686	11.92661	11.92661
+CX452	Human	SATB2	UMI	caudal ganglionic eminence derived interneuron	supraoptic nucleus	1423	155	1423	172	34018300	10.89248	0.1208714	0.3666955	1.109677	5.056102	1	1	10.89248	5.056102	10.89248	10.89248
+CX452	Human	SATB2	UMI	committed oligodendrocyte precursor	supraoptic nucleus	302	42	302	60	1031272	13.90728	0.1986755	0.5649787	1.428571	58.18058	1	1	13.90728	58.18058	13.90728	13.90728
+CX452	Human	SATB2	UMI	oligodendrocyte	supraoptic nucleus	307	49	307	65	1691773	15.96091	0.2117264	0.602928	1.326531	38.42123	1	1	15.96091	38.42123	15.96091	15.96091
+CX452	Human	SATB2	UMI	oligodendrocyte precursor cell	supraoptic nucleus	671	68	671	77	3841288	10.13413	0.1147541	0.3827706	1.132353	20.04536	1	1	10.13413	20.04536	10.13413	10.13413
+CX452	Human	SATB2	UMI	ependymal cell	supraoptic nucleus	1	0	1	0	3339	0	0	NA	NA	0	1	0	NA	NA	NA	NA
+CX452	Human	SATB2	UMI	astrocyte	supraoptic nucleus	1428	198	1428	243	6403690	13.86555	0.1701681	0.4703166	1.227273	37.94687	1	1	13.86555	37.94687	13.86555	13.86555
+CX452	Human	SATB2	UMI	fibroblast	supraoptic nucleus	17	1	17	2	69034	5.882353	0.1176471	0.4850713	2	28.97123	1	0	NA	NA	NA	NA
+CX452	Human	SATB2	UMI	pericyte	supraoptic nucleus	11	1	11	1	43478	9.090909	0.09090909	0.3015113	1	23.00014	1	0	NA	NA	NA	NA
+CX452	Human	SATB2	UMI	vascular associated smooth muscle cell	supraoptic nucleus	8	1	8	2	20809	12.5	0.25	0.7071068	2	96.11226	1	0	NA	NA	NA	NA
+CX452	Human	SATB2	UMI	endothelial cell	supraoptic nucleus	28	5	28	6	169373	17.85714	0.2142857	0.4986755	1.2	35.42477	1	1	17.85714	35.42477	17.85714	17.85714
+CX452	Human	SATB2	UMI	microglial cell	supraoptic nucleus	240	32	240	35	722499	13.33333	0.1458333	0.3875458	1.09375	48.44297	1	1	13.33333	48.44297	13.33333	13.33333
+CX452	Human	SATB2	UMI	monocyte	supraoptic nucleus	2	0	2	0	3411	0	0	0	NA	0	1	0	NA	NA	NA	NA
+CX452	Human	SATB2	UMI	natural killer cell	supraoptic nucleus	5	2	5	2	11949	40	0.4	0.5477226	1	167.378	1	0	NA	NA	NA	NA
+CX452	Human	SATB2	UMI	T cell	supraoptic nucleus	2	0	2	0	5966	0	0	0	NA	0	1	0	NA	NA	NA	NA
+U-BTS	Human	SATB2	UCSC • source scale	Neuroblast	Hypothalamus	1237	24	1237	25.07662	NA	1.940178	0.02027213	0.1477796	1.044859	NA	1	1	1.940178	NA	1.940178	1.940178
+U-BTS	Human	SATB2	UCSC • source scale	RG	Hypothalamus	1036	30	1036	29.221	NA	2.895753	0.0282056	0.171465	0.9740333	NA	1	1	2.895753	NA	2.895753	2.895753
+U-BTS	Human	SATB2	UCSC • source scale	Others	Hypothalamus	6	0	6	0	NA	0	0	0	NA	NA	1	0	NA	NA	NA	NA
+U-BTS	Human	SATB2	UCSC • source scale	Endo	Hypothalamus	15	0	15	0	NA	0	0	0	NA	NA	1	0	NA	NA	NA	NA
+U-BTS	Human	SATB2	UCSC • source scale	Ext	Hypothalamus	2	0	2	0	NA	0	0	0	NA	NA	1	0	NA	NA	NA	NA
+U-BTS	Human	SATB2	UCSC • source scale	Micro	Hypothalamus	5	0	5	0	NA	0	0	0	NA	NA	1	0	NA	NA	NA	NA
+U-BTS	Human	SATB2	UCSC • source scale	Inh	Hypothalamus	1	0	1	0	NA	0	0	NA	NA	NA	1	0	NA	NA	NA	NA
+U-BTS	Human	SATB2	UCSC • source scale	Astro	Hypothalamus	1	0	1	0	NA	0	0	NA	NA	NA	1	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	OPC	hypothalamus	11	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	COP	hypothalamus	24	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	NFOL1	hypothalamus	59	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	NFOL2	hypothalamus	115	1	0	1	NA	0.8695652	0.008695652	0.09325048	1	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	MFOL1	hypothalamus	78	1	0	2	NA	1.282051	0.02564103	0.2264554	2	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	MFOL2	hypothalamus	255	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	MOL5	hypothalamus	70	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	MOL6	hypothalamus	3	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	VLMC	hypothalamus	13	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	MOL3	hypothalamus	12	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	MOL2	hypothalamus	4	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	MOL4	hypothalamus	34	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Olig	Mouse	Satb2	UCSC • integer	MOL1	hypothalamus	76	1	0	1	NA	1.315789	0.01315789	0.1147079	1	NA	0	0	NA	NA	NA	NA
+U-OligDev	Mouse	Satb2	UCSC • integer	COP	hypothalamus	23	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-OligDev	Mouse	Satb2	UCSC • integer	OPC	hypothalamus	6	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-OligDev	Mouse	Satb2	UCSC • integer	VLMC	hypothalamus	13	0	0	0	NA	0	0	0	NA	NA	0	0	NA	NA	NA	NA
+U-Prenatal	Human	SATB2	UMI	endothelial	hypothalamus / hypothalamus	1372	18	1372	24	11956180	1.311953	0.01749271	0.1610962	1.333333	2.007329	8	8	0.6944444	0.6674792	0	1.444351
+U-Prenatal	Human	SATB2	UMI	neuron	hypothalamus / hypothalamus	14740	808	14740	1112	67988260	5.481682	0.07544098	0.3648612	1.376238	16.35576	8	8	2.022533	5.405247	1.331556	2.803009
+U-Prenatal	Human	SATB2	UMI	radial glia	hypothalamus / hypothalamus	950	14	950	17	3298671	1.473684	0.01789474	0.1546463	1.214286	5.153591	7	6	1.78125	7.534732	0.390625	2.356436
+U-Prenatal	Human	SATB2	UMI	dividing	hypothalamus / hypothalamus	3173	20	3173	21	13317670	0.6303183	0.006618342	0.08489481	1.05	1.576853	8	6	0.4920817	1.524789	0.08405379	1.166451
+U-Prenatal	Human	SATB2	UMI	astrocyte	hypothalamus / hypothalamus	5142	93	5142	105	18687800	1.808635	0.02042007	0.1583173	1.129032	5.618638	8	6	1.765572	4.840865	1.328941	1.876596
+U-Prenatal	Human	SATB2	UMI	microglia	hypothalamus / hypothalamus	1422	60	1422	83	4963544	4.219409	0.0583685	0.3140566	1.383333	16.72192	8	7	0.5449591	2.024857	0.257732	1.431056
+U-Prenatal	Human	SATB2	UMI	oligodendrocyte	hypothalamus / hypothalamus	5436	72	5436	89	20415840	1.324503	0.01637233	0.1519834	1.236111	4.359361	7	6	1.288336	4.49887	1.119024	1.980293
+U-Prenatal	Human	SATB2	UMI	interneuron	hypothalamus / hypothalamus	6742	22	6742	22	12913600	0.3263127	0.003263127	0.05703474	1	1.70363	7	3	0.456621	2.855984	0.3460869	2.026872
+U-Prenatal	Human	SATB2	UMI	neuron	hypothalamus / V1	1237	14	1237	15	5270074	1.13177	0.01212611	0.1166485	1.071429	2.84626	1	1	1.13177	2.84626	1.13177	1.13177
+U-Prenatal	Human	SATB2	UMI	oligodendrocyte	hypothalamus / V1	167	2	167	2	550349	1.197605	0.01197605	0.109105	1	3.634058	1	1	1.197605	3.634058	1.197605	1.197605
+U-Prenatal	Human	SATB2	UMI	astrocyte	hypothalamus / V1	1256	14	1256	14	4000853	1.11465	0.0111465	0.1050287	1	3.499254	1	1	1.11465	3.499254	1.11465	1.11465
+U-Prenatal	Human	SATB2	UMI	radial glia	hypothalamus / V1	181	4	181	4	853844	2.209945	0.02209945	0.1474148	1	4.684697	1	1	2.209945	4.684697	2.209945	2.209945
+U-Prenatal	Human	SATB2	UMI	endothelial	hypothalamus / V1	129	1	129	1	1012016	0.7751938	0.007751938	0.08804509	1	0.9881267	1	1	0.7751938	0.9881267	0.7751938	0.7751938
+U-Prenatal	Human	SATB2	UMI	microglia	hypothalamus / V1	70	0	70	0	219673	0	0	0	NA	0	1	1	0	0	0	0
+U-Prenatal	Human	SATB2	UMI	dividing	hypothalamus / V1	7	0	7	0	24925	0	0	0	NA	0	1	0	NA	NA	NA	NA
+U-Prenatal	Human	SATB2	UMI	interneuron	hypothalamus / V1	3	0	3	0	9065	0	0	0	NA	0	1	0	NA	NA	NA	NA
+U-Prenatal	Human	SATB2	UMI	oligodendrocyte	hypothalamus / preoptic	187	1	187	1	290217	0.5347594	0.005347594	0.07312724	1	3.445698	1	1	0.5347594	3.445698	0.5347594	0.5347594
+U-Prenatal	Human	SATB2	UMI	astrocyte	hypothalamus / preoptic	2204	23	2204	23	3926769	1.043557	0.01043557	0.1016433	1	5.857233	1	1	1.043557	5.857233	1.043557	1.043557
+U-Prenatal	Human	SATB2	UMI	endothelial	hypothalamus / preoptic	263	3	263	3	878540	1.140684	0.01140684	0.1063944	1	3.414756	1	1	1.140684	3.414756	1.140684	1.140684
+U-Prenatal	Human	SATB2	UMI	neuron	hypothalamus / preoptic	1525	3	1525	4	5082295	0.1967213	0.002622951	0.0626907	1.333333	0.787046	1	1	0.1967213	0.787046	0.1967213	0.1967213
+U-Prenatal	Human	SATB2	UMI	radial glia	hypothalamus / preoptic	238	0	238	0	412312	0	0	0	NA	0	1	1	0	0	0	0
+U-Prenatal	Human	SATB2	UMI	microglia	hypothalamus / preoptic	235	0	235	0	497719	0	0	0	NA	0	1	1	0	0	0	0
+U-Prenatal	Human	SATB2	UMI	dividing	hypothalamus / preoptic	271	4	271	4	550399	1.476015	0.01476015	0.1208145	1	7.267455	1	1	1.476015	7.267455	1.476015	1.476015
+U-Prenatal	Human	SATB2	UMI	interneuron	hypothalamus / preoptic	19	0	19	0	25487	0	0	0	NA	0	1	0	NA	NA	NA	NA

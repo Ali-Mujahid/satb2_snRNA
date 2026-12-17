@@ -1,0 +1,5 @@
+id	code	family	label	target	reference	outcome	n_target	n_reference	non_tied	target_median	reference_median	effect	low	high	p	test	H	stages	q	q_all
+CX000|MG_sensitivity|All	CX000	MG_sensitivity	All	5XFAD	Ntg	pct	37	37	37	6.42201835	3.32326284	3.27458919	2.258314	3.80952381	7.42753036e-06	paired sign	NA	NA	2.97101214e-05	2.27907905e-05
+CX000|MG_sensitivity|Without MG4	CX000	MG_sensitivity	Without MG4	5XFAD	Ntg	pct	37	37	37	3.89221557	3.32326284	0.179537629	-0.255490324	1.22699387	0.511375782	paired sign	NA	NA	0.681834375	0.741354461
+CX000|MG_sensitivity|Marker screen	CX000	MG_sensitivity	Marker screen	5XFAD	Ntg	pct	37	37	37	5.28846154	3.38983051	1.51676332	0.678531702	2.83303195	0.00075289706	paired sign	NA	NA	0.00150579412	0.00212047819
+CX000|MG_sensitivity|Screen without MG4	CX000	MG_sensitivity	Screen without MG4	5XFAD	Ntg	pct	36	36	36	3.31955923	3.2672423	0.0199678408	-0.924673516	0.90245056	1	paired sign	NA	NA	1	1

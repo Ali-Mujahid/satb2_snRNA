@@ -1,0 +1,81 @@
+region	gate	n	pos	pct	dlx_sat
+(Anterior/Preoptic)Periventricular region	GLU NR5A1+	0	0	NA	0
+(Anterior/Preoptic)Periventricular region	GLU NR5A1-	91	1	1.0989011	0
+(Anterior/Preoptic)Periventricular region	DA	0	0	NA	0
+(Anterior/Preoptic)Periventricular region	GABA	1991	3	0.150678051	1
+(Anterior/Preoptic)Periventricular region	GLU	91	1	1.0989011	0
+(Pre)Mammillary region	GLU NR5A1+	28	0	0	0
+(Pre)Mammillary region	GLU NR5A1-	8684	19	0.218793183	0
+(Pre)Mammillary region	DA	38	0	0	0
+(Pre)Mammillary region	GABA	1452	7	0.482093664	1
+(Pre)Mammillary region	GLU	8712	19	0.218089991	0
+Anterior hypothalamic nucleus	GLU NR5A1+	7	0	0	0
+Anterior hypothalamic nucleus	GLU NR5A1-	805	27	3.35403727	0
+Anterior hypothalamic nucleus	DA	59	0	0	0
+Anterior hypothalamic nucleus	GABA	2246	5	0.222617988	4
+Anterior hypothalamic nucleus	GLU	812	27	3.32512315	0
+Arcuate hypothalamic nucleus	GLU NR5A1+	47	2	4.25531915	0
+Arcuate hypothalamic nucleus	GLU NR5A1-	3191	13	0.407395801	1
+Arcuate hypothalamic nucleus	DA	681	355	52.1292217	301
+Arcuate hypothalamic nucleus	GABA	17080	1059	6.20023419	687
+Arcuate hypothalamic nucleus	GLU	3238	15	0.463248919	1
+Dorsomedial nucleus of the hypothalamus	GLU NR5A1+	281	7	2.4911032	0
+Dorsomedial nucleus of the hypothalamus	GLU NR5A1-	960	16	1.66666667	0
+Dorsomedial nucleus of the hypothalamus	DA	1	0	0	0
+Dorsomedial nucleus of the hypothalamus	GABA	757	14	1.84940555	1
+Dorsomedial nucleus of the hypothalamus	GLU	1241	23	1.85334408	0
+Lateral hypothalamic area	GLU NR5A1+	14	1	7.14285714	0
+Lateral hypothalamic area	GLU NR5A1-	3239	3	0.0926211794	0
+Lateral hypothalamic area	DA	8	0	0	0
+Lateral hypothalamic area	GABA	7210	70	0.970873786	31
+Lateral hypothalamic area	GLU	3253	4	0.122963418	0
+Lateral preoptic area	GLU NR5A1+	0	0	NA	0
+Lateral preoptic area	GLU NR5A1-	100	0	0	0
+Lateral preoptic area	DA	3	0	0	0
+Lateral preoptic area	GABA	6324	5	0.0790638836	3
+Lateral preoptic area	GLU	100	0	0	0
+Medial preoptic area	GLU NR5A1+	1	0	0	0
+Medial preoptic area	GLU NR5A1-	360	0	0	0
+Medial preoptic area	DA	0	0	NA	0
+Medial preoptic area	GABA	5410	85	1.57116451	58
+Medial preoptic area	GLU	361	0	0	0
+NA	GLU NR5A1+	639	38	5.94679186	0
+NA	GLU NR5A1-	5470	164	2.99817185	1
+NA	DA	14	0	0	0
+NA	GABA	26209	154	0.587584418	65
+NA	GLU	6109	202	3.30659682	1
+Paraventricular hypothalamic nucleus	GLU NR5A1+	12	1	8.33333333	0
+Paraventricular hypothalamic nucleus	GLU NR5A1-	2282	16	0.701139351	0
+Paraventricular hypothalamic nucleus	DA	1	0	0	0
+Paraventricular hypothalamic nucleus	GABA	1440	1	0.0694444444	0
+Paraventricular hypothalamic nucleus	GLU	2294	17	0.741063644	0
+Periventricular hypothalamic nucleus, intermediate part	GLU NR5A1+	0	0	NA	0
+Periventricular hypothalamic nucleus, intermediate part	GLU NR5A1-	1	0	0	0
+Periventricular hypothalamic nucleus, intermediate part	DA	0	0	NA	0
+Periventricular hypothalamic nucleus, intermediate part	GABA	66	0	0	0
+Periventricular hypothalamic nucleus, intermediate part	GLU	1	0	0	0
+Periventricular hypothalamic nucleus, posterior part	GLU NR5A1+	0	0	NA	0
+Periventricular hypothalamic nucleus, posterior part	GLU NR5A1-	29	0	0	0
+Periventricular hypothalamic nucleus, posterior part	DA	5	0	0	0
+Periventricular hypothalamic nucleus, posterior part	GABA	3172	17	0.53593947	9
+Periventricular hypothalamic nucleus, posterior part	GLU	29	0	0	0
+Suprachiasmatic nucleus	GLU NR5A1+	0	0	NA	0
+Suprachiasmatic nucleus	GLU NR5A1-	29	0	0	0
+Suprachiasmatic nucleus	DA	0	0	NA	0
+Suprachiasmatic nucleus	GABA	15178	11	0.0724733166	1
+Suprachiasmatic nucleus	GLU	29	0	0	0
+Tuberal nucleus	GLU NR5A1+	0	0	NA	0
+Tuberal nucleus	GLU NR5A1-	6	0	0	0
+Tuberal nucleus	DA	1	0	0	0
+Tuberal nucleus	GABA	431	1	0.232018561	0
+Tuberal nucleus	GLU	6	0	0	0
+Ventromedial hypothalamic nucleus	GLU NR5A1+	2877	332	11.5397984	2
+Ventromedial hypothalamic nucleus	GLU NR5A1-	13386	1488	11.1160914	18
+Ventromedial hypothalamic nucleus	DA	1	0	0	0
+Ventromedial hypothalamic nucleus	GABA	1284	84	6.54205607	2
+Ventromedial hypothalamic nucleus	GLU	16263	1820	11.1910472	20
+Zona incerta	GLU NR5A1+	0	0	NA	0
+Zona incerta	GLU NR5A1-	10	0	0	0
+Zona incerta	DA	11	0	0	0
+Zona incerta	GABA	3048	24	0.787401575	12
+Zona incerta	GLU	10	0	0	0

@@ -1,0 +1,743 @@
+cluster	unit	n	pos	pct	TH_sat	DLX1_sat	median_depth	annotation
+C3-1 Astrocytes-1	1	213	24	11.2676056	0	0	10771	hypothalamus / NA
+C3-1 Astrocytes-1	2	399	44	11.0275689	0	0	7351	hypothalamus / NA
+C3-1 Astrocytes-1	3	964	81	8.40248963	0	1	2362.5	hypothalamus / NA
+C3-1 Astrocytes-1	4	42	2	4.76190476	0	0	1501	hypothalamus / NA
+C3-1 Astrocytes-1	5	4	0	0	0	0	2333.5	hypothalamus / NA
+C3-1 Astrocytes-1	6	8	1	12.5	0	0	3976.5	hypothalamus / NA
+C3-1 Astrocytes-1	7	4820	219	4.54356846	0	1	1603	hypothalamus / NA
+C3-1 Astrocytes-1	8	12	0	0	0	0	1630	hypothalamus / NA
+C3-10 Astrocytes-3 NRXN3	1	23	2	8.69565217	0	0	2050	hypothalamus / NA
+C3-10 Astrocytes-3 NRXN3	2	22	2	9.09090909	0	0	2870	hypothalamus / NA
+C3-10 Astrocytes-3 NRXN3	3	1470	169	11.4965986	1	0	1553	hypothalamus / NA
+C3-10 Astrocytes-3 NRXN3	4	1080	77	7.12962963	0	0	1421	hypothalamus / NA
+C3-10 Astrocytes-3 NRXN3	5	96	6	6.25	0	0	2794	hypothalamus / NA
+C3-10 Astrocytes-3 NRXN3	6	554	111	20.0361011	0	0	5411.5	hypothalamus / NA
+C3-10 Astrocytes-3 NRXN3	7	8021	721	8.98890413	3	4	2539	hypothalamus / NA
+C3-10 Astrocytes-3 NRXN3	8	781	133	17.0294494	0	0	4079	hypothalamus / NA
+C3-100 Mid-3 GLU-1 OTP	3	56	0	0	0	0	2443.5	hypothalamus / Thalamaus
+C3-100 Mid-3 GLU-1 OTP	4	13	1	7.69230769	0	0	2349	hypothalamus / Thalamaus
+C3-100 Mid-3 GLU-1 OTP	5	11	0	0	0	0	14233	hypothalamus / Thalamaus
+C3-100 Mid-3 GLU-1 OTP	6	7	0	0	0	0	19620	hypothalamus / Thalamaus
+C3-100 Mid-3 GLU-1 OTP	7	79	6	7.59493671	0	0	14328	hypothalamus / Thalamaus
+C3-100 Mid-3 GLU-1 OTP	8	61	0	0	0	0	27641	hypothalamus / Thalamaus
+C3-101 Mid-3 GLU-2 CBLN2	3	40	0	0	0	0	7448	hypothalamus / MPOA
+C3-101 Mid-3 GLU-2 CBLN2	4	66	0	0	0	0	2931.5	hypothalamus / MPOA
+C3-101 Mid-3 GLU-2 CBLN2	7	101	3	2.97029703	0	0	16225	hypothalamus / MPOA
+C3-102 Mid-3 GLU-2 OTP	3	22	0	0	0	0	7474.5	hypothalamus / Vent
+C3-102 Mid-3 GLU-2 OTP	4	129	1	0.775193798	0	0	4088	hypothalamus / Vent
+C3-102 Mid-3 GLU-2 OTP	7	76	1	1.31578947	0	0	13314	hypothalamus / Vent
+C3-103 Mid-3 GLU-2 EBF2	3	14	1	7.14285714	0	0	3900.5	hypothalamus / LH
+C3-103 Mid-3 GLU-2 EBF2	4	102	3	2.94117647	0	0	5117	hypothalamus / LH
+C3-103 Mid-3 GLU-2 EBF2	7	102	5	4.90196078	0	0	25796	hypothalamus / LH
+C3-104 Mid-3 GLU-2 ITGA8	3	13	0	0	0	0	11736	hypothalamus / LH
+C3-104 Mid-3 GLU-2 ITGA8	4	212	3	1.41509434	0	0	3276	hypothalamus / LH
+C3-104 Mid-3 GLU-2 ITGA8	5	3	0	0	0	0	18651	hypothalamus / LH
+C3-104 Mid-3 GLU-2 ITGA8	7	92	3	3.26086957	0	0	16260.5	hypothalamus / LH
+C3-104 Mid-3 GLU-2 ITGA8	8	1	0	0	0	0	12827	hypothalamus / LH
+C3-105 Mid-3 GLU-2 ONECUT3	3	10	0	0	0	0	5292.5	hypothalamus / LH
+C3-105 Mid-3 GLU-2 ONECUT3	4	302	0	0	0	0	3726	hypothalamus / LH
+C3-105 Mid-3 GLU-2 ONECUT3	7	87	3	3.44827586	0	0	16883	hypothalamus / LH
+C3-106 Mid-3 GLU-3 AVP	3	9	1	11.1111111	0	0	11911	hypothalamus / PVN
+C3-106 Mid-3 GLU-3 AVP	4	264	8	3.03030303	3	0	4730.5	hypothalamus / PVN
+C3-106 Mid-3 GLU-3 AVP	6	1	0	0	0	0	17468	hypothalamus / PVN
+C3-106 Mid-3 GLU-3 AVP	7	62	2	3.22580645	1	0	18525	hypothalamus / PVN
+C3-106 Mid-3 GLU-3 AVP	8	9	0	0	0	0	39051	hypothalamus / PVN
+C3-107 Mid-3 GLU-3 SLITRK6	3	19	1	5.26315789	0	0	10423	hypothalamus / MAM
+C3-107 Mid-3 GLU-3 SLITRK6	4	254	5	1.96850394	0	0	6077	hypothalamus / MAM
+C3-107 Mid-3 GLU-3 SLITRK6	7	16	0	0	0	0	17048.5	hypothalamus / MAM
+C3-107 Mid-3 GLU-3 SLITRK6	8	13	0	0	0	0	44909	hypothalamus / MAM
+C3-108 Mid-3 GLU-3 CD36	3	18	0	0	0	0	11076.5	hypothalamus / MAM
+C3-108 Mid-3 GLU-3 CD36	4	92	0	0	0	0	5080.5	hypothalamus / MAM
+C3-108 Mid-3 GLU-3 CD36	7	4	0	0	0	0	56594	hypothalamus / MAM
+C3-108 Mid-3 GLU-3 CD36	8	4	0	0	0	0	28238.5	hypothalamus / MAM
+C3-109 Mid-3 GLU-3 METTL11B	3	28	0	0	0	0	6898	hypothalamus / NA
+C3-109 Mid-3 GLU-3 METTL11B	4	155	0	0	0	0	4803	hypothalamus / NA
+C3-109 Mid-3 GLU-3 METTL11B	7	14	3	21.4285714	0	0	14258.5	hypothalamus / NA
+C3-11 Astrocytes-3 PPP1R1A	1	2	0	0	0	0	2992	hypothalamus / NA
+C3-11 Astrocytes-3 PPP1R1A	2	3	2	66.6666667	0	0	6572	hypothalamus / NA
+C3-11 Astrocytes-3 PPP1R1A	3	64	7	10.9375	0	0	1207.5	hypothalamus / NA
+C3-11 Astrocytes-3 PPP1R1A	4	138	15	10.8695652	0	0	1667	hypothalamus / NA
+C3-11 Astrocytes-3 PPP1R1A	5	11	0	0	0	0	2365	hypothalamus / NA
+C3-11 Astrocytes-3 PPP1R1A	6	46	10	21.7391304	0	0	4907	hypothalamus / NA
+C3-11 Astrocytes-3 PPP1R1A	7	2385	354	14.8427673	0	3	3644	hypothalamus / NA
+C3-11 Astrocytes-3 PPP1R1A	8	58	12	20.6896552	0	0	4484.5	hypothalamus / NA
+C3-110 Mid-3 GLU-3 OR10AG1	3	5	0	0	0	0	4011	hypothalamus / NA
+C3-110 Mid-3 GLU-3 OR10AG1	4	81	0	0	0	0	4061	hypothalamus / NA
+C3-110 Mid-3 GLU-3 OR10AG1	8	2	0	0	0	0	31164	hypothalamus / NA
+C3-111 Mid-3 GLU-4 MEDAG	3	65	1	1.53846154	1	0	6251	hypothalamus / SON
+C3-111 Mid-3 GLU-4 MEDAG	4	114	0	0	0	0	7084.5	hypothalamus / SON
+C3-111 Mid-3 GLU-4 MEDAG	7	167	2	1.19760479	0	0	27143	hypothalamus / SON
+C3-112 Mid-3 GLU-4 OXT	3	1	0	0	0	0	1811	hypothalamus / PVN
+C3-112 Mid-3 GLU-4 OXT	4	69	0	0	0	0	4474	hypothalamus / PVN
+C3-112 Mid-3 GLU-4 OXT	7	53	2	3.77358491	2	1	24510	hypothalamus / PVN
+C3-113 Mid-3 GLU-5	3	3	0	0	0	0	5559	hypothalamus / PVN
+C3-113 Mid-3 GLU-5	4	121	19	15.7024793	4	0	3264	hypothalamus / PVN
+C3-113 Mid-3 GLU-5	7	43	3	6.97674419	0	0	11252	hypothalamus / PVN
+C3-114 Mid-2 GLU-1 CHST9	3	27	1	3.7037037	0	0	5497	hypothalamus / MPOA
+C3-114 Mid-2 GLU-1 CHST9	4	107	2	1.86915888	0	0	2454	hypothalamus / MPOA
+C3-114 Mid-2 GLU-1 CHST9	7	169	15	8.87573964	0	0	11760	hypothalamus / MPOA
+C3-115 Mid-2 GLU-1 ITGA2	3	55	1	1.81818182	0	0	6842	hypothalamus / MPOA
+C3-115 Mid-2 GLU-1 ITGA2	4	351	3	0.854700855	0	0	3301	hypothalamus / MPOA
+C3-115 Mid-2 GLU-1 ITGA2	5	1	0	0	0	0	31706	hypothalamus / MPOA
+C3-115 Mid-2 GLU-1 ITGA2	7	49	5	10.2040816	0	1	12162	hypothalamus / MPOA
+C3-116 Mid-2 GLU-1 SOX14	3	21	0	0	0	0	13204	hypothalamus / MPOA
+C3-116 Mid-2 GLU-1 SOX14	4	82	0	0	0	0	2871	hypothalamus / MPOA
+C3-116 Mid-2 GLU-1 SOX14	7	103	2	1.94174757	0	0	17340	hypothalamus / MPOA
+C3-117 Mid-2 GLU-1 LHX9	3	30	2	6.66666667	0	0	11142	hypothalamus / LH
+C3-117 Mid-2 GLU-1 LHX9	4	460	4	0.869565217	0	0	3586.5	hypothalamus / LH
+C3-117 Mid-2 GLU-1 LHX9	7	94	4	4.25531915	0	0	16868.5	hypothalamus / LH
+C3-117 Mid-2 GLU-1 LHX9	8	2	0	0	0	0	31465	hypothalamus / LH
+C3-118 Mid-2 GLU-2 CALB1	3	70	3	4.28571429	0	0	7254	hypothalamus / VMH
+C3-118 Mid-2 GLU-2 CALB1	4	556	17	3.05755396	0	0	3129	hypothalamus / VMH
+C3-118 Mid-2 GLU-2 CALB1	6	2	0	0	0	0	20320	hypothalamus / VMH
+C3-118 Mid-2 GLU-2 CALB1	7	278	30	10.7913669	1	0	12744.5	hypothalamus / VMH
+C3-119 Mid-2 GLU-2 MEGF10	3	45	7	15.5555556	0	0	10229	hypothalamus / VMH
+C3-119 Mid-2 GLU-2 MEGF10	4	325	33	10.1538462	0	1	2702	hypothalamus / VMH
+C3-119 Mid-2 GLU-2 MEGF10	7	99	28	28.2828283	2	1	11053	hypothalamus / VMH
+C3-12 Ependymal Ependymocytes	1	28	13	46.4285714	0	0	6174.5	hypothalamus / Vent
+C3-12 Ependymal Ependymocytes	2	1	0	0	0	0	1462	hypothalamus / Vent
+C3-12 Ependymal Ependymocytes	3	3	1	33.3333333	0	0	2262	hypothalamus / Vent
+C3-12 Ependymal Ependymocytes	4	126	18	14.2857143	0	0	1293.5	hypothalamus / Vent
+C3-12 Ependymal Ependymocytes	5	8	2	25	0	0	3105.5	hypothalamus / Vent
+C3-12 Ependymal Ependymocytes	6	95	31	32.6315789	0	0	4698	hypothalamus / Vent
+C3-12 Ependymal Ependymocytes	7	226	47	20.7964602	1	1	1948.5	hypothalamus / Vent
+C3-12 Ependymal Ependymocytes	8	151	67	44.3708609	0	0	5027	hypothalamus / Vent
+C3-120 Mid-2 GLU-2 ARHGAP42	3	31	10	32.2580645	0	1	7559	hypothalamus / VMH
+C3-120 Mid-2 GLU-2 ARHGAP42	4	385	68	17.6623377	1	1	3333	hypothalamus / VMH
+C3-120 Mid-2 GLU-2 ARHGAP42	7	164	56	34.1463415	0	0	14722.5	hypothalamus / VMH
+C3-121 Mid-2 GLU-2 SLC22A10	3	30	6	20	0	0	3686	hypothalamus / VMH
+C3-121 Mid-2 GLU-2 SLC22A10	4	450	39	8.66666667	0	0	3625.5	hypothalamus / VMH
+C3-121 Mid-2 GLU-2 SLC22A10	7	130	24	18.4615385	0	0	12706.5	hypothalamus / VMH
+C3-122 Mid-2 GLU-2 PGR	3	3	1	33.3333333	0	0	4320	hypothalamus / VMH
+C3-122 Mid-2 GLU-2 PGR	4	122	11	9.01639344	0	1	3895.5	hypothalamus / VMH
+C3-122 Mid-2 GLU-2 PGR	7	27	6	22.2222222	0	1	10302	hypothalamus / VMH
+C3-123 Mid-2 GABA-GLU-1 RGS22	3	31	2	6.4516129	0	0	10666	hypothalamus / ARC
+C3-123 Mid-2 GABA-GLU-1 RGS22	4	134	0	0	0	0	2967	hypothalamus / ARC
+C3-123 Mid-2 GABA-GLU-1 RGS22	7	30	0	0	0	0	11248.5	hypothalamus / ARC
+C3-124 Mid-2 GABA-GLU-1 P2RX2	3	13	0	0	0	0	6531	hypothalamus / LTN
+C3-124 Mid-2 GABA-GLU-1 P2RX2	4	106	3	2.83018868	0	0	6800.5	hypothalamus / LTN
+C3-124 Mid-2 GABA-GLU-1 P2RX2	7	86	5	5.81395349	0	0	16841.5	hypothalamus / LTN
+C3-125 Mid-2 GABA-GLU-2 NTS	3	18	0	0	0	0	10231.5	hypothalamus / Perivent
+C3-125 Mid-2 GABA-GLU-2 NTS	4	164	3	1.82926829	0	0	3318	hypothalamus / Perivent
+C3-125 Mid-2 GABA-GLU-2 NTS	7	28	0	0	0	0	5022.5	hypothalamus / Perivent
+C3-126 Mid-2 GABA-GLU-2 PPP1R17	3	53	2	3.77358491	0	0	4470	hypothalamus / Perivent
+C3-126 Mid-2 GABA-GLU-2 PPP1R17	4	340	3	0.882352941	0	0	3104.5	hypothalamus / Perivent
+C3-126 Mid-2 GABA-GLU-2 PPP1R17	7	56	4	7.14285714	1	0	11181	hypothalamus / Perivent
+C3-127 Mid-2 GLU-3 PDZRN4	3	60	1	1.66666667	0	0	7786	hypothalamus / Thalamus
+C3-127 Mid-2 GLU-3 PDZRN4	4	234	4	1.70940171	0	0	6425.5	hypothalamus / Thalamus
+C3-127 Mid-2 GLU-3 PDZRN4	5	1	0	0	0	0	32060	hypothalamus / Thalamus
+C3-127 Mid-2 GLU-3 PDZRN4	6	1	0	0	0	0	31787	hypothalamus / Thalamus
+C3-127 Mid-2 GLU-3 PDZRN4	7	42	6	14.2857143	0	0	19545	hypothalamus / Thalamus
+C3-127 Mid-2 GLU-3 PDZRN4	8	11	0	0	0	0	45262	hypothalamus / Thalamus
+C3-128 Mid-2 GLU-3 PMCH	4	110	1	0.909090909	0	0	1480	hypothalamus / NA
+C3-128 Mid-2 GLU-3 PMCH	7	4	0	0	0	0	4156.5	hypothalamus / NA
+C3-128 Mid-2 GLU-3 PMCH	8	36	0	0	0	0	1546	hypothalamus / NA
+C3-129 Mid-2 GABA-GLU-3 POMC	3	11	0	0	0	0	9965	hypothalamus / ARC
+C3-129 Mid-2 GABA-GLU-3 POMC	4	32	0	0	0	0	2991.5	hypothalamus / ARC
+C3-129 Mid-2 GABA-GLU-3 POMC	7	5	0	0	0	0	12179	hypothalamus / ARC
+C3-13 Ependymal Tanycytes	1	3	0	0	0	0	6675	hypothalamus / Vent
+C3-13 Ependymal Tanycytes	3	2	0	0	0	0	4768	hypothalamus / Vent
+C3-13 Ependymal Tanycytes	4	12	0	0	0	0	1179.5	hypothalamus / Vent
+C3-13 Ependymal Tanycytes	7	40	2	5	0	0	2667	hypothalamus / Vent
+C3-130 Mid-2 GABA-GLU-3 PDGFD	3	3	0	0	0	0	8752	hypothalamus / ARC
+C3-130 Mid-2 GABA-GLU-3 PDGFD	4	28	0	0	0	0	2832.5	hypothalamus / ARC
+C3-130 Mid-2 GABA-GLU-3 PDGFD	7	14	1	7.14285714	0	0	10370.5	hypothalamus / ARC
+C3-131 Mid-2 GABA-GLU-3 LEF1	3	17	0	0	0	0	8615	hypothalamus / TMN
+C3-131 Mid-2 GABA-GLU-3 LEF1	4	72	0	0	0	0	7323	hypothalamus / TMN
+C3-131 Mid-2 GABA-GLU-3 LEF1	7	14	0	0	0	0	11672.5	hypothalamus / TMN
+C3-132 Mid-2 GABA-GLU-3 PGR	3	1	0	0	0	0	10883	hypothalamus / ARC
+C3-132 Mid-2 GABA-GLU-3 PGR	4	19	0	0	0	0	4492	hypothalamus / ARC
+C3-132 Mid-2 GABA-GLU-3 PGR	7	7	1	14.2857143	0	0	7840	hypothalamus / ARC
+C3-133 Mid-2 GLU-4 ANKRD30A	3	2	0	0	0	0	11262	hypothalamus / NA
+C3-133 Mid-2 GLU-4 ANKRD30A	4	75	8	10.6666667	0	0	5953	hypothalamus / NA
+C3-133 Mid-2 GLU-4 ANKRD30A	7	17	4	23.5294118	0	0	17970	hypothalamus / NA
+C3-134 Mid-2 GLU-4 WNT7B	3	6	0	0	0	0	7303.5	hypothalamus / NA
+C3-134 Mid-2 GLU-4 WNT7B	4	51	0	0	0	0	2945	hypothalamus / NA
+C3-134 Mid-2 GLU-4 WNT7B	7	7	0	0	0	0	5426	hypothalamus / NA
+C3-134 Mid-2 GLU-4 WNT7B	8	2	0	0	0	0	32446.5	hypothalamus / NA
+C3-135 Mid-2 GLU-4 HDC	3	19	1	5.26315789	0	0	4905	hypothalamus / TMN
+C3-135 Mid-2 GLU-4 HDC	4	599	9	1.50250417	0	2	15589	hypothalamus / TMN
+C3-135 Mid-2 GLU-4 HDC	7	25	1	4	0	1	30916	hypothalamus / TMN
+C3-136 Mid-2 GLU-4 EYA4	4	30	0	0	0	0	6938.5	hypothalamus / TMN
+C3-136 Mid-2 GLU-4 EYA4	7	1	0	0	0	0	8307	hypothalamus / TMN
+C3-137 Post-2 GLU-1 ADGRL4	3	4	0	0	0	0	5891	hypothalamus / NA
+C3-137 Post-2 GLU-1 ADGRL4	4	701	2	0.285306705	0	0	6708	hypothalamus / NA
+C3-137 Post-2 GLU-1 ADGRL4	5	10	0	0	0	0	10069	hypothalamus / NA
+C3-137 Post-2 GLU-1 ADGRL4	7	4	0	0	0	0	9778.5	hypothalamus / NA
+C3-137 Post-2 GLU-1 ADGRL4	8	4	0	0	0	0	20068	hypothalamus / NA
+C3-138 Post-2 GLU-1 KIT	3	2	0	0	0	0	4485	hypothalamus / NA
+C3-138 Post-2 GLU-1 KIT	4	65	0	0	0	0	4905	hypothalamus / NA
+C3-138 Post-2 GLU-1 KIT	8	1	0	0	0	0	32055	hypothalamus / NA
+C3-139 Post-2 GLU-1 SALL3	3	6	0	0	0	0	2817.5	hypothalamus / LH
+C3-139 Post-2 GLU-1 SALL3	4	1503	4	0.266134398	0	0	10581	hypothalamus / LH
+C3-139 Post-2 GLU-1 SALL3	5	5	0	0	0	0	10822	hypothalamus / LH
+C3-139 Post-2 GLU-1 SALL3	6	1	0	0	0	0	12481	hypothalamus / LH
+C3-139 Post-2 GLU-1 SALL3	7	21	0	0	0	0	5662	hypothalamus / LH
+C3-14 Ependymal Choroid	3	1	0	0	0	0	2650	hypothalamus / Vent
+C3-14 Ependymal Choroid	6	260	65	25	0	0	5808.5	hypothalamus / Vent
+C3-14 Ependymal Choroid	7	6	1	16.6666667	0	0	1212	hypothalamus / Vent
+C3-14 Ependymal Choroid	8	203	96	47.2906404	0	0	5432	hypothalamus / Vent
+C3-140 Post-2 GLU-2	3	1	0	0	0	0	5107	hypothalamus / NA
+C3-140 Post-2 GLU-2	4	63	1	1.58730159	0	0	6103	hypothalamus / NA
+C3-140 Post-2 GLU-2	7	1	0	0	0	0	940	hypothalamus / NA
+C3-141 Vascular Endothelial	1	4	0	0	0	0	4628	hypothalamus / Vascular
+C3-141 Vascular Endothelial	2	12	1	8.33333333	0	0	3581	hypothalamus / Vascular
+C3-141 Vascular Endothelial	3	61	3	4.91803279	0	0	1184	hypothalamus / Vascular
+C3-141 Vascular Endothelial	4	213	7	3.28638498	0	0	1699	hypothalamus / Vascular
+C3-141 Vascular Endothelial	5	15	1	6.66666667	0	0	2080	hypothalamus / Vascular
+C3-141 Vascular Endothelial	6	402	29	7.21393035	0	0	2985.5	hypothalamus / Vascular
+C3-141 Vascular Endothelial	7	131	6	4.58015267	0	0	1891	hypothalamus / Vascular
+C3-141 Vascular Endothelial	8	485	10	2.06185567	0	0	2011	hypothalamus / Vascular
+C3-142 Vascular Fibroblasts	1	1	0	0	0	0	7616	hypothalamus / Vascular
+C3-142 Vascular Fibroblasts	2	7	0	0	0	0	3561	hypothalamus / Vascular
+C3-142 Vascular Fibroblasts	3	58	1	1.72413793	0	0	1206.5	hypothalamus / Vascular
+C3-142 Vascular Fibroblasts	4	197	6	3.04568528	0	0	1523	hypothalamus / Vascular
+C3-142 Vascular Fibroblasts	5	5	0	0	0	0	2690	hypothalamus / Vascular
+C3-142 Vascular Fibroblasts	6	77	6	7.79220779	0	0	4407	hypothalamus / Vascular
+C3-142 Vascular Fibroblasts	7	56	2	3.57142857	0	0	1414.5	hypothalamus / Vascular
+C3-142 Vascular Fibroblasts	8	299	13	4.34782609	0	0	3345	hypothalamus / Vascular
+C3-143 Vascular PTGDR	1	2	0	0	0	0	6334.5	hypothalamus / Vascular
+C3-143 Vascular PTGDR	2	2	0	0	0	0	5150.5	hypothalamus / Vascular
+C3-143 Vascular PTGDR	3	2	0	0	0	0	3986.5	hypothalamus / Vascular
+C3-143 Vascular PTGDR	5	2	0	0	0	0	1525	hypothalamus / Vascular
+C3-143 Vascular PTGDR	6	9	2	22.2222222	0	0	3890	hypothalamus / Vascular
+C3-143 Vascular PTGDR	7	6	0	0	0	0	1367	hypothalamus / Vascular
+C3-143 Vascular PTGDR	8	75	3	4	0	0	3542	hypothalamus / Vascular
+C3-144 Vascular Pericytes	2	7	0	0	0	0	3008	hypothalamus / Vascular
+C3-144 Vascular Pericytes	3	57	2	3.50877193	0	0	1229	hypothalamus / Vascular
+C3-144 Vascular Pericytes	4	121	12	9.91735537	0	0	1641	hypothalamus / Vascular
+C3-144 Vascular Pericytes	5	5	1	20	0	0	1637	hypothalamus / Vascular
+C3-144 Vascular Pericytes	6	49	3	6.12244898	0	0	4103	hypothalamus / Vascular
+C3-144 Vascular Pericytes	7	39	3	7.69230769	0	0	3075	hypothalamus / Vascular
+C3-144 Vascular Pericytes	8	274	20	7.29927007	0	0	3295	hypothalamus / Vascular
+C3-145 Vascular SMCs	3	442	8	1.80995475	1	0	1206	hypothalamus / Vascular
+C3-145 Vascular SMCs	4	84	9	10.7142857	0	0	1648.5	hypothalamus / Vascular
+C3-145 Vascular SMCs	5	37	2	5.40540541	0	0	1405	hypothalamus / Vascular
+C3-145 Vascular SMCs	6	269	19	7.06319703	1	0	2965	hypothalamus / Vascular
+C3-145 Vascular SMCs	7	112	6	5.35714286	0	0	1568.5	hypothalamus / Vascular
+C3-145 Vascular SMCs	8	569	29	5.09666081	0	0	1939	hypothalamus / Vascular
+C3-146 Immune Microglia XACT	1	12	0	0	0	0	4204	hypothalamus / NA
+C3-146 Immune Microglia XACT	2	53	1	1.88679245	0	0	2068	hypothalamus / NA
+C3-146 Immune Microglia XACT	3	1384	92	6.64739884	0	0	1539.5	hypothalamus / NA
+C3-146 Immune Microglia XACT	4	2227	101	4.53524921	0	0	1320	hypothalamus / NA
+C3-146 Immune Microglia XACT	5	210	5	2.38095238	0	0	1534.5	hypothalamus / NA
+C3-146 Immune Microglia XACT	6	229	9	3.930131	0	0	2829	hypothalamus / NA
+C3-146 Immune Microglia XACT	7	941	48	5.10095643	0	0	1715	hypothalamus / NA
+C3-146 Immune Microglia XACT	8	2518	168	6.67196187	0	0	3462	hypothalamus / NA
+C3-147 Immune Microglia HAMP	1	2	0	0	0	0	7428.5	hypothalamus / NA
+C3-147 Immune Microglia HAMP	2	3	0	0	0	0	1977	hypothalamus / NA
+C3-147 Immune Microglia HAMP	3	20	1	5	0	0	1470	hypothalamus / NA
+C3-147 Immune Microglia HAMP	4	38	1	2.63157895	0	0	1722.5	hypothalamus / NA
+C3-147 Immune Microglia HAMP	5	1	0	0	0	0	1970	hypothalamus / NA
+C3-147 Immune Microglia HAMP	6	1062	59	5.55555556	0	0	3346.5	hypothalamus / NA
+C3-147 Immune Microglia HAMP	7	342	27	7.89473684	0	0	2032	hypothalamus / NA
+C3-147 Immune Microglia HAMP	8	80	8	10	0	0	4041	hypothalamus / NA
+C3-148 Immune Microglia GPNMB	1	2	0	0	0	0	5554	hypothalamus / NA
+C3-148 Immune Microglia GPNMB	2	4	0	0	0	0	3003	hypothalamus / NA
+C3-148 Immune Microglia GPNMB	3	234	13	5.55555556	0	0	1318	hypothalamus / NA
+C3-148 Immune Microglia GPNMB	4	272	16	5.88235294	0	0	1282	hypothalamus / NA
+C3-148 Immune Microglia GPNMB	5	17	0	0	0	0	1542	hypothalamus / NA
+C3-148 Immune Microglia GPNMB	6	65	2	3.07692308	0	0	3069	hypothalamus / NA
+C3-148 Immune Microglia GPNMB	7	1382	89	6.43994211	1	0	1877.5	hypothalamus / NA
+C3-148 Immune Microglia GPNMB	8	183	13	7.10382514	0	0	3465	hypothalamus / NA
+C3-149 Immune Microglia ERC2	1	1	0	0	0	0	3368	hypothalamus / NA
+C3-149 Immune Microglia ERC2	2	6	0	0	0	0	3583	hypothalamus / NA
+C3-149 Immune Microglia ERC2	3	17	0	0	0	0	1536	hypothalamus / NA
+C3-149 Immune Microglia ERC2	4	48	2	4.16666667	0	0	1516.5	hypothalamus / NA
+C3-149 Immune Microglia ERC2	5	6	0	0	0	0	1884.5	hypothalamus / NA
+C3-149 Immune Microglia ERC2	6	70	8	11.4285714	0	0	3149.5	hypothalamus / NA
+C3-149 Immune Microglia ERC2	7	1818	106	5.83058306	0	0	1989	hypothalamus / NA
+C3-149 Immune Microglia ERC2	8	84	4	4.76190476	0	0	2874	hypothalamus / NA
+C3-15 Oligo-Precursor-1 NELL1	1	117	8	6.83760684	0	0	12902	hypothalamus / NA
+C3-15 Oligo-Precursor-1 NELL1	2	159	8	5.03144654	0	0	8403	hypothalamus / NA
+C3-15 Oligo-Precursor-1 NELL1	3	858	15	1.74825175	0	0	2275	hypothalamus / NA
+C3-15 Oligo-Precursor-1 NELL1	4	66	2	3.03030303	0	0	1538.5	hypothalamus / NA
+C3-15 Oligo-Precursor-1 NELL1	5	5	0	0	0	0	2715	hypothalamus / NA
+C3-15 Oligo-Precursor-1 NELL1	6	1	0	0	0	0	1441	hypothalamus / NA
+C3-15 Oligo-Precursor-1 NELL1	7	1500	17	1.13333333	0	0	2715	hypothalamus / NA
+C3-15 Oligo-Precursor-1 NELL1	8	6	0	0	0	0	9736.5	hypothalamus / NA
+C3-150 Immune Microglia MOBP	1	2	0	0	0	0	1877.5	hypothalamus / NA
+C3-150 Immune Microglia MOBP	2	1	0	0	0	0	3919	hypothalamus / NA
+C3-150 Immune Microglia MOBP	3	231	14	6.06060606	0	0	1063	hypothalamus / NA
+C3-150 Immune Microglia MOBP	4	253	15	5.92885375	0	0	1153	hypothalamus / NA
+C3-150 Immune Microglia MOBP	5	8	0	0	0	0	1152.5	hypothalamus / NA
+C3-150 Immune Microglia MOBP	6	32	3	9.375	0	0	3222	hypothalamus / NA
+C3-150 Immune Microglia MOBP	7	1199	47	3.91993328	0	0	1345	hypothalamus / NA
+C3-150 Immune Microglia MOBP	8	949	66	6.95468915	0	0	3419	hypothalamus / NA
+C3-151 Immune Microglia SPON1	3	1057	69	6.52790918	0	0	1968	hypothalamus / NA
+C3-151 Immune Microglia SPON1	4	212	9	4.24528302	0	0	1342	hypothalamus / NA
+C3-151 Immune Microglia SPON1	5	15	0	0	0	0	1812	hypothalamus / NA
+C3-151 Immune Microglia SPON1	6	116	3	2.5862069	0	0	2483	hypothalamus / NA
+C3-151 Immune Microglia SPON1	7	73	4	5.47945205	0	0	1836	hypothalamus / NA
+C3-151 Immune Microglia SPON1	8	516	32	6.20155039	0	0	3294	hypothalamus / NA
+C3-152 Immune Microglia SLC2A3	3	57	2	3.50877193	0	0	1122	hypothalamus / NA
+C3-152 Immune Microglia SLC2A3	4	255	6	2.35294118	0	0	1298	hypothalamus / NA
+C3-152 Immune Microglia SLC2A3	5	6	0	0	0	0	1487	hypothalamus / NA
+C3-152 Immune Microglia SLC2A3	6	204	7	3.43137255	0	0	2766.5	hypothalamus / NA
+C3-152 Immune Microglia SLC2A3	7	288	19	6.59722222	0	0	1674.5	hypothalamus / NA
+C3-152 Immune Microglia SLC2A3	8	70	4	5.71428571	0	0	2908	hypothalamus / NA
+C3-153 Immune Microglia STMN2	3	7	0	0	0	0	1014	hypothalamus / NA
+C3-153 Immune Microglia STMN2	4	22	0	0	0	0	1029.5	hypothalamus / NA
+C3-153 Immune Microglia STMN2	5	2	0	0	0	0	2042.5	hypothalamus / NA
+C3-153 Immune Microglia STMN2	6	5	0	0	0	0	3751	hypothalamus / NA
+C3-153 Immune Microglia STMN2	7	147	3	2.04081633	0	0	1971	hypothalamus / NA
+C3-153 Immune Microglia STMN2	8	125	4	3.2	0	0	1775	hypothalamus / NA
+C3-154 Immune Macrophages	1	4	0	0	0	0	3203	hypothalamus / Vascular
+C3-154 Immune Macrophages	2	9	2	22.2222222	0	0	2776	hypothalamus / Vascular
+C3-154 Immune Macrophages	3	34	1	2.94117647	0	0	1714	hypothalamus / Vascular
+C3-154 Immune Macrophages	4	146	7	4.79452055	0	0	1341	hypothalamus / Vascular
+C3-154 Immune Macrophages	5	6	0	0	0	0	1205.5	hypothalamus / Vascular
+C3-154 Immune Macrophages	6	71	2	2.81690141	0	0	3750	hypothalamus / Vascular
+C3-154 Immune Macrophages	7	18	0	0	0	0	1906	hypothalamus / Vascular
+C3-154 Immune Macrophages	8	157	12	7.6433121	0	0	3589	hypothalamus / Vascular
+C3-155 Immune Myocytes	1	13	1	7.69230769	0	0	5813	hypothalamus / NA
+C3-155 Immune Myocytes	7	29	0	0	0	0	1958	hypothalamus / NA
+C3-155 Immune Myocytes	8	1	0	0	0	0	1204	hypothalamus / NA
+C3-156 Immune Tcells	1	3	0	0	0	0	2595	hypothalamus / ME
+C3-156 Immune Tcells	2	6	0	0	0	0	1335	hypothalamus / ME
+C3-156 Immune Tcells	3	11	0	0	0	0	1511	hypothalamus / ME
+C3-156 Immune Tcells	4	83	2	2.40963855	0	0	1332	hypothalamus / ME
+C3-156 Immune Tcells	5	3	0	0	0	0	1287	hypothalamus / ME
+C3-156 Immune Tcells	6	39	0	0	0	0	2343	hypothalamus / ME
+C3-156 Immune Tcells	7	6	0	0	0	0	1190.5	hypothalamus / ME
+C3-156 Immune Tcells	8	233	1	0.429184549	0	0	2617	hypothalamus / ME
+C3-16 Oligo-Precursor-1 MROH9	1	103	6	5.82524272	0	0	4656	hypothalamus / NA
+C3-16 Oligo-Precursor-1 MROH9	2	157	8	5.0955414	0	0	4336	hypothalamus / NA
+C3-16 Oligo-Precursor-1 MROH9	3	1980	89	4.49494949	0	0	2391.5	hypothalamus / NA
+C3-16 Oligo-Precursor-1 MROH9	4	6485	71	1.09483423	0	0	1766	hypothalamus / NA
+C3-16 Oligo-Precursor-1 MROH9	5	823	19	2.30862697	0	0	2486	hypothalamus / NA
+C3-16 Oligo-Precursor-1 MROH9	6	1170	80	6.83760684	0	0	5572.5	hypothalamus / NA
+C3-16 Oligo-Precursor-1 MROH9	7	11463	144	1.25621565	1	1	2712	hypothalamus / NA
+C3-16 Oligo-Precursor-1 MROH9	8	2479	169	6.81726503	0	0	6980	hypothalamus / NA
+C3-17 Oligo-Precursor-2	1	4	1	25	0	0	21208.5	hypothalamus / NA
+C3-17 Oligo-Precursor-2	2	1	0	0	0	0	1189	hypothalamus / NA
+C3-17 Oligo-Precursor-2	3	5	0	0	0	0	2841	hypothalamus / NA
+C3-17 Oligo-Precursor-2	4	6	0	0	0	0	1429	hypothalamus / NA
+C3-17 Oligo-Precursor-2	5	3	0	0	0	0	2716	hypothalamus / NA
+C3-17 Oligo-Precursor-2	6	7	1	14.2857143	0	0	9140	hypothalamus / NA
+C3-17 Oligo-Precursor-2	7	38	0	0	0	0	1888.5	hypothalamus / NA
+C3-17 Oligo-Precursor-2	8	9	1	11.1111111	0	0	10460	hypothalamus / NA
+C3-18 Oligo-Mature-1 NEDD4L	1	234	25	10.6837607	0	1	8192	hypothalamus / Fx/OT/ac
+C3-18 Oligo-Mature-1 NEDD4L	2	1082	95	8.78003697	0	0	4783	hypothalamus / Fx/OT/ac
+C3-18 Oligo-Mature-1 NEDD4L	3	6347	560	8.82306602	1	0	1811	hypothalamus / Fx/OT/ac
+C3-18 Oligo-Mature-1 NEDD4L	4	11820	1004	8.49407783	0	1	2107.5	hypothalamus / Fx/OT/ac
+C3-18 Oligo-Mature-1 NEDD4L	5	918	71	7.73420479	0	0	2501.5	hypothalamus / Fx/OT/ac
+C3-18 Oligo-Mature-1 NEDD4L	6	4364	347	7.95142071	0	1	4866	hypothalamus / Fx/OT/ac
+C3-18 Oligo-Mature-1 NEDD4L	7	11204	906	8.08639772	2	0	2654	hypothalamus / Fx/OT/ac
+C3-18 Oligo-Mature-1 NEDD4L	8	4616	545	11.8067591	1	0	5352.5	hypothalamus / Fx/OT/ac
+C3-19 Oligo-Mature-1 ADAMTS12	1	115	19	16.5217391	0	0	10175	hypothalamus / Fx/OT/ac
+C3-19 Oligo-Mature-1 ADAMTS12	2	205	37	18.0487805	0	0	7021	hypothalamus / Fx/OT/ac
+C3-19 Oligo-Mature-1 ADAMTS12	3	4205	641	15.2437574	1	0	2421	hypothalamus / Fx/OT/ac
+C3-19 Oligo-Mature-1 ADAMTS12	4	6466	793	12.2641509	0	0	2455	hypothalamus / Fx/OT/ac
+C3-19 Oligo-Mature-1 ADAMTS12	5	161	26	16.1490683	0	0	2425	hypothalamus / Fx/OT/ac
+C3-19 Oligo-Mature-1 ADAMTS12	6	747	106	14.1900937	0	0	5281	hypothalamus / Fx/OT/ac
+C3-19 Oligo-Mature-1 ADAMTS12	7	3249	293	9.01815943	0	0	3183	hypothalamus / Fx/OT/ac
+C3-19 Oligo-Mature-1 ADAMTS12	8	2908	488	16.781293	1	0	7080.5	hypothalamus / Fx/OT/ac
+C3-2 Astrocytes-2 VAV3	1	60	5	8.33333333	0	0	7424	hypothalamus / NA
+C3-2 Astrocytes-2 VAV3	2	122	12	9.83606557	0	0	4247	hypothalamus / NA
+C3-2 Astrocytes-2 VAV3	3	575	50	8.69565217	1	0	1531	hypothalamus / NA
+C3-2 Astrocytes-2 VAV3	4	2319	133	5.7352307	0	0	1525	hypothalamus / NA
+C3-2 Astrocytes-2 VAV3	5	52	2	3.84615385	0	0	2482.5	hypothalamus / NA
+C3-2 Astrocytes-2 VAV3	6	2885	745	25.8232236	0	0	6328	hypothalamus / NA
+C3-2 Astrocytes-2 VAV3	7	14905	1439	9.65447836	4	8	3578	hypothalamus / NA
+C3-2 Astrocytes-2 VAV3	8	527	54	10.2466793	0	0	3671	hypothalamus / NA
+C3-20 Oligo-Mature-1 TRPM3	2	1	0	0	0	0	4149	hypothalamus / Fx/OT/ac
+C3-20 Oligo-Mature-1 TRPM3	3	35	4	11.4285714	0	0	1491	hypothalamus / Fx/OT/ac
+C3-20 Oligo-Mature-1 TRPM3	4	31	2	6.4516129	0	0	1429	hypothalamus / Fx/OT/ac
+C3-20 Oligo-Mature-1 TRPM3	5	3	0	0	0	0	1172	hypothalamus / Fx/OT/ac
+C3-20 Oligo-Mature-1 TRPM3	6	10	2	20	0	0	3257	hypothalamus / Fx/OT/ac
+C3-20 Oligo-Mature-1 TRPM3	7	51	4	7.84313725	0	0	1475	hypothalamus / Fx/OT/ac
+C3-20 Oligo-Mature-1 TRPM3	8	12	0	0	0	0	2922	hypothalamus / Fx/OT/ac
+C3-21 Oligo-Mature-2	1	631	57	9.03328051	0	0	5733	hypothalamus / Fx/OT/ac
+C3-21 Oligo-Mature-2	2	2251	212	9.41803643	0	0	3916	hypothalamus / Fx/OT/ac
+C3-21 Oligo-Mature-2	3	8522	655	7.6859892	1	0	1577	hypothalamus / Fx/OT/ac
+C3-21 Oligo-Mature-2	4	20059	1384	6.89964604	0	1	1554	hypothalamus / Fx/OT/ac
+C3-21 Oligo-Mature-2	5	589	22	3.73514431	0	0	1806	hypothalamus / Fx/OT/ac
+C3-21 Oligo-Mature-2	6	6980	557	7.97994269	0	0	3139	hypothalamus / Fx/OT/ac
+C3-21 Oligo-Mature-2	7	22852	1290	5.64502013	4	2	1762	hypothalamus / Fx/OT/ac
+C3-21 Oligo-Mature-2	8	12605	1197	9.49623165	0	1	3868	hypothalamus / Fx/OT/ac
+C3-22 Pre-1 GABA-8 PRKCH	1	126	10	7.93650794	0	0	16657	hypothalamus / NA
+C3-22 Pre-1 GABA-8 PRKCH	2	897	35	3.90189521	0	0	12162	hypothalamus / NA
+C3-22 Pre-1 GABA-8 PRKCH	3	37	1	2.7027027	0	0	3699	hypothalamus / NA
+C3-22 Pre-1 GABA-8 PRKCH	4	5	0	0	0	0	1088	hypothalamus / NA
+C3-22 Pre-1 GABA-8 PRKCH	7	350	16	4.57142857	0	0	3960	hypothalamus / NA
+C3-22 Pre-1 GABA-8 PRKCH	8	1	0	0	0	0	9852	hypothalamus / NA
+C3-23 Pre-1 GABA-8 DRD1	1	19	2	10.5263158	0	0	10171	hypothalamus / NA
+C3-23 Pre-1 GABA-8 DRD1	2	9	0	0	0	0	7492	hypothalamus / NA
+C3-23 Pre-1 GABA-8 DRD1	3	11	0	0	0	0	4645	hypothalamus / NA
+C3-23 Pre-1 GABA-8 DRD1	7	165	2	1.21212121	0	0	4413	hypothalamus / NA
+C3-24 Pre-1 GABA-8 SLC1A3	1	69	0	0	0	0	11725	hypothalamus / NA
+C3-24 Pre-1 GABA-8 SLC1A3	2	240	17	7.08333333	0	1	7423.5	hypothalamus / NA
+C3-24 Pre-1 GABA-8 SLC1A3	3	1864	65	3.48712446	0	0	7061	hypothalamus / NA
+C3-24 Pre-1 GABA-8 SLC1A3	4	90	1	1.11111111	0	0	2546.5	hypothalamus / NA
+C3-24 Pre-1 GABA-8 SLC1A3	5	2	0	0	0	0	11601	hypothalamus / NA
+C3-24 Pre-1 GABA-8 SLC1A3	6	2	0	0	0	0	2282	hypothalamus / NA
+C3-24 Pre-1 GABA-8 SLC1A3	7	13795	464	3.36353751	13	20	4102	hypothalamus / NA
+C3-24 Pre-1 GABA-8 SLC1A3	8	4	0	0	0	0	1713	hypothalamus / NA
+C3-25 Pre-1 GABA-8 DRD2	1	5	0	0	0	0	12426	hypothalamus / NA
+C3-25 Pre-1 GABA-8 DRD2	2	18	3	16.6666667	0	0	7576.5	hypothalamus / NA
+C3-25 Pre-1 GABA-8 DRD2	3	742	21	2.83018868	0	0	6978	hypothalamus / NA
+C3-25 Pre-1 GABA-8 DRD2	4	16	0	0	0	0	3809	hypothalamus / NA
+C3-25 Pre-1 GABA-8 DRD2	7	666	13	1.95195195	0	0	4814.5	hypothalamus / NA
+C3-26 Pre-1 GABA-1 SEMA3C	1	355	8	2.25352113	0	0	8098	hypothalamus / NA
+C3-26 Pre-1 GABA-1 SEMA3C	2	117	0	0	0	0	4407	hypothalamus / NA
+C3-26 Pre-1 GABA-1 SEMA3C	3	949	8	0.842992624	1	0	4283	hypothalamus / NA
+C3-26 Pre-1 GABA-1 SEMA3C	4	216	1	0.462962963	0	0	1524	hypothalamus / NA
+C3-26 Pre-1 GABA-1 SEMA3C	7	1420	18	1.26760563	0	1	2189	hypothalamus / NA
+C3-27 Pre-1 GABA-1 PRKCH	1	69	1	1.44927536	0	0	9589	hypothalamus / NA
+C3-27 Pre-1 GABA-1 PRKCH	2	302	1	0.331125828	0	0	6565	hypothalamus / NA
+C3-27 Pre-1 GABA-1 PRKCH	3	588	13	2.21088435	0	1	6638.5	hypothalamus / NA
+C3-27 Pre-1 GABA-1 PRKCH	4	6	0	0	0	0	4046.5	hypothalamus / NA
+C3-27 Pre-1 GABA-1 PRKCH	7	1770	24	1.3559322	0	0	3470	hypothalamus / NA
+C3-27 Pre-1 GABA-1 PRKCH	8	1	0	0	0	0	1518	hypothalamus / NA
+C3-28 Pre-1 GABA-1 KCNH8	1	6	0	0	0	0	12616	hypothalamus / NA
+C3-28 Pre-1 GABA-1 KCNH8	2	1	0	0	0	0	4398	hypothalamus / NA
+C3-28 Pre-1 GABA-1 KCNH8	3	22	0	0	0	0	7763	hypothalamus / NA
+C3-28 Pre-1 GABA-1 KCNH8	7	280	10	3.57142857	0	0	5045.5	hypothalamus / NA
+C3-29 Pre-1 GABA-2 EYA2	1	114	0	0	0	0	10174	hypothalamus / NA
+C3-29 Pre-1 GABA-2 EYA2	2	67	0	0	0	0	5161	hypothalamus / NA
+C3-29 Pre-1 GABA-2 EYA2	3	1029	9	0.874635569	0	0	5469	hypothalamus / NA
+C3-29 Pre-1 GABA-2 EYA2	4	46	1	2.17391304	0	0	2044.5	hypothalamus / NA
+C3-29 Pre-1 GABA-2 EYA2	7	2365	54	2.2832981	1	8	2849	hypothalamus / NA
+C3-3 Astrocytes-2 CPAMD8	1	14	0	0	0	0	4405.5	hypothalamus / NA
+C3-3 Astrocytes-2 CPAMD8	2	61	6	9.83606557	0	0	2774	hypothalamus / NA
+C3-3 Astrocytes-2 CPAMD8	3	109	14	12.8440367	0	0	1963	hypothalamus / NA
+C3-3 Astrocytes-2 CPAMD8	4	362	26	7.18232044	0	0	1615	hypothalamus / NA
+C3-3 Astrocytes-2 CPAMD8	5	47	4	8.5106383	0	0	1551	hypothalamus / NA
+C3-3 Astrocytes-2 CPAMD8	6	160	19	11.875	0	0	4054.5	hypothalamus / NA
+C3-3 Astrocytes-2 CPAMD8	7	122	10	8.19672131	0	0	2858.5	hypothalamus / NA
+C3-3 Astrocytes-2 CPAMD8	8	899	79	8.78754171	0	0	3178	hypothalamus / NA
+C3-30 Pre-1 GABA-2 SLC22A10	1	43	0	0	0	0	6035	hypothalamus / NA
+C3-30 Pre-1 GABA-2 SLC22A10	2	220	0	0	0	0	4229.5	hypothalamus / NA
+C3-30 Pre-1 GABA-2 SLC22A10	3	114	0	0	0	0	5738.5	hypothalamus / NA
+C3-30 Pre-1 GABA-2 SLC22A10	4	1	0	0	0	0	1505	hypothalamus / NA
+C3-30 Pre-1 GABA-2 SLC22A10	7	653	7	1.0719755	0	0	3602	hypothalamus / NA
+C3-31 Pre-1 GABA-2 CXCL14	1	120	1	0.833333333	0	0	7862	hypothalamus / NA
+C3-31 Pre-1 GABA-2 CXCL14	2	90	1	1.11111111	0	0	3706.5	hypothalamus / NA
+C3-31 Pre-1 GABA-2 CXCL14	3	809	13	1.60692213	0	1	5985	hypothalamus / NA
+C3-31 Pre-1 GABA-2 CXCL14	4	7	0	0	0	0	2309	hypothalamus / NA
+C3-31 Pre-1 GABA-2 CXCL14	7	1589	20	1.25865324	1	5	3678	hypothalamus / NA
+C3-31 Pre-1 GABA-2 CXCL14	8	1	0	0	0	0	3165	hypothalamus / NA
+C3-32 Pre-1 GABA-3 PRDM16	1	16	0	0	0	0	10800	hypothalamus / POA
+C3-32 Pre-1 GABA-3 PRDM16	2	2	0	0	0	0	7323.5	hypothalamus / POA
+C3-32 Pre-1 GABA-3 PRDM16	3	28	0	0	0	0	3694	hypothalamus / POA
+C3-32 Pre-1 GABA-3 PRDM16	4	6	0	0	0	0	1246.5	hypothalamus / POA
+C3-32 Pre-1 GABA-3 PRDM16	6	17	0	0	0	0	26498	hypothalamus / POA
+C3-32 Pre-1 GABA-3 PRDM16	7	1575	36	2.28571429	0	6	4928	hypothalamus / POA
+C3-32 Pre-1 GABA-3 PRDM16	8	5	0	0	0	0	11948	hypothalamus / POA
+C3-33 Pre-1 GABA-3 PAX6	1	5	0	0	0	0	8963	hypothalamus / NA
+C3-33 Pre-1 GABA-3 PAX6	3	33	4	12.1212121	0	0	3373	hypothalamus / NA
+C3-33 Pre-1 GABA-3 PAX6	4	3	0	0	0	0	2029	hypothalamus / NA
+C3-33 Pre-1 GABA-3 PAX6	6	22	1	4.54545455	0	1	20258	hypothalamus / NA
+C3-33 Pre-1 GABA-3 PAX6	7	328	10	3.04878049	0	2	4570.5	hypothalamus / NA
+C3-33 Pre-1 GABA-3 PAX6	8	8	1	12.5	0	1	19138	hypothalamus / NA
+C3-34 Pre-1 GABA-3 CRH	1	1	0	0	0	0	9021	hypothalamus / LPOA
+C3-34 Pre-1 GABA-3 CRH	3	157	1	0.636942675	0	0	3465	hypothalamus / LPOA
+C3-34 Pre-1 GABA-3 CRH	4	1	0	0	0	0	5192	hypothalamus / LPOA
+C3-34 Pre-1 GABA-3 CRH	7	292	10	3.42465753	0	1	6860	hypothalamus / LPOA
+C3-35 Pre-1 GABA-3 TBL1Y	3	2	0	0	0	0	15819	hypothalamus / POA
+C3-35 Pre-1 GABA-3 TBL1Y	4	1	0	0	0	0	3125	hypothalamus / POA
+C3-35 Pre-1 GABA-3 TBL1Y	7	136	1	0.735294118	0	0	8694	hypothalamus / POA
+C3-36 Pre-1 GABA-4	1	10	0	0	0	0	9298	hypothalamus / NA
+C3-36 Pre-1 GABA-4	2	62	2	3.22580645	0	0	4535.5	hypothalamus / NA
+C3-36 Pre-1 GABA-4	3	86	2	2.3255814	1	0	7029	hypothalamus / NA
+C3-36 Pre-1 GABA-4	7	416	13	3.125	2	0	5386	hypothalamus / NA
+C3-37 Pre-1 GABA-5	1	42	6	14.2857143	0	1	7315.5	hypothalamus / NA
+C3-37 Pre-1 GABA-5	2	24	1	4.16666667	0	0	3793	hypothalamus / NA
+C3-37 Pre-1 GABA-5	3	315	13	4.12698413	0	0	2249	hypothalamus / NA
+C3-37 Pre-1 GABA-5	4	36	0	0	0	0	1340	hypothalamus / NA
+C3-37 Pre-1 GABA-5	6	1	0	0	0	0	8861	hypothalamus / NA
+C3-37 Pre-1 GABA-5	7	84	3	3.57142857	0	1	1585.5	hypothalamus / NA
+C3-37 Pre-1 GABA-5	8	2	0	0	0	0	10983.5	hypothalamus / NA
+C3-38 Pre-1 GABA-6	1	1	0	0	0	0	12521	hypothalamus / NA
+C3-38 Pre-1 GABA-6	2	2	0	0	0	0	3483	hypothalamus / NA
+C3-38 Pre-1 GABA-6	3	55	0	0	0	0	5342	hypothalamus / NA
+C3-38 Pre-1 GABA-6	4	1	0	0	0	0	4080	hypothalamus / NA
+C3-38 Pre-1 GABA-6	7	128	1	0.78125	0	0	5373.5	hypothalamus / NA
+C3-39 Pre-1 GABA-7 DCDC2C	1	4	0	0	0	0	3040.5	hypothalamus / NA
+C3-39 Pre-1 GABA-7 DCDC2C	2	8	0	0	0	0	3931.5	hypothalamus / NA
+C3-39 Pre-1 GABA-7 DCDC2C	3	8	0	0	0	0	2661.5	hypothalamus / NA
+C3-39 Pre-1 GABA-7 DCDC2C	7	377	6	1.59151194	0	0	3674	hypothalamus / NA
+C3-4 Astrocytes-2 NEFM	1	2	0	0	0	0	1873.5	hypothalamus / NA
+C3-4 Astrocytes-2 NEFM	2	5	3	60	0	0	3653	hypothalamus / NA
+C3-4 Astrocytes-2 NEFM	3	19	3	15.7894737	0	0	1140	hypothalamus / NA
+C3-4 Astrocytes-2 NEFM	4	49	1	2.04081633	0	0	1413	hypothalamus / NA
+C3-4 Astrocytes-2 NEFM	5	43	1	2.3255814	0	0	1116	hypothalamus / NA
+C3-4 Astrocytes-2 NEFM	6	71	7	9.85915493	0	0	2385	hypothalamus / NA
+C3-4 Astrocytes-2 NEFM	7	421	31	7.36342043	1	2	1937	hypothalamus / NA
+C3-4 Astrocytes-2 NEFM	8	1237	119	9.6200485	0	0	3138	hypothalamus / NA
+C3-40 Pre-1 GABA-7 FREM2	7	29	0	0	0	0	4328	hypothalamus / NA
+C3-41 Mid-1 GABA-1	1	1	1	100	0	1	21549	hypothalamus / Perivent
+C3-41 Mid-1 GABA-1	3	59	39	66.1016949	0	20	7534	hypothalamus / Perivent
+C3-41 Mid-1 GABA-1	4	279	154	55.1971326	34	28	2768	hypothalamus / Perivent
+C3-41 Mid-1 GABA-1	7	126	96	76.1904762	29	38	9637.5	hypothalamus / Perivent
+C3-42 Mid-1 GABA-2 LGR5	1	1	0	0	0	0	12048	hypothalamus / SCN
+C3-42 Mid-1 GABA-2 LGR5	3	95	7	7.36842105	0	3	9449	hypothalamus / SCN
+C3-42 Mid-1 GABA-2 LGR5	4	408	14	3.43137255	0	2	2471.5	hypothalamus / SCN
+C3-42 Mid-1 GABA-2 LGR5	7	105	15	14.2857143	0	6	9337	hypothalamus / SCN
+C3-43 Mid-1 GABA-2 CLMP	3	55	1	1.81818182	0	0	11692	hypothalamus / SCN
+C3-43 Mid-1 GABA-2 CLMP	4	182	0	0	0	0	2426	hypothalamus / SCN
+C3-43 Mid-1 GABA-2 CLMP	7	193	11	5.69948187	0	10	12192	hypothalamus / SCN
+C3-44 Mid-1 GABA-2 ERFL	3	26	0	0	0	0	12651	hypothalamus / DMH
+C3-44 Mid-1 GABA-2 ERFL	4	235	1	0.425531915	0	0	2802	hypothalamus / DMH
+C3-44 Mid-1 GABA-2 ERFL	7	44	1	2.27272727	0	0	12799	hypothalamus / DMH
+C3-44 Mid-1 GABA-2 ERFL	8	1	0	0	0	0	43151	hypothalamus / DMH
+C3-45 Mid-1 GABA-2 FAM9B	3	25	1	4	0	0	11795	hypothalamus / LH
+C3-45 Mid-1 GABA-2 FAM9B	4	249	3	1.20481928	0	0	2572	hypothalamus / LH
+C3-45 Mid-1 GABA-2 FAM9B	7	104	6	5.76923077	0	4	15367	hypothalamus / LH
+C3-45 Mid-1 GABA-2 FAM9B	8	1	0	0	0	0	28422	hypothalamus / LH
+C3-46 Mid-1 GABA-2 PMFBP1	3	37	0	0	0	0	9143	hypothalamus / LH
+C3-46 Mid-1 GABA-2 PMFBP1	4	233	1	0.429184549	0	0	2002	hypothalamus / LH
+C3-46 Mid-1 GABA-2 PMFBP1	7	116	5	4.31034483	1	3	15916	hypothalamus / LH
+C3-46 Mid-1 GABA-2 PMFBP1	8	1	0	0	0	0	6444	hypothalamus / LH
+C3-47 Mid-1 GABA-2 SIX6	3	12	1	8.33333333	0	0	9360.5	hypothalamus / Perivent
+C3-47 Mid-1 GABA-2 SIX6	4	104	3	2.88461538	0	1	3273	hypothalamus / Perivent
+C3-47 Mid-1 GABA-2 SIX6	7	44	4	9.09090909	0	0	9432	hypothalamus / Perivent
+C3-48 Mid-1 GABA-3 LHX1	1	4	0	0	0	0	3256	hypothalamus / LH
+C3-48 Mid-1 GABA-3 LHX1	2	177	18	10.1694915	0	0	5364	hypothalamus / LH
+C3-48 Mid-1 GABA-3 LHX1	3	46	0	0	0	0	4706	hypothalamus / LH
+C3-48 Mid-1 GABA-3 LHX1	4	256	1	0.390625	0	0	4078	hypothalamus / LH
+C3-48 Mid-1 GABA-3 LHX1	6	59	4	6.77966102	0	2	27677	hypothalamus / LH
+C3-48 Mid-1 GABA-3 LHX1	7	86	3	3.48837209	0	1	13352	hypothalamus / LH
+C3-48 Mid-1 GABA-3 LHX1	8	163	7	4.29447853	0	3	33449	hypothalamus / LH
+C3-49 Mid-1 GABA-3 ZNF385D	3	52	1	1.92307692	0	0	6505.5	hypothalamus / DMH
+C3-49 Mid-1 GABA-3 ZNF385D	4	230	3	1.30434783	0	1	2821	hypothalamus / DMH
+C3-49 Mid-1 GABA-3 ZNF385D	7	132	5	3.78787879	0	3	11278.5	hypothalamus / DMH
+C3-5 Astrocytes-2 TSPAN18	1	42	3	7.14285714	0	0	3649.5	hypothalamus / NA
+C3-5 Astrocytes-2 TSPAN18	2	143	10	6.99300699	0	0	4386	hypothalamus / NA
+C3-5 Astrocytes-2 TSPAN18	3	28	2	7.14285714	0	0	1800	hypothalamus / NA
+C3-5 Astrocytes-2 TSPAN18	4	57	0	0	0	0	1079	hypothalamus / NA
+C3-5 Astrocytes-2 TSPAN18	5	1736	98	5.64516129	0	0	1755	hypothalamus / NA
+C3-5 Astrocytes-2 TSPAN18	6	484	107	22.107438	0	0	5871.5	hypothalamus / NA
+C3-5 Astrocytes-2 TSPAN18	7	229	17	7.42358079	0	0	2370	hypothalamus / NA
+C3-5 Astrocytes-2 TSPAN18	8	1672	200	11.9617225	0	0	3693.5	hypothalamus / NA
+C3-50 Mid-1 GABA-3 LHX6	3	35	0	0	0	0	8317	hypothalamus / NA
+C3-50 Mid-1 GABA-3 LHX6	4	407	5	1.22850123	0	2	3447	hypothalamus / NA
+C3-50 Mid-1 GABA-3 LHX6	5	1	0	0	0	0	4086	hypothalamus / NA
+C3-50 Mid-1 GABA-3 LHX6	6	2	0	0	0	0	19085	hypothalamus / NA
+C3-50 Mid-1 GABA-3 LHX6	7	33	2	6.06060606	1	0	10428	hypothalamus / NA
+C3-50 Mid-1 GABA-3 LHX6	8	22	1	4.54545455	0	0	32245.5	hypothalamus / NA
+C3-51 Mid-1 GABA-3 NR2F1	3	38	3	7.89473684	0	0	11006	hypothalamus / DMH
+C3-51 Mid-1 GABA-3 NR2F1	4	225	0	0	0	0	2778	hypothalamus / DMH
+C3-51 Mid-1 GABA-3 NR2F1	7	111	1	0.900900901	0	0	10683	hypothalamus / DMH
+C3-52 Mid-1 GABA-3 ECEL1	3	55	5	9.09090909	0	1	4053	hypothalamus / DMH
+C3-52 Mid-1 GABA-3 ECEL1	4	492	5	1.01626016	0	1	4026	hypothalamus / DMH
+C3-52 Mid-1 GABA-3 ECEL1	7	103	4	3.88349515	0	1	15514	hypothalamus / DMH
+C3-52 Mid-1 GABA-3 ECEL1	8	13	1	7.69230769	0	0	36751	hypothalamus / DMH
+C3-53 Mid-1 GABA-3 SFRP1	3	22	0	0	0	0	7275.5	hypothalamus / NA
+C3-53 Mid-1 GABA-3 SFRP1	4	258	2	0.775193798	0	0	2783.5	hypothalamus / NA
+C3-53 Mid-1 GABA-3 SFRP1	7	32	2	6.25	0	1	7995.5	hypothalamus / NA
+C3-53 Mid-1 GABA-3 SFRP1	8	9	0	0	0	0	24139	hypothalamus / NA
+C3-54 Mid-1 GABA-4 NTS	3	15	1	6.66666667	0	0	5362	hypothalamus / MPOA
+C3-54 Mid-1 GABA-4 NTS	4	45	0	0	0	0	3500	hypothalamus / MPOA
+C3-54 Mid-1 GABA-4 NTS	7	212	34	16.0377358	0	15	13440	hypothalamus / MPOA
+C3-55 Mid-1 GABA-4 OR8A1	3	13	0	0	0	0	10045	hypothalamus / MPOA
+C3-55 Mid-1 GABA-4 OR8A1	4	115	1	0.869565217	0	0	3691	hypothalamus / MPOA
+C3-55 Mid-1 GABA-4 OR8A1	7	106	3	2.83018868	0	2	15453	hypothalamus / MPOA
+C3-56 Mid-1 GABA-4 HMX3	3	35	1	2.85714286	0	0	12098	hypothalamus / MPOA
+C3-56 Mid-1 GABA-4 HMX3	4	175	2	1.14285714	0	1	3008	hypothalamus / MPOA
+C3-56 Mid-1 GABA-4 HMX3	6	2	0	0	0	0	19805.5	hypothalamus / MPOA
+C3-56 Mid-1 GABA-4 HMX3	7	270	11	4.07407407	0	5	7793.5	hypothalamus / MPOA
+C3-57 Mid-1 GABA-5 TRPC4	3	40	0	0	0	0	10685.5	hypothalamus / NA
+C3-57 Mid-1 GABA-5 TRPC4	4	460	6	1.30434783	0	2	4403.5	hypothalamus / NA
+C3-57 Mid-1 GABA-5 TRPC4	7	65	1	1.53846154	0	1	15748	hypothalamus / NA
+C3-58 Mid-1 GABA-5 GAL	3	59	0	0	0	0	7378	hypothalamus / ARC
+C3-58 Mid-1 GABA-5 GAL	4	168	1	0.595238095	0	1	4331.5	hypothalamus / ARC
+C3-58 Mid-1 GABA-5 GAL	7	30	2	6.66666667	0	1	13214	hypothalamus / ARC
+C3-59 Mid-1 GABA-5 DLK1	3	123	2	1.62601626	0	0	7062	hypothalamus / LH
+C3-59 Mid-1 GABA-5 DLK1	4	529	4	0.756143667	0	0	4616	hypothalamus / LH
+C3-59 Mid-1 GABA-5 DLK1	7	93	6	6.4516129	0	2	15086	hypothalamus / LH
+C3-59 Mid-1 GABA-5 DLK1	8	1	0	0	0	0	6614	hypothalamus / LH
+C3-6 Astrocytes-2 CHI3L1	1	2	0	0	0	0	2740.5	hypothalamus / NA
+C3-6 Astrocytes-2 CHI3L1	2	5	0	0	0	0	5440	hypothalamus / NA
+C3-6 Astrocytes-2 CHI3L1	3	1	0	0	0	0	1558	hypothalamus / NA
+C3-6 Astrocytes-2 CHI3L1	4	13	1	7.69230769	0	0	1472	hypothalamus / NA
+C3-6 Astrocytes-2 CHI3L1	5	3	0	0	0	0	1639	hypothalamus / NA
+C3-6 Astrocytes-2 CHI3L1	6	108	24	22.2222222	0	0	6096.5	hypothalamus / NA
+C3-6 Astrocytes-2 CHI3L1	7	191	10	5.23560209	0	0	3812	hypothalamus / NA
+C3-6 Astrocytes-2 CHI3L1	8	22	2	9.09090909	0	0	3645	hypothalamus / NA
+C3-60 Mid-1 GABA-5 RORB	3	22	0	0	0	0	6935	hypothalamus / MPOA
+C3-60 Mid-1 GABA-5 RORB	4	128	1	0.78125	0	1	2919	hypothalamus / MPOA
+C3-60 Mid-1 GABA-5 RORB	7	76	2	2.63157895	0	1	11422.5	hypothalamus / MPOA
+C3-61 Mid-1 GABA-5 FOXD2	3	18	1	5.55555556	0	0	6031.5	hypothalamus / Perivent
+C3-61 Mid-1 GABA-5 FOXD2	4	81	0	0	0	0	2442	hypothalamus / Perivent
+C3-61 Mid-1 GABA-5 FOXD2	7	18	0	0	0	0	12039.5	hypothalamus / Perivent
+C3-62 Mid-1 GABA-6 ADAMTSL1	3	16	2	12.5	0	0	7623.5	hypothalamus / LTN
+C3-62 Mid-1 GABA-6 ADAMTSL1	4	184	7	3.80434783	0	0	5121	hypothalamus / LTN
+C3-62 Mid-1 GABA-6 ADAMTSL1	7	43	4	9.30232558	0	1	10448	hypothalamus / LTN
+C3-63 Mid-1 GABA-6 TRHDE	3	36	1	2.77777778	0	0	10199	hypothalamus / LH
+C3-63 Mid-1 GABA-6 TRHDE	4	316	4	1.26582278	0	0	3280	hypothalamus / LH
+C3-63 Mid-1 GABA-6 TRHDE	7	72	5	6.94444444	0	2	12964.5	hypothalamus / LH
+C3-63 Mid-1 GABA-6 TRHDE	8	1	0	0	0	0	23098	hypothalamus / LH
+C3-64 Mid-1 GABA-6 SLC10A4	3	6	2	33.3333333	0	0	12825	hypothalamus / LTN
+C3-64 Mid-1 GABA-6 SLC10A4	4	41	0	0	0	0	3654	hypothalamus / LTN
+C3-64 Mid-1 GABA-6 SLC10A4	7	7	1	14.2857143	0	0	15339	hypothalamus / LTN
+C3-65 Mid-1 GABA-6 IL13RA1	3	9	0	0	0	0	4454	hypothalamus / ARC
+C3-65 Mid-1 GABA-6 IL13RA1	4	52	0	0	0	0	5716	hypothalamus / ARC
+C3-65 Mid-1 GABA-6 IL13RA1	7	18	1	5.55555556	0	0	11888	hypothalamus / ARC
+C3-66 Mid-1 GABA-7 KCNH8	3	39	0	0	0	0	9742	hypothalamus / TMN
+C3-66 Mid-1 GABA-7 KCNH8	4	273	6	2.1978022	0	1	3467	hypothalamus / TMN
+C3-66 Mid-1 GABA-7 KCNH8	6	1	0	0	0	0	55333	hypothalamus / TMN
+C3-66 Mid-1 GABA-7 KCNH8	7	23	1	4.34782609	0	0	20690	hypothalamus / TMN
+C3-66 Mid-1 GABA-7 KCNH8	8	1	0	0	0	0	43376	hypothalamus / TMN
+C3-67 Mid-1 GABA-7 TRABD2B	4	17	0	0	0	0	3144	hypothalamus / TMN
+C3-68 Mid-1 GABA-8	3	8	0	0	0	0	4131.5	hypothalamus / Thalamus
+C3-68 Mid-1 GABA-8	4	1	0	0	0	0	4282	hypothalamus / Thalamus
+C3-68 Mid-1 GABA-8	5	7	0	0	0	0	15899	hypothalamus / Thalamus
+C3-68 Mid-1 GABA-8	6	14	0	0	0	0	26729	hypothalamus / Thalamus
+C3-68 Mid-1 GABA-8	7	73	6	8.21917808	0	0	22513	hypothalamus / Thalamus
+C3-68 Mid-1 GABA-8	8	8	1	12.5	0	1	22664	hypothalamus / Thalamus
+C3-69 Pre-2 GABA-1 TAC3	1	27	0	0	0	0	5880	hypothalamus / POA
+C3-69 Pre-2 GABA-1 TAC3	2	29	0	0	0	0	4823	hypothalamus / POA
+C3-69 Pre-2 GABA-1 TAC3	3	159	2	1.25786164	0	2	3382	hypothalamus / POA
+C3-69 Pre-2 GABA-1 TAC3	4	17	0	0	0	0	2360	hypothalamus / POA
+C3-69 Pre-2 GABA-1 TAC3	5	1	0	0	0	0	2588	hypothalamus / POA
+C3-69 Pre-2 GABA-1 TAC3	7	537	2	0.372439479	0	0	2652	hypothalamus / POA
+C3-69 Pre-2 GABA-1 TAC3	8	3	0	0	0	0	2802	hypothalamus / POA
+C3-7 Astrocytes-2 LAMA2	1	1	0	0	0	0	2747	hypothalamus / NA
+C3-7 Astrocytes-2 LAMA2	3	109	21	19.266055	0	0	2826	hypothalamus / NA
+C3-7 Astrocytes-2 LAMA2	4	232	17	7.32758621	1	0	1371	hypothalamus / NA
+C3-7 Astrocytes-2 LAMA2	5	1	0	0	0	0	4056	hypothalamus / NA
+C3-7 Astrocytes-2 LAMA2	6	1	0	0	0	0	3621	hypothalamus / NA
+C3-7 Astrocytes-2 LAMA2	7	1719	173	10.0639907	0	0	4147	hypothalamus / NA
+C3-7 Astrocytes-2 LAMA2	8	4	0	0	0	0	3048.5	hypothalamus / NA
+C3-70 Pre-2 GABA-1 IL1RAPL2	1	16	1	6.25	0	0	6922	hypothalamus / LPOA
+C3-70 Pre-2 GABA-1 IL1RAPL2	2	57	2	3.50877193	0	1	4664	hypothalamus / LPOA
+C3-70 Pre-2 GABA-1 IL1RAPL2	3	120	1	0.833333333	0	0	4288	hypothalamus / LPOA
+C3-70 Pre-2 GABA-1 IL1RAPL2	4	10	0	0	0	0	2835	hypothalamus / LPOA
+C3-70 Pre-2 GABA-1 IL1RAPL2	7	365	12	3.28767123	1	2	5243	hypothalamus / LPOA
+C3-70 Pre-2 GABA-1 IL1RAPL2	8	1	0	0	0	0	6822	hypothalamus / LPOA
+C3-71 Pre-2 GABA-2 MDFIC	1	2	0	0	0	0	9810.5	hypothalamus / POA
+C3-71 Pre-2 GABA-2 MDFIC	3	54	0	0	0	0	4100.5	hypothalamus / POA
+C3-71 Pre-2 GABA-2 MDFIC	4	6	0	0	0	0	3672.5	hypothalamus / POA
+C3-71 Pre-2 GABA-2 MDFIC	7	462	11	2.38095238	0	1	9499	hypothalamus / POA
+C3-72 Pre-2 GABA-2 LHX8	3	35	0	0	0	0	3569	hypothalamus / POA
+C3-72 Pre-2 GABA-2 LHX8	4	17	0	0	0	0	2710	hypothalamus / POA
+C3-72 Pre-2 GABA-2 LHX8	7	314	11	3.50318471	0	8	13298.5	hypothalamus / POA
+C3-72 Pre-2 GABA-2 LHX8	8	1	0	0	0	0	44649	hypothalamus / POA
+C3-73 Pre-2 GABA-3 NXPH2	1	3	1	33.3333333	0	0	7213	hypothalamus / LPOA
+C3-73 Pre-2 GABA-3 NXPH2	2	7	0	0	0	0	3020	hypothalamus / LPOA
+C3-73 Pre-2 GABA-3 NXPH2	3	185	1	0.540540541	0	0	3266	hypothalamus / LPOA
+C3-73 Pre-2 GABA-3 NXPH2	4	11	0	0	0	0	3249	hypothalamus / LPOA
+C3-73 Pre-2 GABA-3 NXPH2	7	615	14	2.27642276	0	4	6299	hypothalamus / LPOA
+C3-74 Pre-2 GABA-3 GBX1	1	1	0	0	0	0	9080	hypothalamus / LPOA
+C3-74 Pre-2 GABA-3 GBX1	3	358	2	0.558659218	0	0	3901	hypothalamus / LPOA
+C3-74 Pre-2 GABA-3 GBX1	4	15	0	0	0	0	2481	hypothalamus / LPOA
+C3-74 Pre-2 GABA-3 GBX1	7	1037	30	2.89296046	0	3	8368	hypothalamus / LPOA
+C3-75 Pre-2 CHOL-1 BMPR1B	1	1	0	0	0	0	5840	hypothalamus / LPOA
+C3-75 Pre-2 CHOL-1 BMPR1B	2	1	1	100	0	0	23698	hypothalamus / LPOA
+C3-75 Pre-2 CHOL-1 BMPR1B	3	57	2	3.50877193	0	1	8968	hypothalamus / LPOA
+C3-75 Pre-2 CHOL-1 BMPR1B	7	175	3	1.71428571	0	0	7989	hypothalamus / LPOA
+C3-75 Pre-2 CHOL-1 BMPR1B	8	1	0	0	0	0	9051	hypothalamus / LPOA
+C3-76 Pre-2 CHOL-1 MEPE	3	277	6	2.16606498	0	0	5454	hypothalamus / LPOA
+C3-76 Pre-2 CHOL-1 MEPE	6	1	0	0	0	0	20597	hypothalamus / LPOA
+C3-76 Pre-2 CHOL-1 MEPE	7	387	13	3.35917313	0	1	10533	hypothalamus / LPOA
+C3-77 Pre-2 GABA-4 FIGN	2	2	0	0	0	0	5148.5	hypothalamus / NA
+C3-77 Pre-2 GABA-4 FIGN	3	53	0	0	0	0	2110	hypothalamus / NA
+C3-77 Pre-2 GABA-4 FIGN	4	4	0	0	0	0	5975.5	hypothalamus / NA
+C3-77 Pre-2 GABA-4 FIGN	7	223	1	0.448430493	0	0	14019	hypothalamus / NA
+C3-78 Pre-2 GABA-4 LHX6	3	24	0	0	0	0	7092.5	hypothalamus / NA
+C3-78 Pre-2 GABA-4 LHX6	4	66	2	3.03030303	0	0	2402.5	hypothalamus / NA
+C3-78 Pre-2 GABA-4 LHX6	6	1	0	0	0	0	30223	hypothalamus / NA
+C3-78 Pre-2 GABA-4 LHX6	7	199	10	5.02512563	0	4	10690	hypothalamus / NA
+C3-79 Pre-2 GABA-4 SATB2	3	26	18	69.2307692	0	5	4987	hypothalamus / MPOA
+C3-79 Pre-2 GABA-4 SATB2	4	42	24	57.1428571	0	1	1746.5	hypothalamus / MPOA
+C3-79 Pre-2 GABA-4 SATB2	7	106	95	89.6226415	1	44	14198.5	hypothalamus / MPOA
+C3-8 Astrocytes-2 HES5	1	1	0	0	0	0	2708	hypothalamus / NA
+C3-8 Astrocytes-2 HES5	2	2	0	0	0	0	7186.5	hypothalamus / NA
+C3-8 Astrocytes-2 HES5	3	218	27	12.3853211	0	0	2608.5	hypothalamus / NA
+C3-8 Astrocytes-2 HES5	4	1409	46	3.26472676	0	0	1293	hypothalamus / NA
+C3-8 Astrocytes-2 HES5	5	5	0	0	0	0	2566	hypothalamus / NA
+C3-8 Astrocytes-2 HES5	6	5	0	0	0	0	4592	hypothalamus / NA
+C3-8 Astrocytes-2 HES5	7	1181	92	7.79000847	0	0	2939	hypothalamus / NA
+C3-8 Astrocytes-2 HES5	8	33	4	12.1212121	0	0	3027	hypothalamus / NA
+C3-80 Pre-2 GABA-4 CHST9	3	14	5	35.7142857	0	0	5618.5	hypothalamus / POA
+C3-80 Pre-2 GABA-4 CHST9	4	13	5	38.4615385	0	1	2865	hypothalamus / POA
+C3-80 Pre-2 GABA-4 CHST9	7	135	74	54.8148148	0	35	13575	hypothalamus / POA
+C3-81 Pre-2 GABA-4 POSTN	3	3	0	0	0	0	4047	hypothalamus / NA
+C3-81 Pre-2 GABA-4 POSTN	4	4	0	0	0	0	4004	hypothalamus / NA
+C3-81 Pre-2 GABA-4 POSTN	7	27	2	7.40740741	0	1	9566	hypothalamus / NA
+C3-82 Post-1 GLU-1 EBF2	1	2	0	0	0	0	7965	hypothalamus / NA
+C3-82 Post-1 GLU-1 EBF2	3	1	0	0	0	0	5734	hypothalamus / NA
+C3-82 Post-1 GLU-1 EBF2	4	83	0	0	0	0	3323	hypothalamus / NA
+C3-82 Post-1 GLU-1 EBF2	5	4	0	0	0	0	12194.5	hypothalamus / NA
+C3-82 Post-1 GLU-1 EBF2	6	37	1	2.7027027	0	0	32378	hypothalamus / NA
+C3-82 Post-1 GLU-1 EBF2	8	137	11	8.02919708	1	0	31841	hypothalamus / NA
+C3-83 Post-1 GLU-1 ZEB2	1	1	0	0	0	0	3830	hypothalamus / MAM
+C3-83 Post-1 GLU-1 ZEB2	3	2	0	0	0	0	10076	hypothalamus / MAM
+C3-83 Post-1 GLU-1 ZEB2	4	164	1	0.609756098	0	0	5069	hypothalamus / MAM
+C3-83 Post-1 GLU-1 ZEB2	5	3	1	33.3333333	0	0	24283	hypothalamus / MAM
+C3-83 Post-1 GLU-1 ZEB2	6	2	0	0	0	0	22949.5	hypothalamus / MAM
+C3-83 Post-1 GLU-1 ZEB2	8	30	2	6.66666667	0	0	43169	hypothalamus / MAM
+C3-84 Post-1 GLU-1 ZNF676	3	7	0	0	0	0	2508	hypothalamus / NA
+C3-84 Post-1 GLU-1 ZNF676	4	195	4	2.05128205	0	0	3983	hypothalamus / NA
+C3-84 Post-1 GLU-1 ZNF676	5	5	0	0	0	0	20085	hypothalamus / NA
+C3-84 Post-1 GLU-1 ZNF676	6	21	0	0	0	0	18916	hypothalamus / NA
+C3-84 Post-1 GLU-1 ZNF676	7	9	0	0	0	0	6679	hypothalamus / NA
+C3-84 Post-1 GLU-1 ZNF676	8	200	9	4.5	0	0	27374.5	hypothalamus / NA
+C3-85 Post-1 GLU-1 EBF2	4	81	0	0	0	0	3083	hypothalamus / MAM
+C3-85 Post-1 GLU-1 EBF2	5	1	0	0	0	0	12074	hypothalamus / MAM
+C3-85 Post-1 GLU-1 EBF2	8	6	0	0	0	0	23659.5	hypothalamus / MAM
+C3-86 Post-1 GLU-2 CRYBG3	1	1	0	0	0	0	11115	hypothalamus / NA
+C3-86 Post-1 GLU-2 CRYBG3	4	53	0	0	0	0	4266	hypothalamus / NA
+C3-86 Post-1 GLU-2 CRYBG3	5	1	0	0	0	0	13542	hypothalamus / NA
+C3-86 Post-1 GLU-2 CRYBG3	6	1	0	0	0	0	7897	hypothalamus / NA
+C3-86 Post-1 GLU-2 CRYBG3	7	3	0	0	0	0	13023	hypothalamus / NA
+C3-86 Post-1 GLU-2 CRYBG3	8	3	0	0	0	0	34859	hypothalamus / NA
+C3-87 Post-1 GLU-2 IL1RAPL2	3	4	0	0	0	0	2221	hypothalamus / MAM
+C3-87 Post-1 GLU-2 IL1RAPL2	4	179	0	0	0	0	4890	hypothalamus / MAM
+C3-87 Post-1 GLU-2 IL1RAPL2	7	11	1	9.09090909	0	0	12488	hypothalamus / MAM
+C3-87 Post-1 GLU-2 IL1RAPL2	8	4	0	0	0	0	29027	hypothalamus / MAM
+C3-88 Post-1 GLU-2 C1QL2	3	9	0	0	0	0	6266	hypothalamus / MAM
+C3-88 Post-1 GLU-2 C1QL2	4	90	1	1.11111111	0	0	4253.5	hypothalamus / MAM
+C3-88 Post-1 GLU-2 C1QL2	7	4	0	0	0	0	15860	hypothalamus / MAM
+C3-89 Post-1 GLU-2 PAX7	3	1	0	0	0	0	16214	hypothalamus / NA
+C3-89 Post-1 GLU-2 PAX7	4	35	0	0	0	0	3379	hypothalamus / NA
+C3-89 Post-1 GLU-2 PAX7	7	1	0	0	0	0	7762	hypothalamus / NA
+C3-89 Post-1 GLU-2 PAX7	8	6	1	16.6666667	0	0	44331.5	hypothalamus / NA
+C3-9 Astrocytes-2 SERPINA3	1	1	0	0	0	0	1643	hypothalamus / NA
+C3-9 Astrocytes-2 SERPINA3	3	4	0	0	0	0	2539	hypothalamus / NA
+C3-9 Astrocytes-2 SERPINA3	4	57	2	3.50877193	0	0	1360	hypothalamus / NA
+C3-9 Astrocytes-2 SERPINA3	6	1	0	0	0	0	5871	hypothalamus / NA
+C3-9 Astrocytes-2 SERPINA3	7	340	32	9.41176471	0	0	3598	hypothalamus / NA
+C3-9 Astrocytes-2 SERPINA3	8	2	0	0	0	0	1788	hypothalamus / NA
+C3-90 Post-1 GLU-2 ADGRG4	3	2	0	0	0	0	9983	hypothalamus / MAM
+C3-90 Post-1 GLU-2 ADGRG4	4	139	1	0.71942446	0	0	3393	hypothalamus / MAM
+C3-90 Post-1 GLU-2 ADGRG4	5	2	0	0	0	0	9293	hypothalamus / MAM
+C3-90 Post-1 GLU-2 ADGRG4	7	1	0	0	0	0	19463	hypothalamus / MAM
+C3-90 Post-1 GLU-2 ADGRG4	8	1	1	100	0	0	60010	hypothalamus / MAM
+C3-91 Post-1 GLU-2 PGM5	4	3	0	0	0	0	4512	hypothalamus / MAM
+C3-92 Post-1 GLU-3 AGTR1	3	2	0	0	0	0	7981.5	hypothalamus / MAM
+C3-92 Post-1 GLU-3 AGTR1	4	84	1	1.19047619	0	0	7802.5	hypothalamus / MAM
+C3-92 Post-1 GLU-3 AGTR1	7	4	1	25	0	0	18842	hypothalamus / MAM
+C3-93 Post-1 GLU-3 CBLN2	4	98	2	2.04081633	0	0	11267.5	hypothalamus / MAM
+C3-93 Post-1 GLU-3 CBLN2	7	20	3	15	0	0	22597	hypothalamus / MAM
+C3-93 Post-1 GLU-3 CBLN2	8	2	0	0	0	0	47692.5	hypothalamus / MAM
+C3-94 Post-1 GLU-4 THSD7B	3	4	1	25	0	0	5254.5	hypothalamus / MAM
+C3-94 Post-1 GLU-4 THSD7B	4	107	3	2.80373832	0	0	8259	hypothalamus / MAM
+C3-94 Post-1 GLU-4 THSD7B	5	3	0	0	0	0	13334	hypothalamus / MAM
+C3-94 Post-1 GLU-4 THSD7B	6	2	0	0	0	0	24716	hypothalamus / MAM
+C3-94 Post-1 GLU-4 THSD7B	8	32	2	6.25	0	0	40637	hypothalamus / MAM
+C3-95 Post-1 GLU-4 CRNDE	4	56	0	0	0	0	5947	hypothalamus / MAM
+C3-95 Post-1 GLU-4 CRNDE	8	9	1	11.1111111	0	0	57759	hypothalamus / MAM
+C3-96 Post-1 GLU-4 NDNF	4	568	26	4.57746479	0	1	18648.5	hypothalamus / LH
+C3-96 Post-1 GLU-4 NDNF	6	20	2	10	0	0	37805	hypothalamus / LH
+C3-96 Post-1 GLU-4 NDNF	7	1	0	0	0	0	33512	hypothalamus / LH
+C3-96 Post-1 GLU-4 NDNF	8	16	1	6.25	0	0	53465.5	hypothalamus / LH
+C3-97 Mid-3 GLU-1 RSPO3	1	1	0	0	0	0	4629	hypothalamus / NA
+C3-97 Mid-3 GLU-1 RSPO3	2	2	0	0	0	0	13982.5	hypothalamus / NA
+C3-97 Mid-3 GLU-1 RSPO3	3	223	3	1.34529148	0	0	2500	hypothalamus / NA
+C3-97 Mid-3 GLU-1 RSPO3	4	16	0	0	0	0	3393	hypothalamus / NA
+C3-97 Mid-3 GLU-1 RSPO3	5	1	0	0	0	0	26704	hypothalamus / NA
+C3-97 Mid-3 GLU-1 RSPO3	7	471	20	4.2462845	1	0	13455	hypothalamus / NA
+C3-97 Mid-3 GLU-1 RSPO3	8	4	0	0	0	0	3314	hypothalamus / NA
+C3-98 Mid-3 GLU-1 ONECUT3	2	1	1	100	0	0	6421	hypothalamus / POA
+C3-98 Mid-3 GLU-1 ONECUT3	3	2	0	0	0	0	12574.5	hypothalamus / POA
+C3-98 Mid-3 GLU-1 ONECUT3	4	4	0	0	0	0	1322	hypothalamus / POA
+C3-98 Mid-3 GLU-1 ONECUT3	7	122	2	1.63934426	0	0	5510	hypothalamus / POA
+C3-99 Mid-3 GLU-1 DLK1	3	55	2	3.63636364	0	0	3549	hypothalamus / NA
+C3-99 Mid-3 GLU-1 DLK1	4	64	1	1.5625	0	0	3917.5	hypothalamus / NA
+C3-99 Mid-3 GLU-1 DLK1	5	3	0	0	0	0	12647	hypothalamus / NA
+C3-99 Mid-3 GLU-1 DLK1	6	5	1	20	0	0	15146	hypothalamus / NA
+C3-99 Mid-3 GLU-1 DLK1	7	286	8	2.7972028	1	1	15057.5	hypothalamus / NA
