@@ -1,0 +1,86 @@
+{
+  "agenes.csv": {
+    "version": "20241115",
+    "relative_path": "metadata/MERFISH-C57BL6J-638850/20241115/gene.csv",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/metadata/MERFISH-C57BL6J-638850/20241115/gene.csv",
+    "size": 48416,
+    "file_hash": "d9cee1242bc13374b5e2beeea827de3e"
+  },
+  "accf.csv": {
+    "version": "20231215",
+    "relative_path": "metadata/MERFISH-C57BL6J-638850-CCF/20231215/ccf_coordinates.csv",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/metadata/MERFISH-C57BL6J-638850-CCF/20231215/ccf_coordinates.csv",
+    "size": 295901193,
+    "file_hash": "23628a884aa65616fa2f9d898c30e9ba"
+  },
+  "ameta.csv": {
+    "version": "20241115",
+    "relative_path": "metadata/MERFISH-C57BL6J-638850/20241115/views/cell_metadata_with_cluster_annotation.csv",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/metadata/MERFISH-C57BL6J-638850/20241115/views/cell_metadata_with_cluster_annotation.csv",
+    "size": 1018613800,
+    "file_hash": "b4cddf29d092d5cb29f73af1cc156f7a"
+  },
+  "a.h5ad": {
+    "version": "20230830",
+    "relative_path": "expression_matrices/MERFISH-C57BL6J-638850/20230830/C57BL6J-638850-raw.h5ad",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/expression_matrices/MERFISH-C57BL6J-638850/20230830/C57BL6J-638850-raw.h5ad",
+    "size": 7627589574,
+    "file_hash": "9484a3992a4b6d3a7c0281c72e1be522"
+  },
+  "z3genes.csv": {
+    "version": "20241115",
+    "relative_path": "metadata/Zhuang-ABCA-3/20241115/gene.csv",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/metadata/Zhuang-ABCA-3/20241115/gene.csv",
+    "size": 84677,
+    "file_hash": "44b16a70c9cd2188d30900c29c2d8ba1"
+  },
+  "z3ccf.csv": {
+    "version": "20230830",
+    "relative_path": "metadata/Zhuang-ABCA-3-CCF/20230830/ccf_coordinates.csv",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/metadata/Zhuang-ABCA-3-CCF/20230830/ccf_coordinates.csv",
+    "size": 132290292,
+    "file_hash": "84193b80d49ec9a2fa32f0aee74b9ca5"
+  },
+  "z3meta.csv": {
+    "version": "20241115",
+    "relative_path": "metadata/Zhuang-ABCA-3/20241115/views/cell_metadata_with_cluster_annotation.csv",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/metadata/Zhuang-ABCA-3/20241115/views/cell_metadata_with_cluster_annotation.csv",
+    "size": 489287971,
+    "file_hash": "52c620d60a40e04005531a51f9f17559"
+  },
+  "z3.h5ad": {
+    "version": "20230830",
+    "relative_path": "expression_matrices/Zhuang-ABCA-3/20230830/Zhuang-ABCA-3-raw.h5ad",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/expression_matrices/Zhuang-ABCA-3/20230830/Zhuang-ABCA-3-raw.h5ad",
+    "size": 658305677,
+    "file_hash": "89f3f8009329c342d65c0e930c3f9e60"
+  },
+  "z4genes.csv": {
+    "version": "20241115",
+    "relative_path": "metadata/Zhuang-ABCA-4/20241115/gene.csv",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/metadata/Zhuang-ABCA-4/20241115/gene.csv",
+    "size": 84677,
+    "file_hash": "44b16a70c9cd2188d30900c29c2d8ba1"
+  },
+  "z4ccf.csv": {
+    "version": "20230830",
+    "relative_path": "metadata/Zhuang-ABCA-4-CCF/20230830/ccf_coordinates.csv",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/metadata/Zhuang-ABCA-4-CCF/20230830/ccf_coordinates.csv",
+    "size": 13750526,
+    "file_hash": "bc5e785cd5f49ba8b6d233dd8842f368"
+  },
+  "z4meta.csv": {
+    "version": "20241115",
+    "relative_path": "metadata/Zhuang-ABCA-4/20241115/views/cell_metadata_with_cluster_annotation.csv",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/metadata/Zhuang-ABCA-4/20241115/views/cell_metadata_with_cluster_annotation.csv",
+    "size": 50545200,
+    "file_hash": "4e36257662374c673f4f37405ff0edbd"
+  },
+  "z4.h5ad": {
+    "version": "20230830",
+    "relative_path": "expression_matrices/Zhuang-ABCA-4/20230830/Zhuang-ABCA-4-raw.h5ad",
+    "url": "https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com/expression_matrices/Zhuang-ABCA-4/20230830/Zhuang-ABCA-4-raw.h5ad",
+    "size": 64247492,
+    "file_hash": "4c635f86a9ec7cebf164ace93c7a6017"
+  }
+}

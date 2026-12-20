@@ -1,0 +1,14 @@
+gene	experiment	donor	sex	CA1_density	CA1_energy	source
+Sox5	1284	10486	M	0.0149832	1.78759	https://mouse.brain-map.org/experiment/show/1284
+Ptn	2507	10512	M	0.0627251	10.3313	https://mouse.brain-map.org/experiment/show/2507
+Satb2	73992708	7002	M	0.0207925	3.1986	https://mouse.brain-map.org/experiment/show/73992708
+Ptn	77866882	7890	M	0.0735525	12.0281	https://mouse.brain-map.org/experiment/show/77866882
+Trib2	71587811	6277	M	0.0136844	2.15132	https://mouse.brain-map.org/experiment/show/71587811
+Calb1	71717640	6548	M	0.0317506	5.66203	https://mouse.brain-map.org/experiment/show/71717640
+Calb1	79556672	8004	M	0.0443833	8.13536	https://mouse.brain-map.org/experiment/show/79556672
+St18	75038443	7473	M	0.00409547	0.557546	https://mouse.brain-map.org/experiment/show/75038443
+Col11a1	71064195	6199	M	0.013095	2.20356	https://mouse.brain-map.org/experiment/show/71064195
+Grid2	71247617	6210	M	0.000688322	0.104083	https://mouse.brain-map.org/experiment/show/71247617
+Peg10	74357549	7114	M	0.00871214	1.28838	https://mouse.brain-map.org/experiment/show/74357549
+Lrmp	74274684	7112	M	0.007101	1.12832	https://mouse.brain-map.org/experiment/show/74274684
+Ndst4	74511837	7203	M	0.0152982	2.43152	https://mouse.brain-map.org/experiment/show/74511837

@@ -1,0 +1,9 @@
+scanpy 1.12.4
+anndata 0.13.4
+h5py 3.16.0
+numpy 2.5.4
+scipy 1.18.1
+umap-learn 0.5.12
+pandas 2.3.3
+matplotlib 3.11.2
+scikit-learn 1.9.1
