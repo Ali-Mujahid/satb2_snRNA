@@ -1,0 +1,25 @@
+gene_id	gene_symbol	C1_cluster_name	C1_log2FC	C1_padj	C1_direction	C1_status	C6_cluster_name	C6_log2FC	C6_padj	C6_direction	C6_status
+ENSMUSG00000026864	Hspa5	PV basket-associated	0.925844955986114	3.1960856283811e-06	up	significant	SST-associated (parent)	0.509599492587415	0.453650903734171	up	not_significant
+ENSMUSG00000022799	Arhgap31	PV basket-associated	-1.05942772959486	3.48155697739775e-05	down	significant	SST-associated (parent)	NA	NA	NA	not_modeled
+ENSMUSG00000020571	Pdia6	PV basket-associated	0.837456082756603	0.000330472155472411	up	significant	SST-associated (parent)	0.538471520688443	NA	up	padj_unavailable
+ENSMUSG00000063887	Nlgn1	PV basket-associated	0.414119830035552	0.0003485867296883	up	significant	SST-associated (parent)	0.156826816987038	0.989302638391193	up	not_significant
+ENSMUSG00000031075	Ano1	PV basket-associated	-0.76092884772486	0.000531622666016641	down	significant	SST-associated (parent)	NA	NA	NA	not_modeled
+ENSMUSG00000025525	Apool	PV basket-associated	-1.65190283970034	0.00112566345072322	down	significant	SST-associated (parent)	NA	NA	NA	not_modeled
+ENSMUSG00000068748	Ptprz1	PV basket-associated	0.58999942629199	0.0038240844210845	up	significant	SST-associated (parent)	0.169482625294355	0.989302638391193	up	not_significant
+ENSMUSG00000036019	Tmtc2	PV basket-associated	-0.39139051117286	0.00776138292600816	down	significant	SST-associated (parent)	-0.3637545195849	0.891267435987304	down	not_significant
+ENSMUSG00000056755	Grm7	PV basket-associated	0.355120311313548	0.00776138292600816	up	significant	SST-associated (parent)	0.229591352339889	0.171067315797217	up	not_significant
+ENSMUSG00000033149	Phldb2	PV basket-associated	-0.566555055138334	0.0119930235335199	down	significant	SST-associated (parent)	NA	NA	NA	not_modeled
+ENSMUSG00000058897	Col25a1	PV basket-associated	0.896698529466068	0.0119930235335199	up	significant	SST-associated (parent)	-0.401819404349036	0.310442619412261	down	not_significant
+ENSMUSG00000026452	Syt2	PV basket-associated	-0.412623086663203	0.0221770412108364	down	significant	SST-associated (parent)	NA	NA	NA	not_modeled
+ENSMUSG00000030654	Arl6ip1	PV basket-associated	0.471760603565817	0.0221770412108364	up	significant	SST-associated (parent)	0.114665256248055	0.989302638391193	up	not_significant
+ENSMUSG00000040690	Col16a1	PV basket-associated	-0.956494195199751	0.0221770412108364	down	significant	SST-associated (parent)	NA	NA	NA	not_modeled
+ENSMUSG00000108532	Gm32647	PV basket-associated	-0.597904575989442	0.0221770412108364	down	significant	SST-associated (parent)	-0.123785874186956	0.989302638391193	down	not_significant
+ENSMUSG00000022661	Cd200	PV basket-associated	0.838372994503513	0.022414836858731	up	significant	SST-associated (parent)	0.130605298047169	NA	up	padj_unavailable
+ENSMUSG00000031502	Col4a1	PV basket-associated	0.637772708994671	0.0255537582276962	up	significant	SST-associated (parent)	0.362073120142832	NA	up	padj_unavailable
+ENSMUSG00000038608	Dock10	PV basket-associated	-0.434087496527209	0.0293816022425631	down	significant	SST-associated (parent)	0.132924455958879	0.989302638391193	up	not_significant
+ENSMUSG00000032625	Thsd7a	PV basket-associated	0.464442973093748	0.0392759966359463	up	significant	SST-associated (parent)	-0.195623974312428	0.714845913082675	down	not_significant
+ENSMUSG00000028525	Pde4b	PV basket-associated	-0.644287149749045	0.0430275009621274	down	significant	SST-associated (parent)	-0.346548147023773	0.886951961454032	down	not_significant
+ENSMUSG00000034098	Fstl5	PV basket-associated	0.649334307515594	0.0430275009621274	up	significant	SST-associated (parent)	0.279207944963641	0.844553270168016	up	not_significant
+ENSMUSG00000052062	Pard3b	PV basket-associated	-0.900716299294544	0.0430275009621274	down	significant	SST-associated (parent)	1.42454094728367	NA	up	padj_unavailable
+ENSMUSG00000027777	Schip1	PV basket-associated	-0.361974990578032	0.0433592240677789	down	significant	SST-associated (parent)	-0.191818903821356	0.891267435987304	down	not_significant
+ENSMUSG00000022306	Zfpm2	PV basket-associated	-0.427202839913552	0.0499312449077172	down	significant	SST-associated (parent)	0.231781452349239	0.989302638391193	up	not_significant

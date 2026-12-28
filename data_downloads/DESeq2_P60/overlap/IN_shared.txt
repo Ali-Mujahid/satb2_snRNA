@@ -1,0 +1,4 @@
+gene_id	gene_symbol	C1_cluster_name	C1_log2FC	C1_padj	C1_direction	C1_status	C6_cluster_name	C6_log2FC	C6_padj	C6_direction	C6_status	direction_agreement
+ENSMUSG00000034755	Pcdh11x	PV basket-associated	-0.485433699386893	0.0430275009621274	down	significant	SST-associated (parent)	-0.87760357902865	1.61980903025843e-09	down	significant	same
+ENSMUSG00000028351	Brinp1	PV basket-associated	-0.510429929406933	0.000487560207651878	down	significant	SST-associated (parent)	-0.648481211433859	0.0481592816602925	down	significant	same
+ENSMUSG00000027674	Pex5l	PV basket-associated	-0.429588817948732	0.00660987618560397	down	significant	SST-associated (parent)	-0.607911926945595	0.0487933280839137	down	significant	same

@@ -1,0 +1,20 @@
+gene_id	gene_symbol	C1_cluster_name	C1_log2FC	C1_padj	C1_direction	C1_status	C6_cluster_name	C6_log2FC	C6_padj	C6_direction	C6_status
+ENSMUSG00000031561	Tenm3	PV basket-associated	-0.21832587815275	0.296226435239619	down	not_significant	SST-associated (parent)	-0.896381822479869	3.40670370646827e-09	down	significant
+ENSMUSG00000031558	Slit2	PV basket-associated	-0.188966306999853	0.809834189654742	down	not_significant	SST-associated (parent)	-1.49305703829644	3.48294562700813e-06	down	significant
+ENSMUSG00000024211	Grm8	PV basket-associated	0.217274986291862	0.999370230666342	up	not_significant	SST-associated (parent)	1.30596251868217	2.68021429809134e-05	up	significant
+ENSMUSG00000022883	Robo1	PV basket-associated	-0.174736902411146	0.751364071363011	down	not_significant	SST-associated (parent)	-0.458226563973235	3.38377237193439e-05	down	significant
+ENSMUSG00000059974	Ntm	PV basket-associated	-0.231984164073297	0.611966654276774	down	not_significant	SST-associated (parent)	-0.570602541959863	0.00016343358954395	down	significant
+ENSMUSG00000039153	Runx2	PV basket-associated	-0.0120405736546151	0.999370230666342	down	not_significant	SST-associated (parent)	-1.01664126622197	0.00176756287065039	down	significant
+ENSMUSG00000044042	Fmn1	PV basket-associated	-0.170730756897262	0.999370230666342	down	not_significant	SST-associated (parent)	-0.944871915096849	0.00176756287065039	down	significant
+ENSMUSG00000030075	Cntn3	PV basket-associated	-0.0544735852708156	0.999370230666342	down	not_significant	SST-associated (parent)	-0.538345736488978	0.00370056392063516	down	significant
+ENSMUSG00000050447	Lypd6	PV basket-associated	-0.111235418900754	0.999370230666342	down	not_significant	SST-associated (parent)	0.79092343407495	0.005130708840261	up	significant
+ENSMUSG00000052920	Prkg1	PV basket-associated	-0.167577354345926	0.964001284078413	down	not_significant	SST-associated (parent)	0.766196775164139	0.0107288384918567	up	significant
+ENSMUSG00000054843	Atrnl1	PV basket-associated	-0.0737782643474088	0.999370230666342	down	not_significant	SST-associated (parent)	-0.520084258022655	0.0107288384918567	down	significant
+ENSMUSG00000050830	Vwc2	PV basket-associated	0.0314743657801941	0.999370230666342	up	not_significant	SST-associated (parent)	-0.765135582599111	0.0112602840676319	down	significant
+ENSMUSG00000039145	Camk1d	PV basket-associated	-0.122302071750747	0.999370230666342	down	not_significant	SST-associated (parent)	-0.483480769875245	0.0131617296816952	down	significant
+ENSMUSG00000026312	Cdh7	PV basket-associated	-0.219239179650773	0.784401466277414	down	not_significant	SST-associated (parent)	-0.727484666006178	0.0156283461105405	down	significant
+ENSMUSG00000028926	Cdk14	PV basket-associated	-0.191835533662675	0.899405434326699	down	not_significant	SST-associated (parent)	-0.45668293274274	0.0161765066404734	down	significant
+ENSMUSG00000027200	Sema6d	PV basket-associated	-0.0880687252956397	0.999370230666342	down	not_significant	SST-associated (parent)	-0.433823122727029	0.0243725758955564	down	significant
+ENSMUSG00000036617	Etl4	PV basket-associated	-0.0813890296873179	0.999370230666342	down	not_significant	SST-associated (parent)	-0.218757282471244	0.0487933280839137	down	significant
+ENSMUSG00000038048	Cntnap5c	PV basket-associated	0.0029618722573949	0.999370230666342	up	not_significant	SST-associated (parent)	0.669870667957611	0.0487933280839137	up	significant
+ENSMUSG00000038068	Rnf144b	PV basket-associated	-0.0517087695012449	0.999370230666342	down	not_significant	SST-associated (parent)	-0.528498245639104	0.0487933280839137	down	significant
