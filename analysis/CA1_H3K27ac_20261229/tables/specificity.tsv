@@ -1,0 +1,22 @@
+metric	scope	A	B	n_A	n_B	median_A	median_B	rank_biserial	MW_p	adjustment	units	beta	CI_low	CI_high	p	BH_q
+d50_CA1	paired	interaction	other	154	5371	6.723028	6.6307182	-0.014950419	0.75140854	log_abundance,log_length,log_n50,log_dist50	log2(1+RPKM)	0.086094459	-0.046230495	0.21841941	0.20209487	0.49254642
+promoter_CA1	paired	interaction	other	245	8264	11.936727	10.009835	0.14559239	0.00010038623	log_abundance,log_length	log2(1+RPKM)	0.1128355	0.0063585931	0.2193124	0.037811931	0.15881011
+body_CA1	paired	interaction	other	194	7824	4.0541482	5.4291324	-0.33918764	6.3362583e-16	log_abundance,log_length	log2(1+RPKM)	-0.088076352	-0.17448075	-0.0016719534	0.045732794	0.16006478
+d50_rank_delta	all	Superficial_only	Deep_only	826	108	-0.671201	2.7755576e-15	-0.028024392	0.63554585	log_abundance,log_length,log_n50,log_dist50	rank points	-1.740649	-4.58746	1.106162	0.23038767	0.49254642
+d50_rank_delta	all	Superficial_only	Shared	826	400	-0.671201	-0.12529085	-0.011280266	0.74857073	log_abundance,log_length,log_n50,log_dist50	rank points	-0.91361905	-2.4978261	0.67058795	0.25800051	0.49254642
+d50_rank_delta	all	Superficial_only	Neither	826	4253	-0.671201	0.35797387	-0.044658691	0.04194272	log_abundance,log_length,log_n50,log_dist50	rank points	-0.18882962	-1.1927238	0.81506461	0.71222872	0.78720017
+d50_rank_delta	all	Deep_only	Shared	108	400	2.7755576e-15	-0.12529085	0.017013889	0.78630133	log_abundance,log_length,log_n50,log_dist50	rank points	0.9241012	-2.044668	3.8928704	0.5409705	0.71002378
+d50_rank_delta	all	Deep_only	Neither	108	4253	2.7755576e-15	0.35797387	-0.014854438	0.79179582	log_abundance,log_length,log_n50,log_dist50	rank points	1.2499893	-1.4538772	3.9538558	0.36465919	0.58906484
+d50_rank_delta	all	Shared	Neither	400	4253	-0.12529085	0.35797387	-0.03303139	0.27403568	log_abundance,log_length,log_n50,log_dist50	rank points	0.33917779	-1.017439	1.6957946	0.62392544	0.75234296
+promoter_rank_delta	all	Superficial_only	Deep_only	1183	161	0.16262051	0.19746777	-0.033534072	0.48952045	log_abundance,log_length	rank points	-0.91102163	-3.154643	1.3325998	0.42574232	0.63861347
+promoter_rank_delta	all	Superficial_only	Shared	1183	569	0.16262051	0.22069927	-0.043669322	0.13831152	log_abundance,log_length	rank points	-1.9630592	-3.4271332	-0.49898524	0.0086340818	0.060438573
+promoter_rank_delta	all	Superficial_only	Neither	1183	6696	0.16262051	-0.37170403	0.04960267	0.006450328	log_abundance,log_length	rank points	1.8887767	1.0304052	2.7471482	1.6735023e-05	0.00017571774
+promoter_rank_delta	all	Deep_only	Shared	161	569	0.19746777	0.22069927	-0.011025118	0.83088858	log_abundance,log_length	rank points	-0.87260151	-3.3754386	1.6302355	0.49377823	0.69128953
+promoter_rank_delta	all	Deep_only	Neither	161	6696	0.19746777	-0.37170403	0.085291488	0.063999772	log_abundance,log_length	rank points	2.8102039	0.62091706	4.9994907	0.011904245	0.062497286
+promoter_rank_delta	all	Shared	Neither	569	6696	0.22069927	-0.37170403	0.096904114	0.00012133159	log_abundance,log_length	rank points	3.9503362	2.6164377	5.2842346	7.3975166e-09	1.5534785e-07
+body_rank_delta	all	Superficial_only	Deep_only	1067	144	-0.086281277	0.33896216	-0.066567739	0.1942673	log_abundance,log_length	rank points	-1.0988227	-3.1962523	0.99860685	0.30413359	0.53223379
+body_rank_delta	all	Superficial_only	Shared	1067	500	-0.086281277	-0.23419204	-0.012903468	0.68019964	log_abundance,log_length	rank points	-0.79860756	-2.1396913	0.54247622	0.24287383	0.49254642
+body_rank_delta	all	Superficial_only	Neither	1067	6402	-0.086281277	0.18488845	-0.037813863	0.04763974	log_abundance,log_length	rank points	-0.57907309	-1.3304102	0.17226396	0.13081179	0.39243537
+body_rank_delta	all	Deep_only	Shared	144	500	0.33896216	-0.23419204	0.048125	0.37862889	log_abundance,log_length	rank points	0.28875139	-1.9932513	2.5707541	0.80378831	0.84397772
+body_rank_delta	all	Deep_only	Neither	144	6402	0.33896216	0.18488845	0.034700528	0.47573244	log_abundance,log_length	rank points	0.12566308	-1.9259764	2.1773026	0.90439253	0.90439253
+body_rank_delta	all	Shared	Neither	500	6402	-0.23419204	0.18488845	-0.020891909	0.43585426	log_abundance,log_length	rank points	-0.28480208	-1.496503	0.92689886	0.6448654	0.75234296

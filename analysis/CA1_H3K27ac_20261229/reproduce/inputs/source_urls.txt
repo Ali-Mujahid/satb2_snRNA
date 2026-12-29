@@ -1,0 +1,9 @@
+https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765511/suppl/GSM8765511_CA1_SC1_S13_bowtie2.mapped.sorted.bam.bw
+https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765512/suppl/GSM8765512_CA1_SC2_S14_bowtie2.mapped.sorted.bam.bw
+https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765513/suppl/GSM8765513_CA1_SC4_S15_bowtie2.mapped.sorted.bam.bw
+https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765519/suppl/GSM8765519_DG_SC1_S3_bowtie2.mapped.sorted.bam.bw
+https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765520/suppl/GSM8765520_DG_SC2_S4_bowtie2.mapped.sorted.bam.bw
+https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765521/suppl/GSM8765521_DG_SC3_S5_bowtie2.mapped.sorted.bam.bw
+https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765522/suppl/GSM8765522_DG_SC4_S6_bowtie2.mapped.sorted.bam.bw
+https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765526/suppl/GSM8765526_CA1_SC_IgG_S19_bowtie2.mapped.sorted.bam.bw
+https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765527/suppl/GSM8765527_DG_SC_IgG_S10_bowtie2.mapped.sorted.bam.bw

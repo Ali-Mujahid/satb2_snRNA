@@ -1,0 +1,10 @@
+metric	scope	A	B	n_A	n_B	median_A	median_B	rank_biserial	MW_p	adjustment	units	beta	CI_low	CI_high	p	BH_q
+d50_CA1	up_v_down	Superficial_only_up	Superficial_only_down	459	367	7.0071542	7.4517254	-0.043863867	0.27829165	log_abundance,log_length,log_n50,log_dist50	log2(1+RPKM)	-0.065648736	-0.17689722	0.045599751	0.24699454	0.31756441
+d50_CA1	up_v_down	Deep_only_up	Deep_only_down	53	55	7.2216377	8.3406933	-0.088164666	0.43150108	log_abundance,log_length,log_n50,log_dist50	log2(1+RPKM)	-0.15334231	-0.45346187	0.14677725	0.31328	0.35244
+d50_CA1	up_v_down	Shared_up	Shared_down	187	213	6.1905913	8.1961637	-0.15728955	0.006632614	log_abundance,log_length,log_n50,log_dist50	log2(1+RPKM)	-0.24205318	-0.4059191	-0.078187261	0.0039066809	0.0070320256
+promoter_CA1	up_v_down	Superficial_only_up	Superficial_only_down	653	530	9.963716	11.012724	-0.073894074	0.028660571	log_abundance,log_length	log2(1+RPKM)	-0.17599766	-0.27357009	-0.078425229	0.00042102127	0.0018945957
+promoter_CA1	up_v_down	Deep_only_up	Deep_only_down	82	79	10.712631	10.669674	0.027786354	0.76215926	log_abundance,log_length	log2(1+RPKM)	-0.083793692	-0.32932278	0.16173539	0.50121612	0.50121612
+promoter_CA1	up_v_down	Shared_up	Shared_down	271	297	10.910702	12.361164	-0.09033757	0.062786749	log_abundance,log_length	log2(1+RPKM)	-0.22899851	-0.36420315	-0.093793862	0.00094230958	0.0028269287
+body_CA1	up_v_down	Superficial_only_up	Superficial_only_down	592	475	5.0058878	5.5885705	-0.12278805	0.00055882232	log_abundance,log_length	log2(1+RPKM)	-0.13789761	-0.22887017	-0.046925055	0.0030142211	0.0067819975
+body_CA1	up_v_down	Deep_only_up	Deep_only_down	72	72	4.7276264	5.0578271	-0.099151235	0.30543265	log_abundance,log_length	log2(1+RPKM)	-0.21973165	-0.44358678	0.0041234713	0.05431156	0.08146734
+body_CA1	up_v_down	Shared_up	Shared_down	239	261	4.4719045	5.2126127	-0.16811748	0.0011586417	log_abundance,log_length	log2(1+RPKM)	-0.28690743	-0.40696154	-0.16685332	3.5660287e-06	3.2094258e-05

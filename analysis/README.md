@@ -6,6 +6,7 @@ Start with the [reproducibility guide](../docs/analysis/reproducibility.md) and 
 
 | Directory | Contents |
 |---|---|
+| [CA1 H3K27ac](CA1_H3K27ac_20261229/) | P60 RNA gene sets, mm10 BED6, reference H3K27ac heatmaps, gene-level tests and example tracks |
 | `v1/source/` | Scanpy/Seurat representations, preparation, independent integer aggregation and original comparison |
 | `v1/executed_workflow_snapshot/` | Exact source attached to completed run 20261013_v1_0_5 |
 | `v1/config/`, `v1/environment/` | Original configuration; Python lock/freeze/wheel resolution; actual R sessions/package records |
