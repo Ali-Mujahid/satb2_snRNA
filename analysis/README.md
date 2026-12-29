@@ -6,6 +6,7 @@ Start with the [reproducibility guide](../docs/analysis/reproducibility.md) and 
 
 | Directory | Contents |
 |---|---|
+| [CA1 promoters and distal enhancers](CA1_promoter_enhancer_20261230/) | WT SATB2 overlap at H3K27ac-supported promoters and distal sites, RNA direction, gene lists, paired heatmaps and background tests |
 | [CA1 distal enhancers and WT SATB2](CA1_enhancer_SATB2_20261229/) | CA1 gene-set profiles, non-DE RNA abundance, two WT peak files, overlap by RNA direction, heatmaps and locus tracks |
 | [CA1 H3K27ac](CA1_H3K27ac_20261229/) | P60 RNA gene sets, mm10 BED6, reference H3K27ac heatmaps, gene-level tests and example tracks |
 | `v1/source/` | Scanpy/Seurat representations, preparation, independent integer aggregation and original comparison |
