@@ -1,0 +1,5 @@
+track	GEO	bytes	sha256	bases_covered	genome_mean_RPKM	URL
+CA1_1	GSM8765511	232386624	864a5b3e83e67247612fb10925dc8939b075fe274e7c53356041ce5519f4dec5	2730871774	3.036360741630339	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765511/suppl/GSM8765511_CA1_SC1_S13_bowtie2.mapped.sorted.bam.bw
+CA1_2	GSM8765512	206007170	7478b80e8812e6da9bd5d553453d62a7ff899de89843a0dff7043a273b5b745e	2730871774	3.0451744527789755	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765512/suppl/GSM8765512_CA1_SC2_S14_bowtie2.mapped.sorted.bam.bw
+CA1_3	GSM8765513	204270643	acdb48e1c1feed8de0ac05a2b2c4c3af8c5b16792f9d113f4c1398f7387d345b	2730871774	3.0744295275725384	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765513/suppl/GSM8765513_CA1_SC4_S15_bowtie2.mapped.sorted.bam.bw
+CA1_IgG	GSM8765526	53356270	8327a95ff9cf86c357188d472b8a7a3bf11aef83709de8c5e69f63391ccdb1b2	2730871774	3.01185544275943	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8765nnn/GSM8765526/suppl/GSM8765526_CA1_SC_IgG_S19_bowtie2.mapped.sorted.bam.bw
